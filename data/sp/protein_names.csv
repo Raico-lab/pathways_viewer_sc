@@ -45,6 +45,23 @@ H3,hht3,
 H4,hhf1,
 H4,hhf2,
 H4,hhf3,
+SNOR,rtc3,要旨は SNOR と書く
+eIF5A,tif51,翻訳開始因子 eIF5A は tif51 だけ
+gamma-tubulin,gtb1,γ-チューブリンは gtb1 だけ
+calmodulin,cam1,カルモジュリンは cam1（cam2 はミオシン軽鎖）
+eIF2alpha,tif211,eIF2 の α サブユニット
+eIF2gamma,tif213,eIF2 の γ サブユニット
+dynein heavy chain,dhc1,ダイニン重鎖は dhc1 だけ
+mat1-Pc,mat2-Pc,発現型の名前（DB は沈黙型の mat2-Pc）
+mat1-Pm,mat2-Pi,発現型の名前（DB は沈黙型の mat2-Pi）
+mat1-Pi,mat2-Pi,同上
+Argonaute,ago1,アルゴノートは ago1 だけ
+Triman,tri1,
+P-factor,map2,P 因子は map2 だけ
+SUMO,pmt3,SUMO は pmt3 だけ
+casein kinase 2,cka1,CK2 の触媒サブユニット
+mitotic cyclin,cdc13,主要な分裂期サイクリンは cdc13（要旨が mitotic cyclin としか書かないときは note を見る）
+eIF4G,tif471,eIF4G は tif471 だけ
 SPAC1610.05,mrx11,PomBase の別名
 mug31,pom34,PomBase の別名
 kdm5,jmj2,PomBase の別名
@@ -2150,19 +2167,3 @@ mat-Pm,mat2-Pi,PomBase の別名
 mat2-Pm,mat2-Pi,PomBase の別名
 matPm,mat2-Pi,PomBase の別名
 mei1,mat2-Pi,PomBase の別名
-SNOR,rtc3,要旨は SNOR と書く
-eIF5A,tif51,翻訳開始因子 eIF5A は tif51 だけ
-gamma-tubulin,gtb1,γ-チューブリンは gtb1 だけ
-calmodulin,cam1,カルモジュリンは cam1（cam2 はミオシン軽鎖）
-eIF2alpha,tif211,eIF2 の α サブユニット
-eIF2gamma,tif213,eIF2 の γ サブユニット
-dynein heavy chain,dhc1,ダイニン重鎖は dhc1 だけ
-mat1-Pc,mat2-Pc,発現型の名前（DB は沈黙型の mat2-Pc）
-mat1-Pm,mat2-Pi,発現型の名前（DB は沈黙型の mat2-Pi）
-mat1-Pi,mat2-Pi,同上
-Argonaute,ago1,アルゴノートは ago1 だけ
-Triman,tri1,
-P-factor,map2,P 因子は map2 だけ
-SUMO,pmt3,SUMO は pmt3 だけ
-casein kinase 2,cka1,CK2 の触媒サブユニット
-mitotic cyclin,cdc13,主要な分裂期サイクリンは cdc13（要旨が mitotic cyclin としか書かないときは note を見る）

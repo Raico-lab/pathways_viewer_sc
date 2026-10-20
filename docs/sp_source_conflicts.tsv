@@ -2,6 +2,11 @@
 文献で誤りと確認	ATF1	STY1	転写制御以外	取り込まない	要旨: 低温ショックで Atf1 が Sty1 依存にリン酸化され、gpd1・ctt1・tps1・ntp1 の発現上昇を担う。Sty1 の活性化は Mcs4 と Wis1 に依存（12383265）（PMID: 12383265）
 文献で誤りと確認	MRC1	RAD3	転写制御以外	取り込まない	要旨: Rad3 と Tel1 が Mrc1 をリン酸化する。逆向きの記録は根拠なし（14585996）（PMID: 14585996）
 文献で誤りと確認	MRC1	TEL1	転写制御以外	取り込まない	要旨: Rad3 と Tel1 が Mrc1 をリン酸化する。逆向きの記録は根拠なし（14585996）（PMID: 14585996）
+文献で誤りと確認	ATF1	ADE6	転写制御	取り込まない	要旨: ade6 の mRNA 量はホットスポットの有無や mts（atf1・pcr1）変異で変わらない（9391101）（PMID: 9391101）
+文献で誤りと確認	PCR1	ADE6	転写制御	取り込まない	要旨: ade6 の mRNA 量は mts（atf1・pcr1）変異で変わらない（9391101）（PMID: 9391101）
+文献で誤りと確認	FCP1	CDC20	転写制御以外	取り込まない	要旨: Fcp1 は RNA ポリメラーゼ II CTD の Ser2-PO4 を脱リン酸化する（25883047）。DNA ポリメラーゼ ε とは無関係（PMID: 25883047）
+文献で誤りと確認	PSK1	ATG13	転写制御以外	取り込まない	要旨: Psk1 の TOS モチーフが Mip1 と相互作用し、mip1-Y533A を使った基質の検索で Atg13 が TOS モチーフをもつ基質として同定された。Psk1 と Atg13 の相互作用は書かれていない（34499159）（PMID: 34499159）
+文献で注記	ark1	mis13	phosphorylation	促進	本文: Dsn1 のリン酸化（模倣変異）が Mis12 複合体の自己抑制を解き Cnp3 と結合させる（29180432）（PMID: 29180432）
 GO の用語を分類していない					GO:0003713 transcription coactivator activity（has_input つき 12 行）
 GO の用語を分類していない					GO:0042393 histone binding（has_input つき 8 行）
 GO の用語を分類していない					GO:1990896 protein localization to cell cortex of cell tip（has_input つき 6 行）
@@ -88,12 +93,13 @@ GO の用語を分類していない					GO:0030036 actin cytoskeleton organizat
 文献で注記	rga8	rho1	inhibition	抑制	要旨: Rga8 は Shk1 に試験管内で直接リン酸化され生体内でも Shk1 依存にリン酸化される。分子的には Rho1 の GAP を示唆するが遺伝学的には正の相互作用（14506270）（PMID: 14506270）
 文献で注記	plo1	pcp1	phosphorylation	促進	要旨: Plo1 の活性が分裂期の Cut12・Pcp1 の SPB への取り込みを進める（24963130）（PMID: 24963130）
 文献で注記	isp6	pho8	proteolysis	促進	要旨: アルカリホスファターゼは isp6 psp3 二重欠損でプロセシングされない（21153812）（PMID: 21153812）
-文献で注記	cgs1	pka1	inhibition	作用不明	要旨: Pka1 と Cgs1 はグルコース制限で物理的に結合し、高グルコースでは結合しない（21869531）（PMID: 21869531）
+文献で注記	fra2	php4	inhibition	抑制	要旨: Php4 を不活性化するのは鉄を持つ Grx4（25806539）（PMID: 25806539）
+文献で注記	mgr3	yme1	binding	作用不明	本文: Mgr3 は Yme1 と共に働くアダプター。両欠失は同様に寿命を延ばす（35820914）（PMID: 35820914）
 文献で注記	pka1	mei3	phosphorylation	作用不明	要旨: Mei3 は PKA の試験管内の基質。PKA によるリン酸化は Mei3 の Pat1 制御能を有意には変えない（12664134）（PMID: 12664134）
 文献で注記	cdc2	bir1	phosphorylation	促進	要旨: Cdk1–サイクリン B 依存の Survivin のリン酸化を同定。リン酸化を防ぐと CPC の動原体局在が損なわれ、擬似リン酸化がサイクリン B 変異を抑圧（20739936）（PMID: 20739936）
 文献で注記	aha1	hsp90	activation	作用不明	要旨: コシャペロン Sti1 と Aha1 が Hsp90 に結合して活性を調節する（23664927）（PMID: 23664927）
 文献で注記	pph3	maf1	dephosphorylation	促進	要旨: Maf1 は TOR 依存のリン酸化で抑えられ、PP4・PP2A の脱リン酸化で活性化される（31833215）（PMID: 31833215）
 文献で注記	pph3	rad21	dephosphorylation	抑制	要旨: PP4 は Wpl1・コヒーシンと共沈し、Wpl1 が PP4 依存に Rad21 を脱リン酸化させる。PP4 変異は Eso1 を欠く細胞を生存させる（28438891）（PMID: 28438891）
 文献で注記	oca2	cha4	phosphorylation	作用不明	要旨: Oca2 は Cha4 と Ago1 と結合する（20404084）（PMID: 20404084）
-文献で注記	bqt3	bqt4	binding	促進	要旨: Bqt4 はテロメアを核内膜につなぎ、Bqt3 は Bqt4 を分解から守る（19948484）（PMID: 19948484）
 文献で注記	sti1	hsp90	inhibition	作用不明	要旨: 分裂酵母 Hsp90 は二量体で ATP 依存の構造変化を示し、コシャペロン Sti1 と Aha1 が結合して活性を調節する。Sti1 の親和性が高い（23664927）（PMID: 23664927）
+文献の性質	nda2	gtb1	binding		種類の合う関係が DB にない（性質を入れていない）
