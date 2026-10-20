@@ -2152,3 +2152,11 @@ matPm,mat2-Pi,PomBase の別名
 mei1,mat2-Pi,PomBase の別名
 SNOR,rtc3,要旨は SNOR と書く
 eIF5A,tif51,翻訳開始因子 eIF5A は tif51 だけ
+gamma-tubulin,gtb1,γ-チューブリンは gtb1 だけ
+calmodulin,cam1,カルモジュリンは cam1（cam2 はミオシン軽鎖）
+eIF2alpha,tif211,eIF2 の α サブユニット
+eIF2gamma,tif213,eIF2 の γ サブユニット
+dynein heavy chain,dhc1,ダイニン重鎖は dhc1 だけ
+mat1-Pc,mat2-Pc,発現型の名前（DB は沈黙型の mat2-Pc）
+mat1-Pm,mat2-Pi,発現型の名前（DB は沈黙型の mat2-Pi）
+mat1-Pi,mat2-Pi,同上
