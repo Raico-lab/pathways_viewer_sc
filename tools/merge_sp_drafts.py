@@ -27,7 +27,15 @@ def main() -> None:
     ap.add_argument("folder", type=Path)
     ap.add_argument("--round", type=int, required=True)
     ap.add_argument("--drive", type=Path, default=None)
+    ap.add_argument("--verify", type=Path, default=None,
+                    help="tools/verify_literature.py の結果（TSV）。組のどの PMID も「両方の遺伝子に言及」か「（引用は本文）」でない行と、"
+                         "酵母の論文でない PMID を含む行は落とす")
     args = ap.parse_args()
+    verdicts: dict[tuple[str, str, str, str], list[tuple[str, str]]] = {}
+    if args.verify:
+        with open(args.verify, encoding="utf-8") as f:
+            for r in csv.DictReader(f, delimiter="\t"):
+                verdicts.setdefault((r["file"], r["source"], r["target"], r["type"]), []).append((r["判定"], r["酵母の論文"]))
     con = sqlite3.connect(DB)
     names = {g.upper(): g for (g,) in con.execute("select gene_name from proteins")}
     names.update({s.upper(): g for g, s in con.execute("select gene_name, standard_name from proteins")})
@@ -37,6 +45,14 @@ def main() -> None:
             for r in csv.DictReader(f):
                 a, b = names.get((r.get("source_protein") or "").strip().upper()), names.get((r.get("target_protein") or "").strip().upper())
                 pmids = (r.get("pmids") or "").strip()
+                if verdicts:
+                    vs = verdicts.get((path.name, (r.get("source_protein") or "").strip(), (r.get("target_protein") or "").strip(),
+                                       (r.get("interaction_type") or "").strip()), [])
+                    ok = any("両方" in v or "（引用は本文）" in v for v, _ in vs) and all(y != "no" for _, y in vs)
+                    if not ok:
+                        dropped.append((path.name, r.get("source_protein"), r.get("target_protein"),
+                                        "照合: " + " / ".join(f"{v}（酵母 {y}）" for v, y in vs) if vs else "照合の結果がない"))
+                        continue
                 if not a or not b or not pmids or not (r.get("status") or "").strip():
                     dropped.append((path.name, r.get("source_protein"), r.get("target_protein"), "遺伝子が DB にない" if not (a and b) else "PMID か status が空"))
                     continue

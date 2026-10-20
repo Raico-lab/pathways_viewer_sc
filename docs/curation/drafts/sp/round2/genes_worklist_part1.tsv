@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+1	rpn502	SPAPB8E5.02c	15	19S proteasome regulatory subunit Rpn502	←ras1 localization [12553909] | ←SPAC1327.01c transcription | ←sst2 deubiquitination | ←SPAC2H10.01 transcription | ←rst2 transcription	
+1	trx1	SPAC7D4.07c	12	cytosolic thioredoxin Trx1	→mxr1 enzymatic [24118096] | →mxr2 enzymatic [24118096] | →cdc22 enzymatic [28640807] | →tpx1 enzymatic [22245228] | →pap1 enzymatic [22245228]	
+1	sst4	SPAC19A8.05c	9	sorting receptor for ubiquitinated membrane proteins, ESCRT 0 complex subunit Sst4	→nbr1 localization [26365378] | →lap2 localization [26365378] | →ape4 localization [34169534] | →ams1 localization [34169534] | ←sst2 deubiquitination	
+1	ape2	SPBC1921.05	8	vacuolar aminopeptidase Ape2	→lap2 localization [26365378] | ←nbr1 localization [26365378] | ←lap2 localization [26365378] | ←sst2 deubiquitination | ←ubp9 deubiquitination	
+1	lap2	SPCC1322.05c	7	vacuolar aminopeptidase Lap2	←pub1 localization [26365378] | ←sst6 localization [26365378] | ←sst4 localization [26365378] | ←sst2 localization [26365378] | ←ape2 localization [26365378]	
+1	map2	SPCC1795.06	7	P-factor pheromone Map2	→mam2 activation [22500108] | ←sxa2 proteolysis [8861202] | ←krp1 proteolysis [7813430] | ←fhl1 transcription | ←toe1 transcription	
+1	ams1	SPAC513.05	6	Class II alpha-mannosidase, subtype C, Ams1	←sst4 localization [34169534] | ←nbr1 localization [34169534] | ←deb1 transcription | ←res2 transcription | ←cdc10 transcription	
+1	lcf1	SPBC18H10.02	6	long-chain-fatty-acid-CoA ligase Lcf1	←cbf11 transcription [26366556] | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+1	aha1	SPBC1711.08	5	chaperone activator Aha1	→hsp90 activation [23664927] | ←klf1 transcription | ←hsf1 transcription | ←zas1 transcription | ←ubp15 deubiquitination	aha1→hsp90 binding（flag）
+1	cgs1	SPAC8C9.03	5	cAMP-dependent protein kinase regulatory subunit Cgs1	→pka1 inhibition [18621924;21869531] | ←pcr1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	cgs1→pka1 binding（flag）
+1	ape4	SPAC4F10.02	4	aspartyl metalloaminopeptidase Ape4	→cit1 enzymatic [20044953] | ←sst4 localization [34169534] | ←nbr1 localization [34169534] | ←ubp15 deubiquitination	
+1	bqt4	SPBC19C7.10	4	integral nuclear inner membrane protein Bqt4	→rap1 binding [19948484] | →bqt3 binding [19948484] | ←bqt3 binding [19948484] | ←cdc2 phosphorylation	bqt3→bqt4 other（flag）
+1	dmo2	SPAC1F7.14c	4	mitochondrial inner membrane protein chaperone/ protein-disulfide reductase, Dmo2	→cox2 other [39932033] | →tim17 enzymatic [39753782] | →tim22 enzymatic [39753782] | →cox20 enzymatic [39753782]	
+1	gpx1	SPBC32F12.03c	4	H2O2 scavenger glutathione peroxidase Gpx1	←pcr1 transcription [24224056] | ←trx1 enzymatic [18162174] | ←trx2 enzymatic [18162174] | ←atf1 transcription [24224056]	
+1	hus5	SPAC30D11.13	4	SUMO conjugating enzyme E2 Hus5/Ubc9	←pli1 sumoylation [15359282] | →rad52 sumoylation [11600706] | →pli1 sumoylation [21444718] | →nse2 sumoylation [21444718]	
+1	taf12	SPAC15A10.02	4	SAGA complex/transcription factor TFIID complex subunit A Taf12	←pab1 dephosphorylation [29079657] | ←ppa2 dephosphorylation [29079657] | ←gad8 phosphorylation [29079657] | ←cdc2 phosphorylation	
+1	ubi4	SPBC337.08c	4	protein modifier, ubiquitin	←ubc11 ubiquitination [23442800] | ←mug105 deubiquitination [29476094] | ←sst2 deubiquitination [34100774] | →sst2 inhibition [24787148]	
+1	bqt3	SPCC594.07c	3	bouquet formation protein Bqt3	←bqt4 binding [19948484] | →rap1 binding [19948484] | →bqt4 binding [19948484]	bqt3→bqt4 other（flag）
+1	cig1	SPCC4E9.02	3	G1/S-specific B-type cyclin Cig1	→rum1 phosphorylation [9430640;9303310] | ←srw1 proteolysis [10921876] | →cdc2 activation [9430640]	
+1	mat2-Pc	SPMTR.01	3	silenced P-specific transcription factor Pc	←map1 transcription [2328719] | ←pat1 transcription [2328719] | ←ste11 transcription [1657709]	
+1	pph3	SPBC26H8.05c	3	serine/threonine protein phosphatase PP4 catalytic subunit Pph3	←psy2 activation [28438891] | →maf1 dephosphorylation [31833215] | →rad21 dephosphorylation [28438891]	pph3→rad21 dephosphorylation（flag） | pph3→maf1 dephosphorylation（flag）
+1	rif1	SPAC6F6.17	3	telomere length regulator protein Rif1	→dis2 binding [24656819] | →sds21 binding [24656819] | ←cdc2 phosphorylation	
+1	rpl1201	SPCC16C4.13c	3	60S ribosomal protein L12.1/L12A, ribophagy receptor	←set11 methylation [18195021] | ←fhl1 transcription | ←ubp15 deubiquitination	
+1	scs22	SPAC17C9.12	3	VAP family protein Scs22	←epr1 binding [32735772] | ←fep1 transcription | ←gsf1 transcription	
+1	set11	SPCC1223.04c	3	ribosomal protein lysine methyltransferase Set11	→rpl1201 methylation [18195021] | →rpl1202 methylation [18195021] | ←lkh1 phosphorylation	
+1	snf21	SPAC1250.01	3	RSC-type complex ATPase Snf21	→ssl3 binding [32277274] | ←lkh1 phosphorylation | ←rsv2 transcription	
+1	spo12	SPAC3F10.15c	3	Spo12 family nuclear protein	←sep1 transcription [18057023] | ←sak1 transcription | ←cdc2 phosphorylation	
+1	sre2	SPBC354.05c	3	DNA-binding transcription factor, membrane-tethered Sre2	←dsc1 ubiquitination [21504829] | ←rbd2 proteolysis [27655872] | ←ubp9 deubiquitination	
+1	ssc1	SPAC664.11	3	PAM complex ATPase motor/mitochondrial [2Fe-2S] cluster assembly chaperone Ssc1	←jac1 activation [26545917] | ←hsf1 transcription | ←reb1 transcription	
+1	sst6	SPAC11H11.01	3	ESCRT I complex subunit Vps23	→nbr1 localization [26365378] | →lap2 localization [26365378] | ←lkh1 phosphorylation	
+1	sti1	SPCC645.14c	3	chaperone activator/inhibitor Sti1	→hsp90 inhibition [23664927] | ←hsf1 transcription | ←ubp15 deubiquitination	sti1→hsp90 binding（flag）
+1	tif471	SPAC17C9.03	3	translation initiation factor eIF4G	←ulp2 desumoylation [24818994] | ←dsk1 phosphorylation | ←lkh1 phosphorylation	
+1	tom70	SPAC6B12.12	3	mitochondrial TOM complex targeting sequence receptor subunit Tom70	←mim2 localization [33138913] | ←mim1 localization [33138913] | ←ubp15 deubiquitination	
+1	ulp2	SPAC17A5.07c	3	SUMO deconjugating cysteine peptidase Ulp2	→pmt3 desumoylation [24818994] | →tif471 desumoylation [24818994] | ←cdc2 phosphorylation	
+1	yih1	SPAC27E2.02	3	eIF2alpha (Gcn2) kinase inhibitor (human IMPACT homolog) Yih1	→gcn1 inhibition [24333428] | ←ubp9 deubiquitination | ←ubp4 deubiquitination	
+1	ync13	SPAC11E3.02c	3	Munc family exocytic/endocytic regulator Ync13	←rng10 binding [41144523] | ←rga7 binding [41144523] | ←lkh1 phosphorylation	
+1	ade6	SPCC1322.13	2	phosphoribosylaminoimidazole carboxylase Ade6	←pcr1 transcription [15292231] | ←atf1 transcription [15292231]	
+1	alp1	SPBC11C11.04c	2	tubulin specific chaperone cofactor D, Alp1	→nda3 other [9450991] | ←sak1 transcription	
+1	alp31	SPAC8E11.07c	2	tubulin specific chaperone cofactor A, Alp31	→nda3 other [10978278] | ←pap1 transcription	
+1	arf6	SPBC1539.08	2	Arf family GTPase Arf6	←syt22 activation [34958661] | →cdr2 binding [34958661]	
+1	bdf1	SPCC1450.02	2	Swr1 complex bromodomain subunit Bdf1	→tdk1 binding [39485795] | ←SPAC3F10.12c transcription	
+1	brl1	SPCC1919.15	2	histone H2B-K119 ubiquitin ligase complex (HULC) subunit, ubiquitin-protein ligase E3 Brl1	←rhp6 ubiquitination [17363370] | →htb1 ubiquitination [17363370]	
+1	bzz1	SPBC12C2.05c	2	F-BAR domain protein Bzz1	→wsp1 binding [21885283] | ←ubp5 deubiquitination	
+1	cdc20	SPBC25H2.13c	2	DNA polymerase epsilon catalytic subunit Pol2	←fcp1 dephosphorylation [25883047] | ←skp1 proteolysis [23349636]	
+1	cdc4	SPAP8A3.08	2	myosin II essential light chain	←rng2 binding [21376595] | ←sak1 transcription	
+1	cdc45	SPAC17D4.02	2	DNA replication pre-initiation complex subunit Cdc45	←cds1 phosphorylation [34108240] | ←atf1 transcription	
+1	ceg1	SPBC2F12.08c	2	mRNA guanylyltransferase Ceg1	←spt5 binding [24939935] | ←rpb1 binding [11387325]	
+1	cha4	SPBC1683.13c	2	DNA-binding transcription factor, amino acid sensing, Cha4	←oca2 phosphorylation [20404084] | ←fep1 transcription	oca2→cha4 binding（flag）
+1	cki1	SPBC1347.06c	2	serine/threonine protein kinase (CK1 family) Cki1	→dss1 phosphorylation [37463013] | →its3 phosphorylation [9873063]	
+1	cmk2	SPAC23A1.06c	2	MAPK-activated protein kinase Cmk2	←sty1 phosphorylation [11886858] | ←cdc2 phosphorylation	
+1	cnd1	SPBC776.13	2	condensin complex non-SMC subunit Cnd1	←cut15 localization [18362178] | ←zas1 transcription [29735745]	
+1	cox2	SPMIT.11	2	cytochrome c oxidase subunit 2	←dmo2 other [39932033] | ←cox18 localization [16911509]	
+1	csn4	SPAC22A12.03c	2	COP9/signalosome complex subunit Csn4	→cul3 neddylation [11504566] | ←fhl1 transcription	
+1	cut3	SPBC146.03c	2	condensin complex SMC subunit Smc4	←cdc2 phosphorylation [10485849] | ←pli1 sumoylation [31072933]	
+1	dak2	SPAC977.16c	2	dihydroxyacetone kinase Dak2	←tup11 transcription [20396879] | ←loz1 transcription [31515876]	
+1	dam1	SPAC589.08c	2	DASH complex subunit Dam1	←plo1 phosphorylation [22375062] | ←sre1 transcription	
+1	dhc1	SPAC1093.06c	2	dynein heavy chain, minus-end directed microtubule motor Dhc1	←num1 binding [16624923] | ←dsk1 phosphorylation	
+1	dis1	SPCC736.14	2	TOG/XMAP215 microtubule plus end tracking polymerase Dis1	←clp1 dephosphorylation [34080538] | ←cdc2 phosphorylation	
+1	dnm1	SPBC12C2.08	2	mitochondrial dynamin family scission GTPase Dnm1	←yta4 inhibition [37590302] | ←ubp4 deubiquitination	
+1	ede1	SPBC800.10c	2	endocytic scaffold and endocytic marker protein Ede1	←yap18 binding [39316607] | ←syp1 binding [39316607]	
+1	epr1	SPAC6B12.08	2	Atg8-interacting ER-phagy receptor Epr1	→scs2 binding [32735772] | →scs22 binding [32735772]	
+1	erf2	SPBC3H7.09	2	palmitoyltransferase Erf2	→ras1 other [23843742] | →rho3 other [23843742]	
+1	ers1	SPCC1393.05	2	RNA-silencing factor Ers1	←swi6 binding [22474355] | →hrr1 binding [22474355]	
+1	est1	SPBC2D10.13	2	telomerase regulator Est1	→trt1 activation [12676088] | ←mmi1 binding	
+1	fsh2	SPAC22A12.06c	2	serine hydrolase-like, human TSTD2 and OVCA2 ortholog, unknown biological role, implicated in co-factor metabolism	←cbf11 transcription [26366556] | ←sre1 transcription	
+1	gyp3	SPCC4G3.09c	2	RabGAP Gyp3	←spa2 binding [40931936] | →ypt2 inhibition [40931936]	
+1	hal3	SPAC15E1.04	2	thymidylate synthase / phosphopantothenoylcysteine decarboxylase / protein phosphatase inhibitor moonlighting protein Hal3/Tds1	→pzh1 inhibition [23962284] | ←fhl1 transcription	

@@ -60,6 +60,10 @@ def pombase_aliases() -> dict[str, set[str]]:
         out[(r.gene_name or r.gene_systematic_id).upper()] = {n for n in names if len(n) >= 3}
     for key, g in complex_groups.groups().items():
         out[key] = set(g["aliases"]) | {g["label"]}
+    if PROTEIN_NAMES.exists():   # 手で足した名前（PCNA → pcn1 など）と PomBase の別名
+        with open(PROTEIN_NAMES, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                out.setdefault(r["gene"].strip().upper(), set()).add(r["name"].strip())
     return out
 
 

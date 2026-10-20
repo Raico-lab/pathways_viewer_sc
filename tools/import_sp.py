@@ -153,6 +153,10 @@ def write_protein_names(synonyms: list[tuple[str, str]], proteins: pd.DataFrame)
     """PomBase の別名を data/sp/protein_names.csv（name,gene,note）に書く。文献の照合（tools/verify_literature.py）が引く。"""
     DATA.mkdir(parents=True, exist_ok=True)
     rows = [(s, g, "PomBase の別名") for s, g in synonyms if s.upper() != g.upper()]
+    manual = ROOT / "sample_data" / "sp" / "protein_names.csv"   # 手で足した名前（PCNA → pcn1、histone H3 → hht1 など）
+    if manual.exists():
+        table = pd.read_csv(manual, dtype=str, keep_default_na=False)
+        rows = [tuple(r) for r in table[["name", "gene", "note"]].itertuples(index=False)] + rows
     pd.DataFrame(rows, columns=["name", "gene", "note"]).to_csv(PROTEIN_NAMES_OUT, index=False)
     print(f"別名: {len(rows)} 件 → {PROTEIN_NAMES_OUT.relative_to(ROOT)}")
 

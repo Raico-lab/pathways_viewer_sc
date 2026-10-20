@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+1	lcf2	SPBP4H10.11c	2	long-chain-fatty-acid-CoA ligase	←cbf11 transcription [26366556] | ←sre1 transcription	
+1	ltc1	SPBC20F10.07	2	sterol transfer protein Ltc1	←oca3 localization [40124504] | ←emc3 localization [40124504]	
+1	mad1	SPBC3D6.04c	2	Mad2 receptor at unattached kinetochores, Mad1	→mad2 binding [24477934] | ←bub1 binding [31257143]	
+1	mak3	SPCC74.06	2	phosphorelay sensor kinase Mak3	→mpr1 phosphorylation [11758939] | ←fhl1 transcription	
+1	map1	SPAC11E3.06	2	DNA-binding transcription factor, MADS-box Map1	→mat2-Pc transcription [2328719] | ←cdc10 transcription	
+1	mat1-Mi	SPBC23G7.17c	2	M-specific trancription factor Mi	→mei3 transcription [30089908] | ←ste11 transcription [1657709]	
+1	mat2-Pi	SPMTR.02	2	silenced P-specific transcription factor Pi	→mei3 transcription [30089908] | ←ste11 transcription [1657709]	
+1	mcp7	SPAC13A11.03	2	meiosis specific coiled-coil protein Mcp7	←mmi1 binding [28765164] | ←php3 transcription	
+1	mde2	SPBC31F10.08	2	meiotic double-strand break formation protrin Mde2	←mei4 transcription [10747048] | ←toe1 transcription	
+1	mde5	SPAC25H1.09	2	glycosyl hydrolase family 13, meiosis specific, Mde5	←mei4 transcription [10747048] | ←lkh1 phosphorylation	
+1	mim2	SPBC409.23	2	mitochondrial MIM complex subunit Mim2	→atg43 localization [33138913] | →tom70 localization [33138913]	
+1	mkh1	SPAC1F3.02c	2	MEK kinase (MEKK) Mkh1	→pek1 phosphorylation [10365961] | ←cdc2 phosphorylation	
+1	moa1	SPAC15E1.07c	2	meiosis specific kinetochore regulator (Meikin) Moa1	→plo1 binding [28497540] | ←cnp3 binding [19758558]	
+1	mto1	SPCC417.07c	2	gamma tubulin complex linker Mto1	→gtb1 binding [19001497] | ←cdc2 phosphorylation	
+1	mug72	SPCC1902.02	2	oxidoreductase	←sid2 phosphorylation [23394829] | ←sid1 phosphorylation [23394829]	
+1	mxr2	SPBC216.04c	2	peptide-methionine (R)-S-oxide reductase MsrB	←trx1 enzymatic [24118096] | ←pap1 transcription	
+1	nat10	SPAC20G8.09c	2	rRNA/tRNA cytidine N-acetyltransferase	←tan1 binding [38295128] | ←sfp1 transcription	
+1	nrd1	SPAC2F7.11	2	RNA-binding protein Nrd1	←pmk1 phosphorylation [19279143] | ←sak1 transcription	
+1	num1	SPBC216.02	2	meiotic cortical anchoring factor for dynein Mcp5/Num1	→dhc1 binding [16624923] | ←mmi1 binding	
+1	orc1	SPBC29A10.15	2	origin recognition complex subunit Orc1	←ark1 phosphorylation [21712547] | ←cdc2 phosphorylation	
+1	pir2	SPBC725.08	2	MTREC (exosome adaptor) complex zf-C2H2 type zinc finger subunit Pir2	←red1 binding [36002457] | ←dsk1 phosphorylation	
+1	pku70	SPCC126.02c	2	Ku70 (human XRCC6 ortholog) Pku70	←pli1 sumoylation [18031226] | ←deb1 transcription	
+1	pos1	SPAC16E8.08	2	Spa2 interacting protein Pos1	←sid2 phosphorylation [23394829] | →spa2 binding [40931936]	
+1	psy2	SPBC216.01c	2	serine/threonine protein phosphatase PP4 regulatory subunit 3 Psy2	→pph3 activation [28438891] | ←cdc2 phosphorylation	
+1	ptc4	SPAC4A8.03c	2	mitochondrial serine/threonine protein phosphatase PP2C catalytic subunit Ptc4	→sty1 dephosphorylation [22139357] | ←php3 transcription	
+1	rad8	SPAC13G6.01c	2	ATP-dependent chromatin remodeller/ubiquitin-protein ligase E3 Rad8	→pcn1 ubiquitination [27151298] | ←fhl1 transcription	
+1	rbd1	SPBC13E7.11	2	mitochondrial rhomboid family peptidase Rbd1	→msp1 proteolysis [20621843] | ←zas1 transcription	
+1	rfp1	SPAC19A8.10	2	SUMO-targeted ubiquitin-protein ligase subunit Rfp1	→pmt3 ubiquitination [28552615] | ←ubp4 deubiquitination	
+1	rgs1	SPAC22F3.12c	2	regulator of G-protein signaling Rgs1	←ste11 transcription [11554925] | ←mmi1 binding	
+1	rpl42	SPAC15E1.03	2	60S ribosomal protein L36/L42	←set13 methylation [20444689] | ←fhl1 transcription	
+1	rpn8	SPCC1682.10	2	19S proteasome regulatory subunit Rpn8	←imp1 localization [25963819] | ←ubp4 deubiquitination	
+1	rps601	SPAC13G6.07c	2	40S ribosomal protein S6	←psk1 phosphorylation [22976295] | ←fhl1 transcription	
+1	rqh1	SPAC2G11.12	2	RecQ type DNA helicase Rqh1	←pli1 sumoylation [18031226] | ←nse2 sumoylation [18031226]	
+1	rrn7	SPBC336.09c	2	RNA polymerase I and II general transcription initiation factor subunit Rrn7	←cka1 phosphorylation [25410910] | ←fhl1 transcription	
+1	ryh1	SPAC4C5.02c	2	Rab family GTPase Ryh1	←ric1 activation [21035342] | ←rgp1 activation [21035342]	
+1	sck2	SPAC22E12.14c	2	serine/threonine protein kinase S6K family Sck2	←tor2 phosphorylation [22976295] | →ppk18 phosphorylation [26776736]	
+1	scs2	SPBC16G5.05c	2	VAP family protein Scs2	←epr1 binding [32735772] | ←mca1 transcription	
+1	seb1	SPAC222.09	2	poly(A)site selection protein Seb1	←rpb1 binding [28367989] | ←dsk1 phosphorylation	
+1	skb15	SPCC16C4.08c	2	p21 activated protein kinase inhibitor Skb15	→shk1 inhibition [11389855] | ←sfp1 transcription	
+1	spd2	SPAC3F10.19	2	ribonucleotide reductase (RNR) inhibitor family	←ddb1 proteolysis [24652833] | ←deb1 transcription	
+1	ssm4	SPAC27D7.13c	2	dynactin microtubule-binding subunit, p150-Glued Ssm4	←pab2 binding [20622014] | ←mmi1 binding [16823445]	
+1	suc1	SPBC1734.14c	2	cyclin-dependent protein kinase regulatory subunit Suc1	→gar1 phosphorylation [9211981] | →cdc2 activation [3322810]	
+1	syt22	SPAC11E3.11c	2	ArfGEF Syt22	←pom1 phosphorylation [25720772] | →arf6 activation [34958661]	
+1	tif225	SPAC8C9.15c	2	translation initiation factor eIF2B epsilon subunit	←tif211 inhibition [31048492] | →tif211 activation [27627185]	
+1	ubc13	SPAC11E3.04c	2	ubiquitin conjugating enzyme E2 Ubc13	←uba1 ubiquitination [23416107] | →nbr1 ubiquitination [26365378]	
+1	wis2	SPAC1B3.03c	2	cyclophilin family peptidyl-prolyl cis-trans isomerase Wis2	←pap1 transcription [27664222] | ←hsf1 transcription	
+1	SPAC16E8.05c	SPAC16E8.05c	1	Schizosaccharomyces specific protein Mde1	←mei4 transcription [10747048]	
+1	SPAC977.05c	SPAC977.05c	1	Velum formation protein 1-like conserved fungal family	←loz1 transcription [24003116]	
+1	SPBC1348.06c	SPBC1348.06c	1	Velum formation protein 1-like conserved fungal family	←loz1 transcription [24003116]	
+1	SPBPB2B2.05	SPBPB2B2.05	1	class I glutamine amidotransferase family protein	←pho7 transcription [23231582]	
+1	SPBPB2B2.15	SPBPB2B2.15	1	Velum formation protein 1-like conserved fungal family	←loz1 transcription [24003116]	
+1	SPCC569.05c	SPCC569.05c	1	plasma membrane spermidine family transmembrane transporter	←loz1 transcription [31515876]	
+1	akr1	SPAC2F7.10	1	palmitoyltransferase Akr1	→tht1 other [36650056]	
+1	apc11	SPAC343.03	1	anaphase-promoting complex ubiquitin -protein ligase E3 subunit Apc11	→cut2 ubiquitination [10651900]	
+1	arg1	SPCC777.09c	1	acetylornithine aminotransferase	←fil1 transcription [29432178]	
+1	arp8	SPAC664.02c	1	Ino80 complex actin-like protein Arp8	←hhp2 phosphorylation [39387272]	
+1	asn1	SPBC119.10	1	asparagine synthetase	←fil1 transcription [29432178]	
+1	atg1	SPCC63.08c	1	autophagy serine/threonine protein kinase Atg1	←atg11 activation [32909946]	
+1	atg11	SPAC7D4.04	1	autophagy associated protein kinase regulator Atg11	→atg1 activation [32909946]	
+1	atg13	SPAC4F10.07c	1	autophagy associated protein Atg13	←psk1 binding [34499159]	
+1	bio2	SPCC1235.02	1	biotin synthase	←cbf11 transcription [27687771]	
+1	cam1	SPAC3A12.14	1	calmodulin Cam1	←pcp1 binding [38985524]	
+1	cbc1	SPAC6G10.07	1	nuclear cap-binding complex large subunit	←clr4 methylation [28143796]	
+1	cbp1	SPBC1105.04c	1	CENP-B homolog Cbp1, domesticated transposable element	→mat1-Mc binding [22042869]	
+1	cdc123	SPAP27G11.03	1	translation initiation factor eIF2 assembly protein	→tif213 other [35796993]	
+1	chr4	SPBC1289.01c	1	SEL1/TPR repeat protein1, 3-beta-glucan synthase regulatory factor Chf3/Chr4	←dsk1 phosphorylation [32062975]	
+1	ckb1	SPAC1851.03	1	CK2 family regulatory subunit Ckb1	→cka1 activation [25410910]	

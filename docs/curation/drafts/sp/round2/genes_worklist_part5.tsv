@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+2	fhl1	SPAC1142.08	269	DNA-binding forkhead transcription factor for ribosomal proteins Fhl1	→rps1502 transcription | →rps601 transcription | →rps1102 transcription | →rpl44 transcription | →rps2401 transcription	
+2	php3	SPAC23C11.08	182	CCAAT-binding transcription factor complex subunit B, histone fold, Php3	→ght3 transcription | →SPAC1F8.08 transcription | →SPAC11D3.19 transcription | →mfs2 transcription | →SPAC11D3.06 transcription	
+2	sfp1	SPAC16.05c	140	DNA-binding transcription factor for ribosome biogenesis Sfp1	→rps1002 transcription | →rpl2302 transcription | →rpl3402 transcription | →rps1501 transcription | →rpl2402 transcription	
+2	sak1	SPAC3G9.14	120	DNA-binding transcription factor Sak1	←php3 transcription | →ght3 transcription | →cpn1 transcription | →rcl1 transcription | →nrd1 transcription	
+2	deb1	SPAC1B1.01	118	DNA-binding transcription factor Deb1/Rdp1	→rad51 transcription [11073995] | →atp25 transcription | →pas1 transcription | →Tf2-1 transcription | →thi9 transcription	
+2	adn2	SPBC1289.10c	107	DNA-binding transcription factor Adn2	←cdc2 phosphorylation | →SPAC1F8.08 transcription | →SPAC1A6.11 transcription | →SPAC56F8.15 transcription | →igo1 transcription	
+2	adn3	SPCC1494.10	85	DNA-binding transcription factor Adn3	→ght3 transcription | →SPAC1A6.11 transcription | →SPAC56F8.15 transcription | →igo1 transcription | →rds1 transcription	
+2	zas1	SPBC1198.04c	83	transcription regulator Zas1 OR transcription regulator Zas1	→cnd1 transcription [29735745] | →SPBC1652.02 transcription [29735745] | →peg1 transcription [29735745] | →SPAC644.09 transcription [29735745] | →pat10 transcription [29735745]	
+2	toe1	SPAC1399.05c	71	DNA-binding transcription factor, zf-fungal binuclear cluster type, Toe1	→urg1 transcription [23695302] | →urg2 transcription [23695302] | →urg3 transcription [23695302] | →ura6 transcription [23695302] | →uck2 transcription [23695302]	
+2	hsr1	SPAC3H1.11	52	DNA-binding transcription factor Hsr1	→SPAC56F8.15 transcription | →ppk1 transcription | →bdf2 transcription | →hxk2 transcription | →mug153 transcription	
+2	toe3	SPAPB24D3.01	48	DNA-binding transcription factor	→SPAC977.15 transcription | →ght3 transcription | →SPAC11D3.06 transcription | →SPAC5H10.04 transcription | →arp3 transcription	
+2	SPBC16G5.17	SPBC16G5.17	43	DNA-binding transcription factor, zf-fungal binuclear cluster type	→SPAC977.15 transcription | →SPAC13C5.04 transcription | →SPAPB1A10.08 transcription | →efn3 transcription | →its3 transcription	
+2	teb1	SPAC13G7.10	42	DNA-binding transcription factor Teb1	←zas1 transcription [29735745] | ←toe1 transcription | →bdf2 transcription | →upf3 transcription | →trx1 transcription	
+2	mca1	SPAPB1A11.04c	36	DNA-binding transcription factor, zf-fungal binuclear cluster type, meiosis-specific copper activator, Mca1	→loc1 transcription | →tif313 transcription | →trm112 transcription | →meu29 transcription | →pcf3 transcription	
+2	SPAC3H8.08c	SPAC3H8.08c	32	DNA-binding transcription factor	→SPAC212.12 transcription | →SPAC977.15 transcription | →SPAC5H10.04 transcription | →rad15 transcription | →ppk8 transcription	
+2	SPAC11D3.17	SPAC11D3.17	28	DNA-binding transcription factor, zf-fungal binuclear cluster type	→hsp3104 transcription | →oxp1 transcription | →dgc1 transcription | →SPAC56F8.13 transcription | →SPAC56F8.15 transcription	
+2	moc3	SPAC821.07c	27	DNA-binding transcription factor Moc3	→SPAC17A2.11 transcription | →rrp1 transcription | →SPAC17A2.10c transcription | →pma1 transcription | →pfl2 transcription	
+2	pfl2	SPAPB15E9.01c	26	cell surface glycoprotein, flocculin Pfl2	←SPAC1327.01c transcription | ←teb1 transcription | ←sfp1 transcription | ←pcr1 transcription | ←php3 transcription	
+2	SPBC56F2.05c	SPBC56F2.05c	23	DNA-binding transcription factor	←esc1 transcription | →SPAC5H10.07 transcription | →pof15 transcription | →adh4 transcription | →sld3 transcription	
+2	fhn1	SPBC1685.13	23	eisosome assembly protein Fhn1	←SPAC1327.01c transcription | ←toe2 transcription | ←teb1 transcription | ←sst2 deubiquitination | ←pcr1 transcription	
+2	prt1	SPBC530.05	23	DNA-binding transcription factor Prt1	←SPAC3H8.08c transcription | ←SPBC16G5.17 transcription | →SPAC56F8.15 transcription | →mug116 transcription | →bdf2 transcription	
+2	SPAC56F8.15	SPAC56F8.15	21	Schizosaccharomyces pombe specific protein	←SPAC11D3.17 transcription | ←pcr1 transcription | ←php3 transcription | ←fep1 transcription | ←cuf1 transcription	
+2	SPAC3F10.12c	SPAC3F10.12c	20	DNA-binding transcription factor	→SPAC24B11.14 transcription | →wis4 transcription | →ogm2 transcription | →rpc17 transcription | →tif5 transcription	
+2	bdf2	SPAC631.02	20	BET family double bromodomain protein Bdf2	←dsk1 phosphorylation | ←teb1 transcription | ←pcr1 transcription | ←php3 transcription | ←fep1 transcription	
+2	rsv2	SPBC1105.14	20	DNA-binding transcription factor Rsv2	←fep1 transcription | →bdf2 transcription | →lem2 transcription | →rog1 transcription | →SPAPB15E9.06 transcription	
+2	tps1	SPAC328.03	20	alpha,alpha-trehalose-phosphate synthase [UDP-forming]	←teb1 transcription | ←sst2 deubiquitination | ←pcr1 transcription | ←php3 transcription | ←hsf1 transcription	
+2	acp2	SPAC631.01c	19	F-actin capping protein beta subunit Acp2	←teb1 transcription | ←pcr1 transcription | ←php3 transcription | ←fep1 transcription | ←hsf1 transcription	
+2	plb1	SPAC1A6.04c	19	phospholipase B homolog Plb1	←toe2 transcription | ←teb1 transcription | ←sfp1 transcription | ←pcr1 transcription | ←php3 transcription	
+2	SPAC26F1.11	SPAC26F1.11	18	dubious	←SPAC11D3.17 transcription | ←SPAC1327.01c transcription | ←teb1 transcription | ←sfp1 transcription | ←pcr1 transcription	
+2	esc1	SPAC56F8.16	17	DNA-binding transcription factor, sexual differentiation inducing Esc1	→SPAC56F8.15 transcription | →hsr1 transcription | →mug8 transcription | →hob2 transcription | →tps1 transcription	
+2	pma1	SPAC1071.10c	17	plasma membrane P-type proton exporting ATPase, P3-type Pma1	←dsk1 phosphorylation | ←SPAC1327.01c transcription | ←toe2 transcription | ←pcr1 transcription | ←php3 transcription	
+2	rgt1	SPCC320.03	17	DNA-binding transcription factor Rgt1	→SPAC1F8.08 transcription | →SPAC56F8.15 transcription | →pof15 transcription | →hxk2 transcription | →pdc101 transcription	
+2	SPBC32H8.15	SPBC32H8.15	16	dubious	←toe2 transcription | ←teb1 transcription | ←sfp1 transcription | ←pcr1 transcription | ←php3 transcription	
+2	SPCC1235.01	SPCC1235.01	16	cell surface glycoprotein	←fhl1 transcription | ←teb1 transcription | ←pcr1 transcription | ←php3 transcription | ←fep1 transcription	
+2	dbl4	SPAC328.02	16	ubiquitin-protein ligase E3 Dbl4	←teb1 transcription | ←pcr1 transcription | ←php3 transcription | ←hsf1 transcription | ←phx1 transcription	
+2	tdh1	SPBC32F12.11	16	glyceraldehyde-3-phosphate dehydrogenase Tdh1	←dsk1 phosphorylation | ←lkh1 phosphorylation | ←teb1 transcription | ←deb1 transcription | ←pcr1 transcription	
+2	SPBC36.02c	SPBC36.02c	15	spermidine family transmembrane transporter	←pap1 transcription [27664222] | ←toe2 transcription | ←teb1 transcription | ←pcr1 transcription | ←php3 transcription	
+2	eta2	SPAC31G5.10	15	RNA polymerase I termination factor, Myb family Eta2	←pcr1 transcription | ←res2 transcription | ←php3 transcription | ←SPAC2H10.01 transcription | ←phx1 transcription	
+2	SPAC22F8.03c	SPAC22F8.03c	14	Schizosaccharomyces pombe specific protein	←toe2 transcription | ←php3 transcription | ←phx1 transcription | ←sak1 transcription | ←hsr1 transcription	
+2	SPAC26H5.09c	SPAC26H5.09c	14	gfo/idh/mocA family NAD(P)H oxidoreductase family, implicated in transcription	←teb1 transcription | ←sst2 deubiquitination | ←sak1 transcription | ←hsr1 transcription | ←rst2 transcription	
+2	mug115	SPAC56F8.14c	14	Schizosaccharomyces pombe specific protein Mug115	←pcr1 transcription | ←php3 transcription | ←cuf1 transcription | ←phx1 transcription | ←sak1 transcription	
+2	rrp1	SPAC17A2.12	14	ATP-dependent chromatin remodeler/ ubiquitin-protein ligase E3	←toe2 transcription | ←teb1 transcription | ←pcr1 transcription | ←php3 transcription | ←hsf1 transcription	
+2	bfr1	SPCC18B5.01c	13	plasma membrane brefeldin A efflux transporter Bfr1	←pap1 transcription [22840777] | ←atf1 transcription [9585505] | ←sst2 deubiquitination | ←pcr1 transcription | ←SPAC3H8.08c transcription	
+2	mug153	SPACUNK4.19	13	Schizosaccharomyces pombe specific protein	←pcr1 transcription | ←php3 transcription | ←zip1 transcription | ←hsf1 transcription | ←phx1 transcription	
+2	SPAC1327.01c	SPAC1327.01c	12	DNA-binding transcription factor, zf-fungal binuclear cluster type	→pof15 transcription | →mae1 transcription | →pma1 transcription | →pfl2 transcription | →rpn502 transcription	
+2	SPAC17A2.11	SPAC17A2.11	12	Schizosaccharomyces pombe specific protein	←toe2 transcription | ←pcr1 transcription | ←php3 transcription | ←phx1 transcription | ←sak1 transcription	
+2	SPAC27D7.11c	SPAC27D7.11c	12	But2 family protein, similar to cell surface molecules	←toe2 transcription | ←pcr1 transcription | ←php3 transcription | ←SPAC2H10.01 transcription | ←phx1 transcription	
+2	SPACUNK4.15	SPACUNK4.15	12	2',3'-cyclic-nucleotide 3'-phosphodiesterase	←toe2 transcription | ←pcr1 transcription | ←fep1 transcription | ←sak1 transcription | ←hsr1 transcription	
+2	SPCC417.15	SPCC417.15	12	dubious	←pcr1 transcription | ←php3 transcription | ←fep1 transcription | ←phx1 transcription | ←sak1 transcription	
+2	SPCC417.16	SPCC417.16	12	mitochondrial protein, implicated in respiratory complex assembly	←pcr1 transcription | ←php3 transcription | ←fep1 transcription | ←phx1 transcription | ←sak1 transcription	
+2	but2	SPBC3D6.02	12	But2 family protein But2, similar to cell surface molecules	←toe2 transcription | ←pcr1 transcription | ←php3 transcription | ←sak1 transcription | ←hsr1 transcription	
+2	duc1	SPCC594.01	12	plasma membrane phosphatidylinositol-4,5-bisphosphate binding protein Duc1	←dsk1 phosphorylation | ←res2 transcription | ←phx1 transcription | ←sak1 transcription | ←hsr1 transcription	
+2	pvg1	SPAC8F11.10c	12	Golgi pyruvyltransferase Pvg1	←sst2 deubiquitination | ←hsf1 transcription | ←rst2 transcription | ←adn2 transcription | ←ubp9 deubiquitination	
+2	SPAC17A2.10c	SPAC17A2.10c	11	dubious	←toe2 transcription | ←php3 transcription | ←phx1 transcription | ←sak1 transcription | ←hsr1 transcription	
+2	SPAC27E2.11c	SPAC27E2.11c	11	Schizosaccharomyces specific protein, GPI anchored	←fhl1 transcription | ←teb1 transcription | ←pcr1 transcription | ←fep1 transcription | ←prz1 transcription	
+2	ght4	SPBC1683.08	11	plasma membrane hexose:proton symporter, unknown specificity Ght4	←sst2 deubiquitination | ←php3 transcription | ←sak1 transcription | ←prr1 transcription | ←adn2 transcription	
+2	ptr2	SPBC13A2.04c	11	plasma membrane PTR family peptide transmembrane transporter Ptr2	←sst2 deubiquitination | ←php3 transcription | ←esc1 transcription | ←rst2 transcription | ←prr1 transcription	
+2	SPCC576.17c	SPCC576.17c	10	pyridoxamine/pyridoxine/pyridoxal transmembrane transporter	←php3 transcription | ←hsr1 transcription | ←moc3 transcription | ←prr1 transcription | ←ntu1 transcription	
+2	efn2	SPAC1039.02	10	extracellular 5'-nucleotidase, human NT5E family Efn2	←pcr1 transcription | ←php3 transcription | ←hsr1 transcription | ←rst2 transcription | ←prr1 transcription	
+2	eis1	SPCC63.14	10	eisosome assembly protein Eis1	←sst2 deubiquitination | ←res2 transcription | ←adn2 transcription | ←fkh2 transcription | ←ubp9 deubiquitination	
+2	grt1	SPBPB8B6.04c	10	DNA-binding transcription factor Grt1	←toe2 transcription | ←deb1 transcription | ←SPAC3H8.08c transcription | ←SPBC16G5.17 transcription | →efn2 transcription	
+2	mfs3	SPBC36.03c	10	plasma membrane spermidine transmembrane transporter Mfs3	←toe2 transcription | ←sst2 deubiquitination | ←hsf1 transcription | ←rst2 transcription | ←adn2 transcription	
+2	mug114	SPAC4F8.08	10	Schizosaccharomyces pombe specific protein Mug114	←pcr1 transcription | ←phx1 transcription | ←sak1 transcription | ←hsr1 transcription | ←rst2 transcription	
+2	pmc1	SPAPB2B4.04c	10	plasma membrane P-type ATPase, calcium transporting, P2 type, Pmc1	←sst2 deubiquitination | ←pcr1 transcription | ←php3 transcription | ←prz1 transcription | ←ubp9 deubiquitination	
+2	tps3	SPACUNK4.16c	10	alpha,alpha-trehalose-phosphate synthase	←dsk1 phosphorylation | ←sst2 deubiquitination | ←hsf1 transcription | ←zas1 transcription | ←adn2 transcription	
+2	SPAC110.06	SPAC110.06	9	dubious	←php3 transcription | ←phx1 transcription | ←sak1 transcription | ←hsr1 transcription | ←rst2 transcription	
+2	SPAC25B8.12c	SPAC25B8.12c	9	HAD superfamily hydrolase, unknown role	←pcr1 transcription | ←php3 transcription | ←fep1 transcription | ←adn2 transcription | ←gsf1 transcription	

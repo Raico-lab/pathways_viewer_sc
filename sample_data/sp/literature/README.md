@@ -12,3 +12,15 @@
 - 探して見つからなかった記録は `docs/curation/sp/genes_not_found.csv`（遺伝子ごと、一次調査）と
   `docs/curation/sp/pairs_not_found.csv`（オルソログ対ごと、二次調査）
 - DB の作り直しは `.venv/bin/python tools/import_sources.py --species sp`、論文の一覧は `tools/fetch_paper_list.py --species sp`
+
+## 記録
+- 2026-10-20〜21 一次調査 1 回目（`verified_sp_round1.csv`、717 行）: 作業一覧の区分 1 の上位 400 遺伝子を、エージェント 6 つが
+  `docs/curation/drafts/rules_genes_sp.md` の決まりで下書きした（1 遺伝子 5 分の目安、分裂酵母の論文だけ）。下書き 1,004 判定のうち
+  「両方の遺伝子に言及」968（本文からの引用 5 を含む）。要旨がタンパク質名で書く行（PCNA・PKA・ヒストン H3 など）は
+  `sample_data/sp/protein_names.csv` と `data/sp/complex_groups.csv`（TORC1・TORC2・カルシニューリン・APC/C・CK2）を作って通した。
+  残った「片方だけ言及」16 行（M 因子・P 因子・mat2-Pc・TORC1 としか書かない論文など）と、要旨に分裂酵母の語のない 2 行（cnp20）は落とした。
+  confirm 469・new 208・correct 24・flag 13・reject 3。見つからず 21 遺伝子。文献で確認した遺伝子 0 → 577（11.3%）。
+  下書き（引用の一文つき）と照合の結果は Google Drive の PombePathway調査/2026-10-20_一次調査1回目/。
+  気づいたこと: 候補（PomBase の GO・BioGRID）の PMID の要旨に遺伝子名が出ない組が多い（本文か補足表に基づく注釈）。出芽酵母の論文が
+  候補に混ざっていた（yap18・bch1・phb1）。記録と向きが逆だった組（atf1 → sty1、mrc1 → rad3・tel1、hri2 → sty1、nse3 → nse2）。
+  種間比較で向きが食い違う 14 組は、分解を促すリン酸化を促進と書くか抑制と書くかの書き方の違いが多い（plo1 → rec8、hhp1 → rec8 など）。

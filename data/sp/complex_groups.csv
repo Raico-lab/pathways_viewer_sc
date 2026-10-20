@@ -1,1 +1,6 @@
 label,genes,aliases,complex_portal,note
+TORC1,tor2;mip1;wat1;toc1;tco89,TORC1|TOR complex 1|TORC 1,CPX-26512,触媒は tor2（出芽酵母と名前が逆）
+TORC2,tor1;sin1;ste20;wat1;bit61,TORC2|TOR complex 2|TORC 2,CPX-26513,触媒は tor1
+calcineurin,ppb1;cnb1,calcineurin|カルシニューリン|PP2B,CPX-597,
+APC/C,apc10;apc11;apc13;apc14;apc15;apc2;apc5;cut20;cut23;cut4;cut9;hcn1;nuc2,APC/C|anaphase-promoting complex|anaphase promoting complex|APC,CPX-763,活性化因子 slp1・srw1・mfr1 は別に書く
+CK2,cka1;ckb1;ckb2,CK2|casein kinase II|casein kinase 2|CKII,CPX-26514;CPX-26515,

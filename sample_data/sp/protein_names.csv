@@ -1,0 +1,47 @@
+name,gene,note
+PCNA,pcn1,要旨は PCNA と書く
+carboxypeptidase Y,cpy1,液胞のカルボキシペプチダーゼ Y は cpy1 だけ
+CPY,cpy1,同上
+CENP-A,cnp1,セントロメア特異的なヒストン H3 は cnp1 だけ
+CENP-T,cnp20,
+calcineurin,ppb1,カルシニューリンの触媒サブユニット（調節サブユニットは cnb1）
+PKA,pka1,cAMP 依存性キナーゼの触媒サブユニットは pka1 だけ
+SpRna1,rna1,
+RanGAP,rna1,
+Survivin,bir1,
+survivin,bir1,
+fibrillarin,fib1,
+PP4,pph3,PP4 の触媒サブユニット
+PP2A,ppa2,PP2A の主要な触媒サブユニット（ppa1 もある。要旨が PP2A としか書かないときは ppa2 に当てた行の note を見る）
+CK2,cka1,CK2 の触媒サブユニットは cka1 だけ
+casein kinase II,cka1,同上
+CK1,hhp1,CK1 は hhp1 と hhp2（要旨が CK1 としか書かないときは両方の行を見る）
+CK1,hhp2,同上
+Cyp51A1,erg11,
+Cyp61A1,erg5,
+SREBP,sre1,
+p34cdc2,cdc2,
+PC4,sub1,
+B56Par1,par1,
+B56,par1,PP2A の B56 調節サブユニット（par2 もある）
+Haspin,hrk1,
+haspin,hrk1,
+alkaline phosphatase,pho8,液胞膜のアルカリホスファターゼ
+histone H3,hht1,ヒストン H3 は hht1・hht2・hht3（1 本の論文で 3 つに行を作る決まり）
+histone H3,hht2,同上
+histone H3,hht3,同上
+histone H4,hhf1,ヒストン H4 は hhf1・hhf2・hhf3
+histone H4,hhf2,同上
+histone H4,hhf3,同上
+histone H2A,hta1,ヒストン H2A は hta1・hta2
+histone H2A,hta2,同上
+H2A,hta1,同上
+H2A,hta2,同上
+histone H2B,htb1,ヒストン H2B は htb1 だけ
+H2B,htb1,同上
+H3,hht1,
+H3,hht2,
+H3,hht3,
+H4,hhf1,
+H4,hhf2,
+H4,hhf3,

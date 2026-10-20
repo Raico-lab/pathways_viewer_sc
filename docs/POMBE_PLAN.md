@@ -128,7 +128,7 @@
 2. PomBase の遺伝子一覧・別名・オルソログ対応を取り、`data/sp/pathways.db` に遺伝子を登録する（2026-10-20 済み）
 3. BioGRID・BioGRID-PTM・UniProt・Complex Portal・GO 注釈を取り込む。出典の食い違いは `docs/sp_source_conflicts.tsv` に出す（2026-10-20 済み。`tools/import_sp.py`。関係 6,152 本、関係を持つ遺伝子 2,460）
 4. 比較用の `data/compare/orthologs.tsv` を作り、出芽酵母版の文献確認済みの関係をオルソログ対に写して「未調査」の一覧を出す（2026-10-20 済み。`tools/compare_species.py` → `docs/compare/sp_secondary_worklist.tsv` 7,124 組）
-5. 一次の文献確認を 400 遺伝子ずつ回す。回を終えるたび `tools/fetch_paper_list.py --species sp`
+5. 一次の文献確認を 400 遺伝子ずつ回す。回を終えるたび `tools/fetch_paper_list.py --species sp`（1 回目 2026-10-21 済み: 717 行、文献で確認した遺伝子 577。手順は下書き → `tools/verify_literature.py --species sp` → `tools/merge_sp_drafts.py --verify`）
 6. 二次の文献確認を関係の組ごとに回す
 7. 条件別の発現と細胞周期の発現を集め、`data/sp/expression.db` を作る（2026-10-20 に PomBase の定性の記録で作った。細胞周期の時期の発現の山は未着手）
 8. 四分類と新規候補を出し、`docs/compare/summary.md` にまとめる
