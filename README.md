@@ -43,6 +43,8 @@ The source code is licensed under the GNU GPL v3 ([LICENSE](LICENSE)). Bundled d
   - Windows: `PathwaysViewer-<版>-windows-setup.exe` を実行（管理者権限は不要）。スタートメニューから起動。
     SmartScreen の警告が出たら「詳細情報 > 実行」。アンインストールは「設定 > アプリ」から（地図のデータは消えない）。
 - 開発用: `python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python main.py`
+- 分裂酵母版（2026-10-20 から。計画は `docs/POMBE_PLAN.md`）: `.venv/bin/python main.py --species sp`。同梱データは `data/sp/`、
+  保存先は PathwaysViewer/sp/ に分かれる。DB の作り直しは `tools/import_sources.py --species sp`、ブラウザ版は `tools/build_web.py --species sp`
 
 ## データ（サーバーの版が正）
 

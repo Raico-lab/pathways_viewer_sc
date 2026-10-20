@@ -20,7 +20,7 @@ from ..db import Database
 from ..db.vocab import DETAILS, EFFECTS, INTERACTION_TYPES, detail_text, resolve_effect, type_label
 from ..graph_data import PathwayModel
 from ..i18n import pick, tr
-from ..paths import resource_path, user_data_dir
+from ..paths import data_path, resource_path, user_data_dir
 from . import help_text
 from .gene_set_window import GeneSetPane, MapWindow
 from .saved_views import SavedViewsPanel
@@ -2925,7 +2925,7 @@ class NetworkTab(QWidget):
         if getattr(self, "_portal_list", None) is None:
             self._portal_list = []
             try:
-                with open(resource_path("data", "complex_portal.tsv"), encoding="utf-8") as f:
+                with open(data_path("complex_portal.tsv"), encoding="utf-8") as f:
                     next(f)
                     for line in f:
                         ac, name, genes, *rest = line.rstrip("\n").split("\t")

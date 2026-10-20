@@ -21,7 +21,7 @@ import re
 from dataclasses import dataclass
 
 from . import i18n
-from .paths import resource_path
+from .paths import data_path
 
 NONE_KEY = "_none"   # 条件の記録がない関係（左の「条件」タブの選択肢）
 NONE_LABEL = i18n.pick("条件の記録なし", "No condition recorded")
@@ -59,7 +59,7 @@ _CACHE: list[Condition] | None = None
 def load() -> list[Condition]:
     global _CACHE
     if _CACHE is None:
-        with open(resource_path("data", "conditions.csv"), encoding="utf-8") as f:
+        with open(data_path("conditions.csv"), encoding="utf-8") as f:
             _CACHE = [Condition(r["key"].strip(), r["group"].strip(), r["label"].strip(), (r.get("yeastract") or "").strip(),
                                 _match(r), (r.get("description") or "").strip(), (r.get("group_en") or "").strip(),
                                 (r.get("label_en") or "").strip(), (r.get("description_en") or "").strip())

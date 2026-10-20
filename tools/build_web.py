@@ -11,6 +11,7 @@ webapp/shim/PyQt6/ の互換層（Qt の部品を HTML で作る）を読み込�
 - version.json: 版（ファイルの取り直しの判定に使う）
 
 使い方: python tools/build_web.py            （web_dist/ を作る）
+        python tools/build_web.py --species sp   （分裂酵母版。data/sp/ のデータを data/sp/ に入れ、version.json の species で起動時に種を決める）
         python tools/build_web.py --serve    （作ってから http://localhost:8765/ で開けるようにする）
 公開は tools/publish_web.py。
 """
@@ -46,7 +47,11 @@ def _add_tree(zf: zipfile.ZipFile, src: Path, arc: str) -> None:
         zf.write(path, f"{arc}/{path.relative_to(src).as_posix()}")
 
 
-def build_app_zip(dest: Path) -> None:
+def build_app_zip(dest: Path, species: str = "sc") -> None:
+    from pathways_app import species as species_mod
+    sub = species_mod.SPECIES[species].data_subdir
+    data_dir = ROOT.joinpath("data", *sub)
+    arc = "/".join(("data",) + sub)
     with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         # pathways_app の Python（地図のページ pathways_app/web/ は iframe で開くので zip には入れない）
         for path in sorted((ROOT / "pathways_app").rglob("*.py")):
@@ -60,12 +65,12 @@ def build_app_zip(dest: Path) -> None:
             if "__pycache__" in rel.parts or "tests" in rel.parts:
                 continue
             zf.write(path, f"site/{rel.as_posix()}")
-        for path in sorted((ROOT / "data").iterdir()):
+        for path in sorted(data_dir.iterdir()):
             if path.name == "server.json":
                 # ブラウザ版は開くたびに最新の DB を読むので、サーバーとの照らし合わせはしない
-                zf.writestr("data/server.json", json.dumps({"base_url": ""}))
+                zf.writestr(f"{arc}/server.json", json.dumps({"base_url": ""}))
             elif path.suffix in SMALL_DATA_SUFFIXES:
-                zf.write(path, f"data/{path.name}")
+                zf.write(path, f"{arc}/{path.name}")
         # 英語の訳の辞書（pathways_app/i18n.py が読む）
         for path in sorted((ROOT / "data" / "i18n" / "en").glob("*.json")):
             zf.write(path, f"data/i18n/en/{path.name}")
@@ -80,7 +85,10 @@ def _bust(html: str, folder: Path, names) -> str:
     return html
 
 
-def build(out: Path = OUT) -> dict:
+def build(out: Path = OUT, species: str = "sc") -> dict:
+    sys.path.insert(0, str(ROOT))
+    from pathways_app import species as species_mod
+    data_dir = ROOT.joinpath("data", *species_mod.SPECIES[species].data_subdir)
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()
@@ -93,11 +101,13 @@ def build(out: Path = OUT) -> dict:
     for name in ("LICENSE", "THIRD_PARTY_NOTICES.md", "DATA_LICENSES.md"):
         shutil.copy2(ROOT / name, out / name)
     shutil.copytree(ROOT / "licenses", out / "licenses")   # 同梱するデータ・部品のライセンスの全文（BioGRID の MIT など）
-    build_app_zip(out / "app.zip")
+    build_app_zip(out / "app.zip", species)
     (out / "data").mkdir()
     sizes = {}
     for name in BIG_DATA:
-        src = ROOT / "data" / name
+        src = data_dir / name
+        if not src.exists():   # 分裂酵母版には発現の DB がまだない
+            continue
         raw = src.read_bytes()
         with gzip.open(out / "data" / f"{name}.gz", "wb", compresslevel=9) as f:
             f.write(raw)
@@ -123,20 +133,31 @@ def build(out: Path = OUT) -> dict:
                                 text=True, check=True).stdout.strip()
     except (OSError, subprocess.CalledProcessError):
         commit = ""
-    version = {"version": digest.hexdigest()[:12], "commit": commit,
+    version = {"version": digest.hexdigest()[:12], "commit": commit, "species": species,
                "built_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "sizes": sizes}
     # 公開先（デスクトップアプリのタブのダウンロードの URL に使う）。版と大きさは tools/publish_web.py が足す
-    version.update(json.loads((WEBAPP / "site.json").read_text(encoding="utf-8")))
+    version.update(site_info(species))
     (out / "version.json").write_text(json.dumps(version, ensure_ascii=False, indent=1), encoding="utf-8")
     return version
+
+
+def site_info(species: str = "sc") -> dict:
+    """公開先（webapp/site.json）。分裂酵母版は "species" の中の sp の項（repo）で、転送元（legacy_repo）はない。"""
+    site = json.loads((WEBAPP / "site.json").read_text(encoding="utf-8"))
+    per_species = site.pop("species", {})
+    if species != "sc":
+        site.pop("legacy_repo", None)
+        site.update(per_species.get(species, {}))
+    return site
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--serve", action="store_true", help="作ってから http://localhost:8765/ で開けるようにする")
     parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--species", default="sc", choices=("sc", "sp"))
     args = parser.parse_args()
-    version = build()
+    version = build(species=args.species)
     total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file())
     print(f"web_dist/ を作りました: 版 {version['version']}（{total / 1e6:.1f} MB）")
     if args.serve:

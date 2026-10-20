@@ -3,6 +3,7 @@
 - A 文献で確認: PubMed で PMID と要旨を確かめた関係（sample_data/literature/）
 - B 個別実験: BioGRID の個別実験（低スループット）の記録がある、YEASTRACT+ の DNA 結合と発現の両方の報告がある、
   または SGD の GO 注釈・GO-CAM（実験の証拠つき）がある
+  （分裂酵母版は PomBase の GO 注釈で証拠コードに個別の実験があるもの）
 - C 網羅的な実験だけ: BioGRID の網羅的な実験（プロテインチップなど）の記録だけ
 - D 推定だけ: 破壊株データからの推定だけ（KEGG は 2026-10-03 から使わない）
 - U 根拠の書式なし: 手で加えた関係など（出典の書式で書かれていない）
@@ -40,6 +41,8 @@ def level(evidence: str | None) -> str:
         found.append("C" if "網羅的な実験だけ" in ev else "B")
     if "YEASTRACT" in ev or "SGD GO 注釈" in ev or "GO-CAM" in ev:
         found.append("B")
+    if "PomBase GO 注釈" in ev:   # 分裂酵母版。証拠コードが網羅的な実験（HDA・HMP など）だけなら C
+        found.append("C" if "網羅的な実験だけ" in ev else "B")
     if "破壊株データ" in ev:
         found.append("D")
     return min(found, key=ORDER.index) if found else "U"

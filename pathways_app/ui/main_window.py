@@ -49,7 +49,7 @@ def manual_url() -> str:
 
 
 ABOUT_TEXT = (
-    "<b>Pathways viewer for <i>Saccharomyces cerevisiae</i></b><br>"
+    f"<b>{TITLE_HTML}</b><br>"
     "Copyright (C) 2026 Rai Katsukawa<br>"
     + i18n.pick(
         f"連絡先: <a href='mailto:{CONTACT}'>{CONTACT}</a><br><br>"

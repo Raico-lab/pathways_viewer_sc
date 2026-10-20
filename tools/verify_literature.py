@@ -6,7 +6,8 @@
 列 gene の遺伝子が出てくるかを調べる。
 「両方の遺伝子に言及」以外の行は、内容を読んで確かめるまで取り込まない。
 
-使い方: .venv/bin/python tools/verify_literature.py 確かめる.csv [...] --out 結果.tsv
+使い方: .venv/bin/python tools/verify_literature.py 確かめる.csv [...] --out 結果.tsv [--species sp]
+（分裂酵母版は PomBase の遺伝子名・系統名・別名（raw_data/sp/POMBASE/）と data/sp/ を使い、「酵母の論文」は pombe・fission yeast で見る）
 （NCBI E-utilities を使う。API キーは環境変数 NCBI_API_KEY か ~/.ncbi_api_key から読み、あれば 1 秒に 10 回、
 なければ 1 秒に 3 回までに抑える）
 """
@@ -30,7 +31,10 @@ sys.path.insert(0, str(ROOT))
 from pathways_app import complex_groups  # noqa: E402
 
 SGD = ROOT / "raw_data" / "SGD_features.tab"
+POMBASE = ROOT / "raw_data" / "sp" / "POMBASE" / "gene_IDs_names_products.tsv"
 PROTEIN_NAMES = ROOT / "data" / "protein_names.csv"
+SPECIES = "sc"
+YEAST_WORDS = {"sc": r"yeast|cerevisiae", "sp": r"pombe|fission yeast"}
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 
 
@@ -47,7 +51,21 @@ API_KEY = ncbi_api_key()
 WAIT = 0.11 if API_KEY else 0.4   # 要求の間隔（キーありは 1 秒に 10 回、なしは 3 回まで）
 
 
+def pombase_aliases() -> dict[str, set[str]]:
+    """PomBase の遺伝子一覧（gene_IDs_names_products.tsv）: 遺伝子名・系統名・別名。"""
+    raw = pd.read_csv(POMBASE, sep="\t", dtype=str, keep_default_na=False)
+    out = {}
+    for r in raw[raw["gene_type"] == "protein coding gene"].itertuples(index=False):
+        names = {r.gene_name, r.gene_systematic_id} | {a.strip() for a in r.synonyms.split(",") if a.strip()}
+        out[(r.gene_name or r.gene_systematic_id).upper()] = {n for n in names if len(n) >= 3}
+    for key, g in complex_groups.groups().items():
+        out[key] = set(g["aliases"]) | {g["label"]}
+    return out
+
+
 def aliases() -> dict[str, set[str]]:
+    if SPECIES == "sp":
+        return pombase_aliases()
     cols = ["sgdid", "type", "qualifier", "systematic", "gene", "alias", "parent", "sgdid2", "chrom", "start", "stop",
             "strand", "gp", "cv", "sv", "desc"]
     raw = pd.read_csv(SGD, sep="\t", header=None, names=cols, dtype=str, keep_default_na=False, quoting=3)
@@ -132,7 +150,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="+", type=Path)
     ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--species", default="sc", choices=("sc", "sp"))
     args = ap.parse_args()
+    global SPECIES, PROTEIN_NAMES
+    from pathways_app import species
+    SPECIES = args.species
+    PROTEIN_NAMES = ROOT.joinpath("data", *species.select(args.species).data_subdir, "protein_names.csv")
     names = aliases()
     rows = []
     for f in args.files:
@@ -175,7 +198,7 @@ def main():
                        "片方だけ言及" if s_ok or t_ok else "どちらにも言及なし")
             out.append([r["file"], source, r.get("target_protein") or r.get("complex", ""), r.get("interaction_type", ""),
                         r.get("effect", ""), p, i["year"], i["journal"],
-                        "yes" if re.search(r"yeast|cerevisiae", text, re.I) else "no",
+                        "yes" if re.search(YEAST_WORDS[SPECIES], text, re.I) else "no",
                         verdict + ("（引用は本文）" if in_body else ""), i["title"][:200]])
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t")

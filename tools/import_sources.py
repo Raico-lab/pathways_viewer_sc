@@ -259,7 +259,7 @@ MODIFICATION_TYPES = {
 MAX_NOTES = 3
 
 
-def load_biogrid_enzymatic(path: Path, name_to_gene: dict[str, str]) -> pd.DataFrame:
+def load_biogrid_enzymatic(path: Path, name_to_gene: dict[str, str], taxon: str = YEAST_TAXON) -> pd.DataFrame:
     """BioGRID TAB3 の酵素活性（Biochemical Activity）の行から、酵素 (Interactor A) → 基質 (Interactor B) の関係を作る。
 
     修飾の種類ごとに 1 本にまとめる。作用の向きは分からないので none とする。
@@ -272,7 +272,7 @@ def load_biogrid_enzymatic(path: Path, name_to_gene: dict[str, str]) -> pd.DataF
         next(f)
         for line in f:
             c = line.rstrip("\n").split("\t")
-            if c[11] != BIOCHEMICAL_ACTIVITY or c[15] != YEAST_TAXON or c[16] != YEAST_TAXON:
+            if c[11] != BIOCHEMICAL_ACTIVITY or c[15] != taxon or c[16] != taxon:
                 continue
             a = name_to_gene.get(c[5].upper()) or name_to_gene.get(c[7].upper())
             b = name_to_gene.get(c[6].upper()) or name_to_gene.get(c[8].upper())
@@ -563,23 +563,25 @@ def uniprot_genes(path: Path, name_to_gene: dict[str, str]) -> dict[str, str]:
     return out
 
 
-def load_uniprot(folder: Path, name_to_gene: dict[str, str]) -> tuple[list, pd.DataFrame]:
+def load_uniprot(folder: Path, name_to_gene: dict[str, str], pattern: str = "uniprot_yeast_*.tsv",
+                 aliases: dict | None = None) -> tuple[list, pd.DataFrame]:
     """UniProt の出芽酵母の確認済みタンパク質から、
     - 活性の調節（ACTIVITY REGULATION）の文: 「X によって活性化・阻害される」の X（遺伝子名）→ そのタンパク質の向きのある関係
     - 修飾された残基（MOD_RES）の「…; by X」: X → そのタンパク質の修飾（リン酸化・メチル化・アセチル化。向きは不明）
     を集める。実験の証拠（ECO:0000269 などと PubMed）のある記載だけを使う（他の生物からの類推 ECO:0000250 は使わない）。
     返り値: (向きのある記録 [(上流, 下流, 種類, 作用, 根拠)], 修飾の関係の表)"""
-    path = next(iter(sorted(folder.glob("uniprot_yeast_*.tsv"), reverse=True)), None)
+    path = next(iter(sorted(folder.glob(pattern), reverse=True)), None)
     if path is None:
         return [], pd.DataFrame(columns=csv_io.INTERACTION_COLUMNS)
+    aliases = UNIPROT_ENZYME_ALIASES if aliases is None else aliases
     fetched = re.search(r"(\d{4}-\d{2}-\d{2})", path.name).group(1)
     table = pd.read_csv(path, sep="\t", dtype=str, keep_default_na=False)
     records, mods = [], {}
 
     def enzymes(name: str) -> list[str]:
         name = name.strip().upper()
-        if name in UNIPROT_ENZYME_ALIASES:
-            return [g for g in (name_to_gene.get(n) for n in UNIPROT_ENZYME_ALIASES[name]) if g]
+        if name in aliases:
+            return [g for g in (name_to_gene.get(n) for n in aliases[name]) if g]
         g = name_to_gene.get(name)
         return [g] if g else []
 
@@ -679,13 +681,13 @@ def color_complexes(db: Database) -> int:
     return len(cats)
 
 
-def add_complex_portal_categories(db: Database) -> int:
+def add_complex_portal_categories(db: Database, path: Path = COMPLEX_PORTAL_OUT) -> int:
     """data/complex_portal.tsv の複合体を、すべてカテゴリとして DB に入れる（出典 Complex Portal、所属は CategoryMember。
     1 つの遺伝子が複数の複合体に入れる）。前に入れた Complex Portal のカテゴリは消してから入れ直す。
     地図の枠（出典が空のカテゴリ・遺伝子の complex_category）は変えない。名前が重なるものは末尾に番号を付ける。"""
-    if not COMPLEX_PORTAL_OUT.exists():
+    if not path.exists():
         return 0
-    table = pd.read_csv(COMPLEX_PORTAL_OUT, sep="\t", dtype=str, keep_default_na=False)
+    table = pd.read_csv(path, sep="\t", dtype=str, keep_default_na=False)
     with db.session() as s, s.begin():
         for cat in s.scalars(select(Category).where(Category.source == PORTAL_SOURCE)):
             s.delete(cat)
@@ -1098,14 +1100,14 @@ def apply_conditions(db: Database, found: dict) -> None:
     print(f"条件を付けた関係: {n} 本")
 
 
-def apply_details(db: Database, name_to_gene: dict[str, str], report: list) -> None:
+def apply_details(db: Database, name_to_gene: dict[str, str], report: list, folder: Path = LITERATURE) -> None:
     """文献の CSV の性質の列（partner・site など。vocab.DETAILS）を、同じ組・同じ種類の関係に入れる（reject の行は使わない）。
     同じ関係に文献の行がいくつもあれば、値を重ねずに ";" でつなぐ。1 つの値であるべき列（necessity・strength）が食い違えば
     両方を残し、根拠欄に ⚠ を付けて一覧に出す。種類の合う関係がなければ、その組の関係が 1 本だけのときはそれに入れる。"""
     from pathways_app.db.vocab import DETAILS, SINGLE_DETAILS
     columns = [name for name, _ in DETAILS]
     values: dict[tuple[str, str, str], dict[str, list[str]]] = {}
-    for path in sorted(LITERATURE.glob("*.csv")):
+    for path in sorted(folder.glob("*.csv")):
         table = pd.read_csv(path, dtype=str, keep_default_na=False)
         if not set(columns) & set(table.columns):
             continue
@@ -1146,16 +1148,27 @@ def apply_details(db: Database, name_to_gene: dict[str, str], report: list) -> N
     print(f"文献の性質（組む相手・部位など）を入れた関係: {n} 本" + (f"（DB に合う関係がない組 {missing}）" if missing else ""))
 
 
-def write_report(report: list) -> None:
-    CONFLICT_REPORT.parent.mkdir(exist_ok=True)
-    with open(CONFLICT_REPORT, "w", encoding="utf-8", newline="") as f:
+def write_report(report: list, path: Path = CONFLICT_REPORT) -> None:
+    path.parent.mkdir(exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as f:
         f.write("区分\t上流\t下流\t種類\t採用した作用\t内容\n")
         for row in report:
             f.write("\t".join(str(x) for x in row) + "\n")
-    print(f"出典の食い違い・取り込まなかったもの {len(report)} 件: {CONFLICT_REPORT.relative_to(ROOT)}")
+    print(f"出典の食い違い・取り込まなかったもの {len(report)} 件: {path.relative_to(ROOT)}")
 
 
 def main() -> None:
+    if "--species" in sys.argv:   # 分裂酵母版は tools/import_sp.py（同じ関数を使う）
+        i = sys.argv.index("--species")
+        code = sys.argv[i + 1] if i + 1 < len(sys.argv) else ""
+        argv = sys.argv[1:i] + sys.argv[i + 2:]
+        if code == "sp":
+            import import_sp
+            import_sp.main(argv)
+            return
+        if code != "sc":
+            sys.exit("--species は sc か sp にしてください")
+        sys.argv = sys.argv[:1] + argv
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--sgd", type=Path, default=RAW / "SGD_features.tab")
     parser.add_argument("--biogrid", type=Path, default=None,

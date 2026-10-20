@@ -14,9 +14,9 @@ import shutil
 from datetime import datetime
 from pathlib import Path
 
-from .paths import resource_path, user_data_dir
+from .paths import data_path, user_data_dir
 
-BUNDLED_DB = resource_path("data", "pathways.db")
+BUNDLED_DB = data_path("pathways.db")
 LOCAL_DB = user_data_dir() / "pathways.db"
 _OLD_LOCAL_DB = user_data_dir() / "tor_pathway.db"   # 2026-10-11 までの名前。残っていれば新しい名前へ移す（サーバーから入れた写しを保つ）
 if _OLD_LOCAL_DB.exists() and not LOCAL_DB.exists():

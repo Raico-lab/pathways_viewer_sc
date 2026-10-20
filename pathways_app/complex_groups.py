@@ -9,7 +9,9 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
-PATH = Path(__file__).resolve().parent.parent / "data" / "complex_groups.csv"
+from .paths import data_path
+
+PATH = data_path("complex_groups.csv")
 MARK = re.compile(r"複合体 (.+?)（(上流|下流)）として")
 
 

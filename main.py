@@ -1,6 +1,17 @@
-"""Pathways viewer for Saccharomyces cerevisiae の起動スクリプト。"""
+"""Pathways viewer の起動スクリプト。
+
+    python main.py                 出芽酵母版（既定）
+    python main.py --species sp    分裂酵母版（data/sp/ の DB。保存先も PathwaysViewer/sp/ に分かれる）
+
+環境変数 PATHWAYS_SPECIES=sp でも同じ（pathways_app/species.py）。
+"""
 import os
 import sys
+
+if "--species" in sys.argv:   # 部品を読み込む前に種を決める
+    _i = sys.argv.index("--species")
+    os.environ["PATHWAYS_SPECIES"] = sys.argv[_i + 1] if _i + 1 < len(sys.argv) else ""
+    del sys.argv[_i:_i + 2]
 
 # ピンチ操作でページ全体（凡例など）が拡大されないようにする。図の拡大・縮小は図の側で行う。
 # 表示エンジンの初期化より前に設定する必要がある。

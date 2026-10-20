@@ -11,7 +11,8 @@
 列「文献で済んだ組」には、文献の CSV で flag・reject にした組（A にならない）を出す。同じ組をまた書かないための目印。
 網羅的な実験の論文（15 本以上の関係に根拠として出てくる PMID）は PMID に数えない。
 
-使い方: .venv/bin/python tools/make_gene_worklist.py [--out docs/curation/gene_worklist.tsv]
+使い方: .venv/bin/python tools/make_gene_worklist.py [--out docs/curation/gene_worklist.tsv] [--species sp]
+（分裂酵母版は data/sp/pathways.db・sample_data/sp/literature/・docs/curation/sp/。区分 1 は PomBase の GO の個別実験の記録も含む）
 """
 import argparse
 import csv
@@ -33,8 +34,17 @@ BULK_MIN = 15
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", type=Path, default=ROOT / "docs" / "curation" / "gene_worklist.tsv")
+    ap.add_argument("--out", type=Path, default=None)
+    ap.add_argument("--species", default="sc", choices=("sc", "sp"))
     args = ap.parse_args()
+    global DB, LITERATURE, NOT_FOUND
+    from pathways_app import species
+    sub = species.select(args.species).data_subdir
+    DB = ROOT.joinpath("data", *sub, "pathways.db")
+    LITERATURE = ROOT.joinpath("sample_data", *sub, "literature")
+    NOT_FOUND = ROOT.joinpath("docs", "curation", *sub, "genes_not_found.csv")
+    if args.out is None:
+        args.out = ROOT.joinpath("docs", "curation", *sub, "gene_worklist.tsv")
 
     con = sqlite3.connect(DB)
     genes = {i: (g, s, d) for i, g, s, d in con.execute(
@@ -67,7 +77,8 @@ def main():
     for s, t, ity, ev in rows:
         lv = confidence.level(ev)
         pmids = [p for p in dict.fromkeys(re.findall(r"PMID: (\d+)", ev or "")) if pmid_use[p] < BULK_MIN]
-        rank = 0 if (lv == "B" and "BioGRID" in ev and pmids) else 1 if pmids else 2
+        individual = "BioGRID" in ev or ("PomBase GO" in ev and "個別実験あり" in ev)
+        rank = 0 if (lv == "B" and individual and pmids) else 1 if pmids else 2
         for me, other, arrow in ((s, t, "→"), (t, s, "←")):
             cands[me].append((rank, f"{arrow}{genes[other][0]}", ity, ";".join(pmids[:3])))
 

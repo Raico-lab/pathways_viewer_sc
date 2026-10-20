@@ -46,15 +46,15 @@
 
 | 出芽酵母版の層 | 分裂酵母側 | 取得先・ライセンス | 状況 |
 |---|---|---|---|
-| SGD_features.tab | PomBase の `gene_IDs_names_products.tsv`。系統名・遺伝子名・産物の説明・UniProt の番号・別名 | https://www.pombase.org/ の monthly_releases の gene_names_and_identifiers。CC BY 4.0。引用は PomBase 2026 の論文 | 未取得 |
-| protein_names.csv | 同じファイルの別名の列から作る | 同上 | 未作成 |
-| オルソログ対応 | PomBase の `pombe_cerevisiae_orthologs.txt`。手作業で確かめた対応で、1 対多は縦棒で区切る | monthly_releases の curated_orthologs。CC BY 4.0 | 未取得 |
-| YEASTRACT+ | 相当なし。PomBase の GO 注釈のうち転写制御の語に has_input が付いたものと、文献確認で埋める | PomBase の GO 注釈ファイル。CC BY 4.0 | 層ごと欠ける最大の差 |
-| BioGRID TAB3 の Biochemical Activity | 同じく分裂酵母の TAB3。`BIOGRID-ORGANISM-Schizosaccharomyces_pombe_972h-<版>.tab3.txt` | https://downloads.thebiogrid.org/ 。MIT | 未取得。修飾列の埋まり方と件数を実物で確かめる |
-| BioGRID-PTM | 同じファイルの分裂酵母の行 | 同上 | 未取得。Bodenmiller 2010 に相当する破壊株別のデータはない |
-| UniProt | 分裂酵母の確認済みタンパク質。分類番号 284812 | https://rest.uniprot.org/ 。CC BY 4.0 | 未取得 |
-| Complex Portal | 分裂酵母の複合体。`284812.tsv` | https://ftp.ebi.ac.uk/pub/databases/intact/complex/ 。CC0 | 未取得 |
-| GO-CAM | 分裂酵母のモデルがあれば取る | https://current.geneontology.org/ 。CC BY 4.0 | 未確認 |
+| SGD_features.tab | PomBase の `gene_IDs_names_products.tsv`。系統名・遺伝子名・産物の説明・UniProt の番号・別名 | https://www.pombase.org/ の monthly_releases の gene_names_and_identifiers。CC BY 4.0。引用は PomBase 2026 の論文（PMID 41518600） | 2026-10-20 取得・取り込み済み（タンパク質をつくる遺伝子 5,126） |
+| protein_names.csv | 同じファイルの別名の列から作る | 同上 | 作成済み（2,105 件） |
+| オルソログ対応 | PomBase の `pombe_cerevisiae_orthologs.txt`。手作業で確かめた対応で、1 対多は縦棒で区切る | monthly_releases の curated_orthologs。CC BY 4.0 | 2026-10-20 取得。`data/compare/orthologs.tsv`（対 5,294。1:1 2,750） |
+| YEASTRACT+ | 相当なし。PomBase の GO 注釈のうち転写制御の語に has_input が付いたものと、文献確認で埋める | PomBase の GO 注釈ファイル。CC BY 4.0 | 取り込み済み。DNA 結合（網羅的）2,682・活性化 438・抑制 42。層ごと欠ける最大の差 |
+| BioGRID TAB3 の Biochemical Activity | 同じく分裂酵母の TAB3。`BIOGRID-ORGANISM-Schizosaccharomyces_pombe_972h-<版>.tab3.txt` | https://downloads.thebiogrid.org/ 。MIT | 2026-10-20 取得。酵素活性 620 行、484 本（出芽酵母は 6,031 組） |
+| BioGRID-PTM | 同じファイルの分裂酵母の行 | 同上 | 4 行だけ（ユビキチン化）。取り込まない |
+| UniProt | 分裂酵母の確認済みタンパク質。分類番号 284812 | https://rest.uniprot.org/ 。CC BY 4.0 | 2026-10-20 取得。修飾を担う酵素 12 組・活性の調節 1 件 |
+| Complex Portal | 分裂酵母の複合体。`284812.tsv` | https://ftp.ebi.ac.uk/pub/databases/intact/complex/ 。CC0 | 2026-10-20 取得。145 件。PomBase の複合体の注釈 430 件もカテゴリにした |
+| GO-CAM | PomBase の月次版 go-cam_pathways/gocam_py_models/（YAML） | PomBase。CC BY 4.0 | 未取得。GO 注釈の has_input で先に埋めたので後回し |
 | Alliance | PomBase は Alliance の加盟機関ではないため使わない | | 使わない |
 | Deleteome | 相当なし。Bioneer の破壊株は表現型のみ | | 向きの推定に使えない層 |
 | SPELL の条件別発現 | GEO から個別に集める。ストレス応答は Chen 2003、量の基準は Marguerat 2012 | 各論文。GEO | 未着手。条件の対応づけは `data/sp/conditions.csv` に手で作る |
@@ -124,10 +124,10 @@
 
 ## 8. 工程
 
-1. 種の設定を作り、出芽酵母版が `--species sc` の既定で今までどおり動くことを確かめる
-2. PomBase の遺伝子一覧・別名・オルソログ対応を取り、`data/sp/pathways.db` に遺伝子を登録する
-3. BioGRID・BioGRID-PTM・UniProt・Complex Portal・GO 注釈を取り込む。出典の食い違いは `docs/sp_source_conflicts.tsv` に出す
-4. 比較用の `data/compare/orthologs.tsv` を作り、出芽酵母版の文献確認済みの関係をオルソログ対に写して「未調査」の一覧を出す
+1. 種の設定を作り、出芽酵母版が `--species sc` の既定で今までどおり動くことを確かめる（2026-10-20 済み。`pathways_app/species.py`、`main.py --species sp`）
+2. PomBase の遺伝子一覧・別名・オルソログ対応を取り、`data/sp/pathways.db` に遺伝子を登録する（2026-10-20 済み）
+3. BioGRID・BioGRID-PTM・UniProt・Complex Portal・GO 注釈を取り込む。出典の食い違いは `docs/sp_source_conflicts.tsv` に出す（2026-10-20 済み。`tools/import_sp.py`。関係 6,152 本、関係を持つ遺伝子 2,460）
+4. 比較用の `data/compare/orthologs.tsv` を作り、出芽酵母版の文献確認済みの関係をオルソログ対に写して「未調査」の一覧を出す（2026-10-20 済み。`tools/compare_species.py` → `docs/compare/sp_secondary_worklist.tsv` 7,124 組）
 5. 一次の文献確認を 400 遺伝子ずつ回す。回を終えるたび `tools/fetch_paper_list.py --species sp`
 6. 二次の文献確認を関係の組ごとに回す
 7. 条件別の発現と細胞周期の発現を集め、`data/sp/expression.db` を作る

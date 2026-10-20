@@ -226,6 +226,9 @@ _RULES: list[tuple[re.Pattern, object, str]] = [(re.compile(p), r, _needle(p)) f
                f"{' (indirect)' if m.group(3) else ''}"),
     (r"（YEASTRACT\+（([^（）]+)））", r" (YEASTRACT+ (\1))"),
     (r"SGD GO 注釈", "SGD GO annotation"),
+    (r"PomBase GO 注釈", "PomBase GO annotation"),
+    (r"証拠コード", "evidence code"),
+    (r"PomBase の別名", "PomBase synonym"),
     (r"（PhosphoGRID）: 部位 (.+?)(?: ほか (\d+) か所)?$",
      lambda m: " (PhosphoGRID): sites " + m.group(1).replace("・", ", ")
                + (f" and {m.group(2)} more" if m.group(2) else "")),

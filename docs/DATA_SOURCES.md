@@ -1,3 +1,5 @@
+**2026-10-20: 分裂酵母版を始めた。** 元データと情報源の差は `raw_data/sp/README.md`、計画は `docs/POMBE_PLAN.md`、取り込みは `tools/import_sp.py`。以下は出芽酵母版の記述。
+
 **2026-10-03: KEGG は自由に使えるデータではないので、情報源として使うのをやめた**（取り込みから外し、DB を作り直した。以前の取り込みのコードは `archive/tools/kegg_import.py`、取得のコードは `archive/tools/fetch_kegg.py`）。以下の KEGG の記述は経緯として残す。
 
 # DB 構築のための情報源

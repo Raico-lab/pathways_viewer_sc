@@ -12,6 +12,7 @@
   python tools/publish_web.py --desktop   インストーラーも新しくする（Actions の build が終わってから）
   python tools/publish_web.py --installers <フォルダ>   取ってあるインストーラーを使う
   python tools/publish_web.py --dry-run   作るだけで、公開しない
+  python tools/publish_web.py --species sp  分裂酵母版（site.json の species.sp.repo に置く。転送元はない）
 初めて使うとき、公開用のリポジトリがなければ作り、GitHub Pages を有効にする。公開先は https://<owner>.github.io/<repo>/。
 
 site.json の legacy_repo（以前のブラウザ版の置き場 pathways-viewer）の gh-pages には、新しい URL へ転送するページと、
@@ -47,12 +48,13 @@ def gh_json(*args):
     return json.loads(run("gh", *args, capture=True) or "null")
 
 
-def ensure_repo(repo: str) -> None:
+def ensure_repo(repo: str, species: str = "sc") -> None:
     if subprocess.run(["gh", "repo", "view", repo], capture_output=True).returncode == 0:
         return
+    from pathways_app.species import SPECIES
     print(f"公開用のリポジトリ {repo} を作ります")
     run("gh", "repo", "create", repo, "--public", "--description",
-        "Pathways viewer for Saccharomyces cerevisiae（ブラウザ版と、デスクトップ版のインストーラー）")
+        f"{SPECIES[species].title}（ブラウザ版" + ("と、デスクトップ版のインストーラー）" if species == "sc" else "）"))
 
 
 def ensure_pages(repo: str) -> None:
@@ -121,15 +123,17 @@ def desktop_info(repo: str) -> dict:
     return {"desktop_version": version, "desktop_sizes": sizes}
 
 
-def write_server_files(out: Path, version: dict, notes: str) -> None:
+def write_server_files(out: Path, version: dict, notes: str, species: str = "sc") -> None:
     """デスクトップ版がサーバーとして読むもの（pathways_app/server.py）: DB の版の manifest.json と、情報源の情報。"""
-    db = ROOT / "data" / "pathways.db"
+    from pathways_app.species import SPECIES
+    data_dir = ROOT.joinpath("data", *SPECIES[species].data_subdir)
+    db = data_dir / "pathways.db"
     manifest = {"data_version": f"{version['built_at']}（{version.get('commit', '')}）",
                 "schema_version": SCHEMA_VERSION, "sha256": hashlib.sha256(db.read_bytes()).hexdigest(),
                 "url": "data/pathways.db.gz", "notes": notes}
     (out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
     for name in ("papers.json", "sources.json"):
-        shutil.copy2(ROOT / "data" / name, out / name)
+        shutil.copy2(data_dir / name, out / name)
 
 
 REDIRECT_HTML = """<!doctype html>
@@ -168,11 +172,12 @@ def main() -> int:
     parser.add_argument("--installers", type=Path, help="インストーラーを取ってあるフォルダ（gh run download で取ったもの）")
     parser.add_argument("--notes", default="", help="データの変更点の一言（デスクトップ版の更新の知らせに出す）")
     parser.add_argument("--dry-run", action="store_true", help="作るだけで、公開しない")
+    parser.add_argument("--species", default="sc", choices=("sc", "sp"))
     args = parser.parse_args()
-    site = json.loads(SITE_FILE.read_text(encoding="utf-8"))
+    site = build_web.site_info(args.species)
     repo = site["repo"]
-    version = build_web.build()
-    write_server_files(build_web.OUT, version, args.notes)
+    version = build_web.build(species=args.species)
+    write_server_files(build_web.OUT, version, args.notes, args.species)
 
     def write_version() -> None:
         version.update(site)
@@ -183,7 +188,7 @@ def main() -> int:
         write_version()
         print(f"web_dist/ を作りました（公開はしていません）: 版 {version['version']}")
         return 0
-    ensure_repo(repo)
+    ensure_repo(repo, args.species)
     write_version()
     push_pages(repo, build_web.OUT)   # Releases はコミットのあるリポジトリにしか作れないので、先に置く
     ensure_pages(repo)

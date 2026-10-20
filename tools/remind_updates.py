@@ -26,7 +26,7 @@ def due_items(today: datetime.date) -> list[tuple[str, str]]:
     if today >= FIRST_QUARTER:
         month = max(m for m in QUARTER_MONTHS if m <= today.month)
         items.append((f"出典の取り直し（{today.year}-{month:02d}）",
-                      "各出典の新しい版を確かめてまとめて取り直す → DB を作り直して前の版と比べる"
+                      "各出典（出芽酵母 raw_data/、分裂酵母 raw_data/sp/ の PomBase 月次版・BioGRID・UniProt・Complex Portal・go-basic.obo）の新しい版を確かめてまとめて取り直す → DB を作り直して前の版と比べる"
                       "（経路タブの関係が消えた・向きが変わったものは文献で確かめる）→ data/sources.json の retrieved を直し、"
                       "論文の一覧（tools/fetch_paper_list.py）を作り直して公開する"))
     return items

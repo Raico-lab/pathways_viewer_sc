@@ -1,4 +1,9 @@
 {
  "repo": "Raico-lab/pathways_viewer_sc",
- "legacy_repo": "Raico-lab/pathways-viewer"
+ "legacy_repo": "Raico-lab/pathways-viewer",
+ "species": {
+  "sp": {
+   "repo": "Raico-lab/pathways_viewer_sp"
+  }
+ }
 }

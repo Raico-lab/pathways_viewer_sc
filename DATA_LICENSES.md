@@ -25,6 +25,16 @@ Pathways viewer のソースコードは GPLv3（`LICENSE`）です。**同梱�
 | Deleteome（Kemmeren et al. 2014） | 転写制御の向き | **GEO GSE42527**（下の GEO の方針）。Holstege lab のサイトには明文なし | Kemmeren P et al. 2014 Cell 157:740（PMID 24766815）・GSE42527 |
 | このプロジェクトの文献調査（`sample_data/literature/`） | 文献で確かめた関係（PMID・日本語の要約・性質） | 論文の文は引用せず、出典（PMID）だけを示す。記録はこのリポジトリの一部 | |
 
+## 分裂酵母版の地図の DB（`data/sp/pathways.db`。2026-10-20 から）
+
+| 出典 | 使っているもの | 利用条件と根拠 | 必要な表記・引用 |
+|---|---|---|---|
+| PomBase | 遺伝子名・産物の説明・別名、GO 注釈（has_input つき）、複合体の注釈、出芽酵母とのオルソログ対応 | **CC BY 4.0**（月次版の index の記載 "Creative Commons Attribution 4.0 International license"） | PomBase・CC BY 4.0・版（2026-10-01）・加工したこと。Carme P et al. 2026 Genetics「PomBase in 2026」（PMID 41518600） |
+| Gene Ontology（go-basic.obo） | GO の用語の名前と階層（注釈の分類） | **CC BY 4.0** | 上の GO の論文とリリース日（2026-07-26） |
+| BioGRID | 分裂酵母の酵素と基質 | **MIT**（上と同じ） | 上と同じ |
+| UniProt | 分裂酵母の活性の調節・修飾された残基 | **CC BY 4.0** | 上と同じ |
+| Complex Portal | 分裂酵母の複合体 | **CC0** | 上と同じ |
+
 ## 発現・リン酸化・破壊株の実測（`data/expression.db`）
 
 | 出典 | 使っているもの | 利用条件と根拠 | 必要な表記・引用 |

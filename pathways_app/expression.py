@@ -11,7 +11,7 @@ from dataclasses import dataclass
 
 from . import conditions
 from .i18n import pick, tr
-from .paths import resource_path
+from .paths import data_path
 
 KINDS = {"mrna": tr("発現（mRNA）"), "phospho": tr("リン酸化")}
 SHORT = {"mrna": "mRNA", "phospho": pick("リン酸化", "Phospho")}   # 説明欄の表の見出し（折り返さない短い名前）
@@ -23,7 +23,7 @@ _missing = False
 def _db() -> sqlite3.Connection | None:
     global _con, _missing
     if _con is None and not _missing:
-        path = resource_path("data", "expression.db")
+        path = data_path("expression.db")
         if not path.exists():
             _missing = True
             return None

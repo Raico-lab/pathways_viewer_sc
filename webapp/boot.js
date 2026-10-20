@@ -141,10 +141,14 @@ async function boot() {
     mark("Python");
     return py;
   })();
+  // 分裂酵母版（version.species が "sp"）は data/sp/ に置く。発現の DB はないことがある
+  const species = version.species || "sc";
+  const dataDir = species === "sc" ? "/app/data" : `/app/data/${species}`;
+  const hasExpression = !!(version.sizes && version.sizes["expression.db"]);
   const files = Promise.all([
     fetchBytes(`app.zip?v=${v}`),
     fetchBytes(`data/pathways.db.gz?v=${v}`),
-    fetchBytes(`data/expression.db.gz?v=${v}`),
+    hasExpression ? fetchBytes(`data/expression.db.gz?v=${v}`) : Promise.resolve(null),
   ]);
   const [pyodide, [appZip, dbGz, exprGz]] = await Promise.all([pyodideReady, files]);
   mark("ファイル");
@@ -152,8 +156,9 @@ async function boot() {
   const FS = pyodide.FS;
   window.pvPyodide = pyodide;   // 調べるとき用（開発者ツールから Python を動かせる）
   pyodide.unpackArchive(appZip, "zip", { extractDir: "/app" });
-  FS.writeFile("/app/data/pathways.db", await gunzip(dbGz));
-  FS.writeFile("/app/data/expression.db", await gunzip(exprGz));
+  FS.mkdirTree(dataDir);
+  FS.writeFile(`${dataDir}/pathways.db`, await gunzip(dbGz));
+  if (exprGz) FS.writeFile(`${dataDir}/expression.db`, await gunzip(exprGz));
   FS.mkdirTree(PERSIST_DIR);
   FS.mount(FS.filesystems.IDBFS, {}, PERSIST_DIR);
   await syncfs(true, FS);
@@ -171,6 +176,7 @@ async function boot() {
 import os, sys
 sys.path[:0] = ["/app/shim", "/app", "/app/site"]
 os.environ["XDG_DATA_HOME"] = "${PERSIST_DIR}"
+os.environ["PATHWAYS_SPECIES"] = "${species}"
 sys.pycache_prefix = "${PERSIST_DIR}/pycache"   # コンパイルした結果をブラウザに残す（webmain._cache_bytecode）
 sys.dont_write_bytecode = True
 import webmain

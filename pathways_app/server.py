@@ -22,9 +22,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from . import datastore, i18n
-from .paths import resource_path, user_data_dir
+from .paths import data_path, user_data_dir
 
-CONFIG_FILE = resource_path("data", "server.json")
+CONFIG_FILE = data_path("server.json")
 SCHEMA_VERSION = 1      # このアプリが読める DB の構造の版（manifest の schema_version と比べる）
 TIMEOUT = 5             # 版の確認・情報源の情報の取得を待つ秒数
 DOWNLOAD_TIMEOUT = 120  # DB のダウンロードを待つ秒数
@@ -116,7 +116,7 @@ CACHE_DIR = user_data_dir() / "server_cache"
 
 def local_json(name: str) -> dict:
     """情報源の情報の手元の版: サーバーがあり、そこから取った写しがあればそれ、なければ同梱の data/ のファイル。"""
-    for path in ((CACHE_DIR / name,) if enabled() else ()) + (resource_path("data", name),):
+    for path in ((CACHE_DIR / name,) if enabled() else ()) + (data_path(name),):
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
             if isinstance(data, dict):

@@ -8,13 +8,15 @@
 E-utilities（esummary）から取る。DB を直したら・文献調査の回を終えたら、もう一度実行する。
 （以前の手作業の複合体（archive/data/complexes.csv）の論文は、今は並べない。複合体の根拠に使うときに戻す）
 
-使い方: .venv/bin/python tools/fetch_paper_list.py
+使い方: .venv/bin/python tools/fetch_paper_list.py [--species sp]（分裂酵母版は data/sp/・sample_data/sp/literature/）
 """
+import argparse
 import csv
 import json
 import os
 import re
 import sqlite3
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -25,6 +27,7 @@ DB = ROOT / "data" / "pathways.db"
 EXPRESSION_DB = ROOT / "data" / "expression.db"
 CURATION = ROOT / "sample_data" / "literature"
 OUT = ROOT / "data" / "papers.json"
+SOURCES = ROOT / "data" / "sources.json"
 ESUMMARY = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
 # 根拠欄で「文献で確認」の部分の終わり（次の出典の始まり）
 NEXT_SOURCE = re.compile(r"; (?=公開データ|SGD|YEASTRACT|GO-CAM|UniProt|BioGRID|PhosphoGRID|作用の向き|⚠)")
@@ -97,8 +100,24 @@ def citation(s: dict) -> dict:
             "authors": ", ".join(authors)}   # 情報源タブで著者でも検索できるように、全著者（"Aalto MK, Keränen S" の形）
 
 
+def configure(code: str) -> None:
+    """種ごとの置き場所に切り替える（sc は data/、sp は data/sp/）。"""
+    global DB, EXPRESSION_DB, CURATION, OUT, SOURCES
+    sys.path.insert(0, str(ROOT))
+    from pathways_app import species
+    sub = species.select(code).data_subdir
+    DB = ROOT.joinpath("data", *sub, "pathways.db")
+    EXPRESSION_DB = ROOT.joinpath("data", *sub, "expression.db")
+    CURATION = ROOT.joinpath("sample_data", *sub, "literature")
+    OUT = ROOT.joinpath("data", *sub, "papers.json")
+    SOURCES = ROOT.joinpath("data", *sub, "sources.json")
+
+
 def main() -> None:
-    sources = json.loads((ROOT / "data" / "sources.json").read_text(encoding="utf-8"))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--species", default="sc", choices=("sc", "sp"))
+    configure(ap.parse_args().species)
+    sources = json.loads(SOURCES.read_text(encoding="utf-8"))
     data_papers = {p["pmid"] for p in sources.get("papers", [])}
     data_papers |= {pmid for s in sources.get("sites", []) for pmid in s.get("cite", [])}
     lit = literature_pmids() | curation_pmids()
