@@ -57,7 +57,7 @@
 | GO-CAM | PomBase の月次版 go-cam_pathways/gocam_py_models/（YAML） | PomBase。CC BY 4.0 | 未取得。GO 注釈の has_input で先に埋めたので後回し |
 | Alliance | PomBase は Alliance の加盟機関ではないため使わない | | 使わない |
 | Deleteome | 相当なし。Bioneer の破壊株は表現型のみ | | 向きの推定に使えない層 |
-| SPELL の条件別発現 | GEO から個別に集める。ストレス応答は Chen 2003、量の基準は Marguerat 2012 | 各論文。GEO | 未着手。条件の対応づけは `data/sp/conditions.csv` に手で作る |
+| SPELL の条件別発現 | PomBase の定性の発現記録（文献由来の増加・減少、PMID つき）。測定値の時系列は Bähler 研の置き場に接続できず未取得 | PomBase。CC BY 4.0 | 2026-10-20 取り込み済み。`tools/build_expression_sp.py` → `data/sp/expression.db`（論文 × 条件 651、遺伝子 × 条件 8,184）|
 | 細胞周期の発現 | Rustici 2004、Oliva 2005、Peng 2005 の同調培養 | GEO | 未着手。`tools/cell_cycle_peaks.py` を種の設定で動かす |
 | Leutert 2023 のリン酸化 | 細胞周期のキナーゼの基質は Swaffer 2018 *Cell Rep*（PMID 29996109）。条件別の大規模データは探す | 各論文 | 未着手 |
 | paralogs.tsv、YGOB | 使わない。全ゲノム重複がないため | | 不要 |
@@ -130,7 +130,7 @@
 4. 比較用の `data/compare/orthologs.tsv` を作り、出芽酵母版の文献確認済みの関係をオルソログ対に写して「未調査」の一覧を出す（2026-10-20 済み。`tools/compare_species.py` → `docs/compare/sp_secondary_worklist.tsv` 7,124 組）
 5. 一次の文献確認を 400 遺伝子ずつ回す。回を終えるたび `tools/fetch_paper_list.py --species sp`
 6. 二次の文献確認を関係の組ごとに回す
-7. 条件別の発現と細胞周期の発現を集め、`data/sp/expression.db` を作る
+7. 条件別の発現と細胞周期の発現を集め、`data/sp/expression.db` を作る（2026-10-20 に PomBase の定性の記録で作った。細胞周期の時期の発現の山は未着手）
 8. 四分類と新規候補を出し、`docs/compare/summary.md` にまとめる
 9. ブラウザ版を Raico-lab/pathways_viewer_sp に公開する。出芽酵母版の使い方のスライドと操作ガイドに分裂酵母版の節を足す
 

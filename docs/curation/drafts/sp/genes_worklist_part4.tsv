@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+1	vht1	SPAC1B3.16c	6	plasma membrane vitamin H transmembrane transporter Vht1	←cbf11 transcription [27687771] | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+1	vps10	SPBC16C6.06	6	sorting receptor for vacuolar proteins, Vps10	←isp6 proteolysis [31341193] | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+1	yap18	SPBC19F8.03c	6	endocytic adaptor, ENTH/VHS domain Yap18	→ede1 binding [39316607] | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+1	agl1	SPAPB24D3.10c	5	maltose alpha-glucosidase Agl1	←pcr1 transcription [24224056] | ←atf1 transcription [24224056] | ←php3 transcription | ←zas1 transcription | ←SPBC56F2.05c transcription	
+1	aha1	SPBC1711.08	5	chaperone activator Aha1	→hsp90 activation [23664927] | ←klf1 transcription | ←hsf1 transcription | ←zas1 transcription | ←ubp15 deubiquitination	
+1	alp7	SPAC890.02c	5	TACC protein Alp7	←plo1 phosphorylation [23770679] | ←cdc2 phosphorylation [24790093] | ←ndc80 binding [23427262] | ←csi1 binding [25057016] | ←mca1 transcription	
+1	byr4	SPAC222.10c	5	SIN signalling inhibitor, two-component GAP Byr4	←plo1 phosphorylation [21131906] | ←cdc2 phosphorylation [24920823] | →fin1 binding [15132994] | ←cdc11 binding [11676915] | →spg1 inhibition [9742395]	
+1	cdc12	SPAC1F5.04c	5	cytokinetic formin Cdc12	←sid2 phosphorylation [24115772] | ←clp1 dephosphorylation [29343550] | ←cdc15 binding [33357436] | ←reb1 transcription | ←cdc2 phosphorylation	
+1	cdr1	SPAC644.06c	5	serine/threonine protein kinase (NIM1 family) Cdr1/Nim1	←sty1 phosphorylation [28924043] | →cdr2 phosphorylation [29514920] | →wee1 phosphorylation [8515818] | ←nif1 inhibition [9135149] | ←reb1 transcription	
+1	cgs1	SPAC8C9.03	5	cAMP-dependent protein kinase regulatory subunit Cgs1	→pka1 inhibition [21869531] | ←pcr1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+1	crb2	SPBC342.05	5	BRCT and tudor domain DNA checkpoint protein Crb2	←cdc2 phosphorylation [10488332;24074952] | ←set9 phosphorylation [15550243] | ←hta2 binding [20679485] | →chk1 binding [22792081] | ←hta1 binding [20679485]	
+1	cul3	SPAC24H6.03	5	cullin 3	←ned8 neddylation [11504566] | ←csn1 neddylation [11504566] | ←csn4 neddylation [11504566] | ←csn5 neddylation [11504566] | ←nep1 deneddylation [15769255]	
+1	epe1	SPCC622.16c	5	histone demethylase-like, Jmjc domain Epe1	←ddb1 proteolysis [21215368] | ←cdt2 proteolysis [21215368] | ←swi6 binding [17449867] | ←pka1 phosphorylation [35171902] | ←cdc2 phosphorylation	
+1	fin1	SPAC19E9.02	5	serine/threonine protein kinase, NIMA related Fin1	←sid2 phosphorylation [22684255] | →cut12 phosphorylation [23333317] | →sid4 phosphorylation [28774892] | ←byr4 binding [15132994] | ←sep1 transcription [18057023]	
+1	fzr2	SPAC13G6.08	5	meiotic fizzy-related APC coactivator Fzr2	→cut2 ubiquitination [21389117] | →cdc13 ubiquitination [21389117] | →mes1 ubiquitination [21389117] | ←fhl1 transcription | ←mmi1 binding	
+1	git5	SPBC32H8.07	5	heterotrimeric G protein beta (WD repeat) subunit Git5	→git3 binding [20139237] | →gpa2 binding [20139237] | ←pcr1 transcription | ←fep1 transcription | ←sak1 transcription	
+1	gtr1	SPBC337.13c	5	RagA/B GTPase Gtr1	←npr2 inhibition [29199950] | ←vam6 activation [22344254] | ←lam2 binding [27227887] | →tor2 activation [29199950] | ←npr3 inhibition [29199950]	
+1	mbx1	SPBC19G7.06	5	DNA-binding transcription factor, MADS-box Mbx1	←plo1 phosphorylation [18057023] | ←clp1 dephosphorylation [21098641] | ←cdc2 phosphorylation [21098641] | →ecm33 transcription [20032302] | ←reb1 transcription	
+1	mes1	SPAC5D6.08c	5	meiotic APC inhibitor Mes1	←slp1 ubiquitination [21389117] | ←srw1 ubiquitination [21389117] | ←fzr2 ubiquitination [21389117] | →slp1 inhibition [21389117] | →mfr1 inhibition [21389117]	
+1	mfm1	SPAPB8E5.05	5	M-factor precursor Mfm1	←mam4 methylation [9032282] | →map3 activation [8380233] | ←mat1-Mc transcription [8196631] | ←ste11 transcription [8196631] | ←atf1 transcription	
+1	mph1	SPBC106.01	5	dual specificity protein kinase Mph1	→spc7 phosphorylation [22660415;28497540] | →mad2 phosphorylation [22281223] | →mad3 phosphorylation [26882497] | →bub1 phosphorylation [27618268] | ←ndc80 binding [26900649]	
+1	pch1	SPBC32F12.06	5	P-TEFB associated cyclin, cyclin T Pch1	←cdk9 phosphorylation [29899453;12904290] | →spt5 phosphorylation [22508988] | →spb1 phosphorylation [22508988] | →cdk9 activation [12904290] | ←cdc2 phosphorylation	
+1	pcp1	SPAC6G9.06c	5	gamma tubulin complex linker, pericentrin/kendrin Pcp1	←plo1 phosphorylation [24963130] | ←ppc89 binding [38985524] | →gtb1 binding [19942852] | →plo1 binding [19942852] | →cam1 binding [38985524]	
+1	pds5	SPAC110.02	5	mitotic and meiotic cohesin unloading complex subunit Pds5	→eso1 binding [28343969] | →hrk1 binding [28343969] | ←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+1	pho8	SPBC14F5.13c	5	vacuolar membrane alkaline phosphatase	←psp3 proteolysis [21153812] | ←loz1 transcription [31239353] | ←isp6 proteolysis [21153812] | ←pcr1 transcription | ←atf1 transcription	
+1	php4	SPBC16E9.01c	5	CCAAT-binding factor complex repressor Php4	←hul6 ubiquitination [38272226] | ←crm1 localization [19502236] | ←fep1 transcription [16963626] | ←fra2 inhibition [25806539] | ←grx4 inhibition [25806539]	
+1	pin1	SPCC16C4.03	5	peptidyl-prolyl cis-trans isomerase Pin1	←rpb1 binding [33410907] | ←zas1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+1	pmt3	SPBC365.06	5	ubiquitin-like protein modifier SUMO	←ulp1 desumoylation [24818994;39880258] | ←ulp2 desumoylation [24818994] | ←rfp1 ubiquitination [28552615] | ←rfp2 ubiquitination [28552615] | ←slx8 ubiquitination [28552615]	
+1	ppc89	SPAC4H3.11c	5	spindle pole body protein Ppc89	→sid4 binding [16775007] | →pcp1 binding [38985524] | ←fhl1 transcription | ←teb1 transcription | ←cdc2 phosphorylation	
+1	ppr10	SPBC106.19	5	mitochondrial general translational activator, PPR repeat Ppr10	←mpa1 activation [28334955] | →mti2 binding [34119521] | →mti3 binding [34119521] | ←fhl1 transcription | ←deb1 transcription	
+1	pqr1	SPAC6B12.07c	5	ubiquitin-protein ligase E3, phosphate quantity regulator Pqr1/Spx1	→pho84 ubiquitination [34147496] | ←pcr1 transcription | ←rsv2 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination	
+1	ptl1	SPCC1450.16c	5	triacylglycerol lipase ptl1	←cbf11 transcription [26366556] | ←res2 transcription | ←mca1 transcription | ←cdc10 transcription | ←res1 transcription	
+1	rad21	SPCC338.17c	5	mitotic cohesin complex kleisin subunit Rad21	←pef1 phosphorylation [31895039] | ←nrm1 transcription [25533348] | ←pph3 dephosphorylation [28438891] | ←cut1 proteolysis [12390246] | ←cdc10 transcription	
+1	rad4	SPAC23C4.18c	5	BRCT domain protein Rad4	←hsk1 phosphorylation [21095590] | →chk1 binding [24663817] | →rad9 binding [24074952] | ←rad9 binding [24663817] | ←cdc2 phosphorylation	
+1	rad9	SPAC664.07c	5	checkpoint clamp complex protein Rad9	←rad4 binding [24074952] | →rad4 binding [24663817] | ←rad3 phosphorylation [15155581] | ←hsk1 phosphorylation [21095590] | ←tel1 phosphorylation [15155581]	
+1	ras1	SPAC17H9.09c	5	GTPase Ras1	→byr2 binding [7923372;9514947] | ←efc25 activation [12052869] | ←gap1 inhibition [24147005] | ←ste6 activation [12052869] | ←scd2 binding [7923372]	
+1	rgf3	SPCC645.06c	5	RhoGEF for Rho1, Rgf3	←cdc15 binding [25428987] | ←ace2 transcription [16291723] | ←art1 binding [25473118] | →rho1 activation [25473118] | ←cdc2 phosphorylation	
+1	rho2	SPAC16.01	5	Rho family GTPase Rho2	←rga2 enzymatic [18793338] | →pck2 activation [24498240] | ←rga7 inhibition [18793338] | ←rga4 inhibition [20164182] | ←rga6 inhibition [26960792]	
+1	rng2	SPAC4F8.13c	5	IQGAP domain cytoskeleton scaffold protein Rng2	→myo2 binding [21422229] | →rlc1 binding [21422229] | →cdc4 binding [21376595] | ←mid1 binding [21376595] | ←dsk1 phosphorylation	
+1	scd2	SPAC22H10.07	5	Cdc42 GTPase complex scaffold subunit Scd2	←shk1 phosphorylation [10567532] | ←cdc42 binding [31719163] | →scd1 binding [7923372] | →cdc42 binding [7923372] | →ras1 binding [7923372]	
+1	scw1	SPCC16C4.07	5	RNA-binding protein Scw1	←sid2 phosphorylation [23394829] | ←sid1 phosphorylation [23394829] | ←dsk1 phosphorylation | ←lkh1 phosphorylation | ←cdc2 phosphorylation	
+1	sec3	SPAC17G8.12	5	exocyst complex subunit Exo1	←pub1 ubiquitination [28765280] | ←orb6 phosphorylation [30726745] | ←pib1 ubiquitination [28765280] | ←uch2 deubiquitination [28765280] | ←ubp3 deubiquitination [28765280]	
+1	spg1	SPAC1565.06c	5	SIN signalling GTPase Spg1	←etd1 inhibition [19736319] | ←cdc11 binding [11676915] | →cdc7 binding [9420333] | ←byr4 inhibition [9742395] | ←cdc16 inhibition [9742395]	
+1	spk1	SPAC31G5.09c	5	MAP kinase Spk1	→ste11 phosphorylation [15713656] | ←sms1 binding [41844616] | ←byr1 phosphorylation [8413241] | ←res2 transcription | ←res1 transcription	
+1	sro1	SPBC1347.11	5	stress responsive orphan 1	←pka1 phosphorylation [18410345] | ←pap1 transcription [27664222] | ←atf1 transcription [18410345] | ←pho7 transcription | ←adn3 transcription	
+1	ste6	SPCC1442.01	5	RasGEF Ste6	→ras1 activation [12052869] | ←res2 transcription | ←mca1 transcription | ←cdc10 transcription | ←res1 transcription	
+1	tco1	SPAC17G6.02c	5	RTA1-like protein	←sre1 transcription [18276645] | ←SPAC3H8.08c transcription | ←toe3 transcription | ←SPBC16G5.17 transcription | ←prt1 transcription	
+1	tra1	SPBP16F5.03c	5	SAGA complex, phosphatidylinositol pseudokinase subunit Tra1	→ste11 transcription [21642955] | →mei2 transcription [21642955] | ←hsp90 other | ←tti2 binding | ←tti1 binding	
+1	ubr1	SPBC19C7.02	5	N-end-recognizing protein, UBR ubiquitin-protein ligase E3 Ubr1	→pap1 ubiquitination [23209828] | →sre1 proteolysis [22017871] | →mei2 ubiquitination [11702950] | →rhp6 ubiquitination [23209828] | ←hsf1 transcription	
+1	uch2	SPBC409.06	5	ubiquitin C-terminal hydrolase Uch2	→sec3 deubiquitination [28765280] | →ned8 deneddylation [23496905] | ←ubp9 deubiquitination | ←ubp15 deubiquitination | ←ubp5 deubiquitination	
+1	wis4	SPAC9G1.02	5	MAP kinase kinase kinase Wis4	→wis1 phosphorylation [9718372;9321395] | ←mcs4 activation [23389634] | ←lkh1 phosphorylation | ←SPAC3F10.12c transcription | ←cdc2 phosphorylation	
+1	aat1	SPBC359.03c	4	plasma membrane amino acid transmembrane transporter Aat1	←pub1 ubiquitination [22194353] | ←rst2 transcription | ←toe3 transcription | ←pho7 transcription	
+1	alp14	SPCC895.07	4	TOG/XMAP215 microtubule plus end tracking polymerase Alp14	→nda2 enzymatic [22696680] | →nda3 enzymatic [22696680] | ←dsk1 phosphorylation | ←cdc2 phosphorylation	
+1	atg43	SPAC14C4.01c	4	mitophagy receptor Atg43	→atg8 binding [33138913] | ←mim2 localization [33138913] | ←mim1 localization [33138913] | ←sre1 transcription	
+1	bqt4	SPBC19C7.10	4	integral nuclear inner membrane protein Bqt4	→rap1 binding [19948484] | →bqt3 binding [19948484] | ←bqt3 binding [19948484] | ←cdc2 phosphorylation	
+1	brl2	SPCC970.10c	4	histone H2B-K119 ubiquitin ligase complex (HULC) subunit, ubiquitin-protein ligase E3 Brl2	←rhp6 ubiquitination [17363370] | →htb1 ubiquitination [17363370] | ←deb1 transcription | ←sak1 transcription	
+1	byr1	SPAC1D4.13	4	MAP kinase kinase Byr1	←sms1 binding [41844616] | →spk1 phosphorylation [8413241] | ←byr2 phosphorylation [9315645] | ←ste11 transcription	
+1	byr2	SPBC1D7.05	4	MAP kinase kinase kinase Byr2	←ras1 binding [7923372;9514947] | ←ste4 activation [8816472] | →byr1 phosphorylation [9315645] | ←ste11 transcription [1435723]	
+1	ccq1	SPCC188.07	4	shelterin complex HEAT repeat subunit Ccq1	←tel1 phosphorylation [22302936] | ←rad3 phosphorylation [22302936] | →clr3 binding [17289569] | ←cdc2 phosphorylation	
+1	chp1	SPAC18G6.02c	4	heterochromatin (HP1) family chromodomain protein Chp1	←hht1 binding [20299449] | ←hht3 binding [20299449] | ←tas3 binding [17531816] | ←hht2 binding [20299449]	
+1	csc1	SPBC3H7.13	4	SIP/FAR complex FHA domain subunit Csc1	→csc4 binding [38865179] | →csc3 binding [38865179] | →csc2 binding [38865179] | ←sre1 transcription	
+1	ctp1	SPCC338.08	4	endonuclease activator Ctp1	←cka1 phosphorylation [33836577] | ←nbs1 binding [19804755] | →mre11 activation [33836577] | ←cdc10 transcription	
+1	cut12	SPBC649.05	4	spindle pole body cell cycle signalling scaffold Cut12	→plo1 binding [12815070;23333317] | ←fin1 phosphorylation [23333317] | ←cdc2 phosphorylation [23333317] | →dis2 binding [23333317]	
+1	cut15	SPCC962.03c	4	importin alpha family nuclear import signal receptor adaptor Cut15	→cut14 localization [18362178] | →cnd1 localization [18362178] | →pap1 localization [15937127] | ←ubp5 deubiquitination	
+1	cyc1	SPCC191.07	4	cytochrome c	←php2 transcription [23832353] | ←php3 transcription | ←fep1 transcription | ←ubp4 deubiquitination	
+1	cyk3	SPAC9G1.06c	4	Nebulin-family actin filament anchoring protein Cyk3	←pom1 phosphorylation [29249658] | ←kin1 phosphorylation [29249658] | ←lkh1 phosphorylation | ←cdc2 phosphorylation	
+1	dap1	SPAC25B8.01	4	cytochrome P450 regulator Dap1	→erg11 activation [17276356] | →erg5 activation [17276356] | ←fep1 transcription | ←sre1 transcription	

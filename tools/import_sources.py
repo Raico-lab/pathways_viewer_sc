@@ -208,6 +208,10 @@ def load_literature(folder: Path, name_to_gene: dict[str, str]) -> pd.DataFrame:
                 parts.append(f"確度: {r['confidence']}")
             if "フィードバック" in r.get("note", ""):   # 列 note に「フィードバック」と書いた関係は、階層の計算に使わない
                 parts.append(FEEDBACK)
+            stage = {"primary": "一次調査（分裂酵母だけで探した）", "ortholog": "二次調査（出芽酵母のオルソログ対から探した）"}.get(
+                (r.get("stage", "") or "").strip())
+            if stage:   # 分裂酵母版の調査の段階（docs/POMBE_PLAN.md の 5）
+                parts.append(stage)
             for a, b, marks in pairs:
                 rows.append([a, b, r.get("interaction_type", "") or "other", r.get("effect", "") or "none", "", "", "",
                              "; ".join(parts + ([marks] if marks else []))])

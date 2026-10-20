@@ -29,7 +29,7 @@ Pathways viewer のソースコードは GPLv3（`LICENSE`）です。**同梱�
 
 | 出典 | 使っているもの | 利用条件と根拠 | 必要な表記・引用 |
 |---|---|---|---|
-| PomBase | 遺伝子名・産物の説明・別名、GO 注釈（has_input つき）、複合体の注釈、出芽酵母とのオルソログ対応 | **CC BY 4.0**（月次版の index の記載 "Creative Commons Attribution 4.0 International license"） | PomBase・CC BY 4.0・版（2026-10-01）・加工したこと。Carme P et al. 2026 Genetics「PomBase in 2026」（PMID 41518600） |
+| PomBase | 遺伝子名・産物の説明・別名、GO 注釈（has_input つき）、複合体の注釈、出芽酵母とのオルソログ対応、定性の発現記録（`data/sp/expression.db`） | **CC BY 4.0**（月次版の index の記載 "Creative Commons Attribution 4.0 International license"） | PomBase・CC BY 4.0・版（2026-10-01）・加工したこと。Carme P et al. 2026 Genetics「PomBase in 2026」（PMID 41518600） |
 | Gene Ontology（go-basic.obo） | GO の用語の名前と階層（注釈の分類） | **CC BY 4.0** | 上の GO の論文とリリース日（2026-07-26） |
 | BioGRID | 分裂酵母の酵素と基質 | **MIT**（上と同じ） | 上と同じ |
 | UniProt | 分裂酵母の活性の調節・修飾された残基 | **CC BY 4.0** | 上と同じ |

@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+1	dut1	SPAC644.05c	4	deoxyuridine 5'-triphosphate nucleotidohydrolase	←nrm1 transcription [25533348] | ←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+1	ecl1	SPCC70.12c	4	TORC1 inhibitor, Ecl1	←zip1 transcription [28388826] | ←atf1 transcription [24696293] | ←fil1 transcription [33970532] | →tor2 inhibition [39910760]	
+1	fbp1	SPBC1198.14c	4	fructose-1,6-bisphosphatase Fbp1	←pcr1 transcription [24224056] | ←rst2 transcription [11739717] | ←atf1 transcription [24224056] | ←php2 transcription [11238405]	
+1	fft3	SPAC25A8.01c	4	histone chaperone/ATP-dependent chromatin remodeller, SMARCAD1 family Fft3	→cnp1 localization [35970865] | ←sst2 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+1	gcn2	SPBC36B7.09	4	eIF2 alpha kinase Gcn2	←gcn1 activation [28771613] | →tif211 phosphorylation [28771613] | →gcn3 phosphorylation [33534698] | →sty1 phosphorylation [23687372]	
+1	gcn3	SPCC11E10.07c	4	translation initiation factor eIF2B alpha subunit Gcn3	←tif211 inhibition [31048492] | ←gcn2 phosphorylation [33534698] | →tif211 activation [27627185] | ←deb1 transcription	
+1	gef1	SPAC24H6.09	4	RhoGEF for Cdc42 (Gef1)	←cdc42 enzymatic [12529446] | ←orb6 phosphorylation [26246599] | →cdc42 activation [12972551] | ←cdc2 phosphorylation	
+1	gld1	SPAC13F5.03c	4	glycerol dehydrogenase Gld1	←tup12 transcription [20396879] | ←scr1 transcription [20396879] | ←php3 transcription | ←adn3 transcription	
+1	gpa2	SPAC23H3.13c	4	heterotrimeric G protein alpha-2 subunit Gpa2	←sck1 phosphorylation [24297439] | →cyr1 activation [15831585] | ←git5 binding [20139237] | ←git3 activation [11014802]	
+1	hri1	SPAC20G4.03c	4	eIF2 alpha kinase Hri1	→tif211 phosphorylation [12242291] | →sty1 phosphorylation [23687372] | ←ubp9 deubiquitination | ←ubp5 deubiquitination	
+1	hrk1	SPAC23C4.03	4	haspin related kinase Hrk1	→hht1 phosphorylation [20929775] | ←pds5 binding [28343969] | →hht2 phosphorylation [20929775] | →hht3 phosphorylation [20929775]	
+1	imp1	SPBC1604.08c	4	importin alpha family nuclear import signal receptor adaptor Imp1	→rpn8 localization [25963819] | →cdc48 localization [25963819] | →mid1 localization [30853434] | →pap1 localization [15937127]	
+1	its3	SPAC19G12.14	4	1-phosphatidylinositol-4-phosphate 5-kinase Its3	←cki1 phosphorylation [9873063] | ←SPAC3H8.08c transcription | ←mca1 transcription | ←SPBC16G5.17 transcription	
+1	kpa1	SPCC553.07c	4	DinB translesion DNA repair polymerase, pol kappa	←nrm1 transcription [25533348] | ←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+1	mad3	SPCC1795.01c	4	mitotic spindle checkpoint protein Mad3	←mph1 phosphorylation [26882497] | ←bub1 binding [31257143] | →slp1 inhibition [22437499] | ←cdc2 phosphorylation	
+1	mam4	SPAC10F6.12c	4	protein-S isoprenylcysteine O-methyltransferase Mam4	→mfm2 methylation [9032282] | →mfm1 methylation [9032282] | →mfm3 methylation [9032282] | ←SPAC11D3.17 transcription	
+1	mfm3	SPBPJ4664.03	4	M-factor precursor Mfm3	←mam4 methylation [9032282] | ←mat1-Mc transcription [8196631] | ←ste11 transcription [8196631] | →map3 activation [8380233]	
+1	mfr1	SPBC1198.12	4	meiotic APC activator Mfr1	→cdc13 ubiquitination [21389117;11493649] | →cut2 ubiquitination [21389117] | ←mes1 inhibition [21389117] | ←cuf2 transcription [23628763]	
+1	mis4	SPAC31A2.05c	4	cohesin loading factor (adherin) Mis4/Scc2	←plo1 phosphorylation [38448160] | →psm1 activation [33176147] | ←deb1 transcription | ←cdc2 phosphorylation	
+1	mod5	SPBC530.04	4	Tea1 anchoring protein Mod5	←pom1 phosphorylation [25720772] | ←kin1 phosphorylation [29249658] | →tea1 binding [12789340] | ←cdc2 phosphorylation	
+1	myo2	SPCC645.05c	4	myosin II heavy chain	←clp1 dephosphorylation [18378776] | ←rng2 binding [21422229] | ←mid1 binding [15184401] | ←rng3 other [24244528]	
+1	myp2	SPAC4A8.05c	4	myosin II heavy chain Myo3	←fkh2 transcription [15195092] | ←sep1 transcription [15195092] | ←rng3 other [19098712] | ←sak1 transcription	
+1	nse2	SPAC16A10.06c	4	Smc5-6 complex non-SMC SUMO ligase subunit Nse2	←smc6 sumoylation [15601841] | ←nse3 sumoylation [15601841] | →smc6 sumoylation [18031226] | →rqh1 sumoylation [18031226]	
+1	orb6	SPAC821.12	4	serine/threonine protein kinase Orb6	→gef1 phosphorylation [26246599] | →sts5 phosphorylation [27474797] | →sec3 phosphorylation [30726745] | →sec5 phosphorylation [30726745]	
+1	pab2	SPBC16E9.12c	4	nuclear poly(A) binding protein (PABP) Pab2	←rmt1 methylation [17213188] | →ssm4 binding [20622014] | →rec10 binding [20622014] | →mek1 binding [20622014]	
+1	pal1	SPCP1E11.04c	4	membrane associated protein Pal1	←pom1 phosphorylation [25720772] | ←kin1 phosphorylation [29249658] | ←dsk1 phosphorylation | ←cdc2 phosphorylation	
+1	pbi2	SPCC338.12	4	vacuolar proteinase B inhibitor Pbi2	→isp6 inhibition [8312388] | ←fep1 transcription | ←sak1 transcription | ←gsf1 transcription	
+1	pdc201	SPAC3G9.11c	4	pyruvate decarboxylase	←phx1 transcription [25102102] | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp5 deubiquitination	
+1	pmp20	SPCC330.06c	4	thioredoxin-related chaperone Pmp20	←pho7 transcription [23231582] | ←fhl1 transcription | ←pcr1 transcription | ←fep1 transcription	
+1	pre6	SPBC106.16	4	20S proteasome complex subunit alpha 4 Pre6	←crm1 localization [20133687] | ←dsk1 phosphorylation | ←lkh1 phosphorylation | ←cdc2 phosphorylation	
+1	psp3	SPAC1006.01	4	vacuolar serine protease Psp3	→cpy1 proteolysis [21153812] | →pho8 proteolysis [21153812] | →cps1 proteolysis [33788833] | ←ubp9 deubiquitination	
+1	rad52	SPAC30D11.10	4	DNA recombination mediator Rad52 (previously Rad22)	←pli1 sumoylation [18031226] | →rad51 binding [18416603] | ←dsk1 phosphorylation [39789818] | ←cdc2 phosphorylation	
+1	rga6	SPBC354.13	4	RhoGAP for Cdc42, Rga6	→cdc42 inhibition [30279276] | →rho2 inhibition [26960792] | ←ubp9 deubiquitination | ←ubp5 deubiquitination	
+1	rgf1	SPCC645.07	4	RhoGEF for Rho1, Rgf1	←crm1 localization [24478458] | ←rad24 inhibition [24478458] | ←cds1 phosphorylation [24478458] | →rho1 activation [16324155]	
+1	rho4	SPAC16A10.04	4	Rho family GTPase Rho4	←gef2 activation [23966468] | ←gef3 activation [25411334] | ←sak1 transcription | ←fkh2 transcription	
+1	rnc1	SPCC757.09c	4	KH domain RNA-binding protein Rnc1	←pmk1 phosphorylation [12931193] | ←sty1 phosphorylation [31911490] | ←ubp4 deubiquitination | ←fil1 transcription	
+1	rng10	SPAC688.07c	4	cytoskeleton adaptor for Rga7 Rng10	→rga7 binding [30840879] | →trs120 binding [41144523] | →ync13 binding [41144523] | ←ubp5 deubiquitination	
+1	rps2	SPCC576.08c	4	40S ribosomal protein S2	←rmt3 methylation [15175657] | ←fhl1 transcription | ←sfp1 transcription | ←deb1 transcription	
+1	sad1	SPBC12D12.01	4	spindle pole body SUN domain protein Sad1	←bqt2 binding [16615890] | ←bqt1 binding [16615890] | →csi1 binding [23166349] | ←cdc2 phosphorylation	
+1	sbp1	SPBC1773.07c	4	RanGAP Sbp1	→spi1 inhibition [9504913] | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+1	set1	SPCC306.04c	4	histone H3-K4 methyltransferase, Set1C/COMPASS complex, Set1	→hht3 methylation [12589755] | ←rpb1 binding [16087749] | →hht1 methylation [12589755] | →hht2 methylation [12589755]	
+1	set2	SPAC29B12.02c	4	histone lysine H3-K36 methyltransferase Set2	→hht1 methylation [16087749] | →hht2 methylation [16087749] | →hht3 methylation [16087749] | ←rpb1 binding [16087749]	
+1	set9	SPCC4B3.12	4	histone lysine H4-K20 methyltransferase Set9	→hhf1 methylation [15550243] | →hhf2 methylation [15550243] | →hhf3 methylation [15550243] | →crb2 phosphorylation [15550243]	
+1	sgo2	SPAC15A10.15	4	centromeric adaptor, shugoshin Sgo2	→bir1 binding [20739936] | ←hta2 binding [19965387] | ←hta1 binding [19965387] | ←cdc2 phosphorylation	
+1	skp1	SPBC409.05	4	SCF ubiquitin ligase complex subunit Skp1	→cdc20 proteolysis [23349636] | →rad51 ubiquitination [25165823] | ←ubp9 deubiquitination | ←ubp15 deubiquitination	
+1	sms1	SPAC23E2.03c	4	pheromone-MAPK scaffold Sms1	→byr1 binding [41844616] | →spk1 binding [41844616] | →ste4 binding [41844616] | ←gpa1 binding [41844616]	
+1	spb1	SPAC1687.11	4	ribosome bigenesis rRNA methyltransferase Spb1	←cdk9 phosphorylation [22508988] | ←pch1 phosphorylation [22508988] | ←mcs6 phosphorylation [22508988] | ←sfp1 transcription	
+1	spo6	SPBC1778.04	4	Spo4-Spo6 kinase complex regulatory subunit Spo6	←mei4 transcription [11739743;17804800] | ←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+1	ssp1	SPCC297.03	4	calcium/calmodulin-dependent (CaMKK) protein kinase Ssp1	→ssp2 phosphorylation [28223368;28515144] | ←cdr2 phosphorylation [24508166] | →kin1 phosphorylation [29249658] | →cdr2 phosphorylation [24508166]	
+1	ssu72	SPAC3G9.04	4	RNA polymerase II CTD phosphatase Ssu72	→stn1 dephosphorylation [30796050] | →rpb1 dephosphorylation [33410907] | ←fhl1 transcription | ←gsf1 transcription	
+1	suc22	SPBC25D12.04	4	ribonucleotide reductase small subunit Suc22	←spd1 binding [12695334] | ←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+1	taf12	SPAC15A10.02	4	SAGA complex/transcription factor TFIID complex subunit A Taf12	←pab1 dephosphorylation [29079657] | ←ppa2 dephosphorylation [29079657] | ←gad8 phosphorylation [29079657] | ←cdc2 phosphorylation	
+1	tos4	SPAP14E8.02	4	chromatin binding FHA domain protein Tos4	←nrm1 transcription [25533348] | ←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+1	ubc11	SPCC1259.15c	4	ubiquitin conjugating enzyme E2, for APC Ubc11/UbcP4	→ubi4 ubiquitination [23442800] | ←uba1 ubiquitination [23416107] | →slp1 ubiquitination [23442800] | →cdc13 ubiquitination [12724408]	
+1	ubi4	SPBC337.08c	4	protein modifier, ubiquitin	←ubc11 ubiquitination [23442800] | ←mug105 deubiquitination [29476094] | ←sst2 deubiquitination [34100774] | →sst2 inhibition [24787148]	
+1	SPBC1347.14c	SPBC1347.14c	3	dubious	←pap1 transcription [27664222] | ←pho7 transcription | ←adn3 transcription	
+1	abc3	SPBC359.05	3	vacuolar heme ABC transmembrane exporter Abc3	←fep1 transcription [19915076] | ←php3 transcription | ←SPAC3H8.08c transcription	
+1	ago1	SPCC736.11	3	argonaute	←arb1 inhibition [17310250] | ←stc1 binding [20211136] | →tri1 binding [24095277]	
+1	asf1	SPCC663.05c	3	histone H3-H4 chaperone Asf1	←dsk1 phosphorylation [22683458] | ←san1 ubiquitination [21324894] | →cnp1 localization [23089178]	
+1	atg8	SPBP8B7.24c	3	autophagy associated protein Atg8	←atg43 binding [33138913] | ←phb1 binding [38964378] | ←phb2 binding [38964378]	
+1	blt1	SPBC1A4.05	3	cortical scaffold protein Blt1	→sid2 binding [24790095] | →mob1 binding [24790095] | →clp1 binding [24790095]	
+1	bqt3	SPCC594.07c	3	bouquet formation protein Bqt3	←bqt4 binding [19948484] | →rap1 binding [19948484] | →bqt4 binding [19948484]	
+1	brc1	SPBC582.05c	3	BRCT domain protein Brc1	←hta2 binding [30348841] | →nse6 binding [30348841] | ←hta1 binding [30348841]	
+1	bub3	SPAC23H3.08c	3	mitotic spindle checkpoint WD repeat protein Bub3	←spc7 binding [22521786] | ←deb1 transcription | ←fkh2 transcription	
+1	ccp1	SPBC36B7.08c	3	CENP-A histone disassembly chaperone Ccp1	→cnp1 localization [27666591] | →pht1 localization [27666591] | ←cnp20 binding [34810257]	
+1	cdc48	SPAC1565.08	3	AAA family ATPase involved in ubiquitin-mediated protein degradation Cdc48	←imp1 localization [25963819] | ←rbd2 binding [27655872] | ←dsk1 phosphorylation	
+1	cdc7	SPBC21.06c	3	SIN signalling serine/threonine protein kinase Cdc7	→cdc11 phosphorylation [12546793] | ←cdc11 binding [11676915] | ←spg1 binding [9420333]	

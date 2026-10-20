@@ -1,0 +1,87 @@
+"""分裂酵母の文献調査の下書き（部ごとの CSV）を 1 つにまとめて sample_data/sp/literature/ に入れる。
+
+    .venv/bin/python tools/merge_sp_drafts.py <下書きのフォルダ> --round 1 [--drive <退避先>]
+
+- genes_part*.csv を読み、status が空・PMID が空の行を落とし、同じ組（上流・下流・種類）の重複は先の行を残す
+- 列 evidence（論文から写した一文）は空にする（リポジトリに引用を入れない決まり）。元の下書きは --drive のフォルダへ写す
+- genes_not_found_part*.csv は docs/curation/sp/genes_not_found.csv に足す（同じ遺伝子はまとめる）
+- 遺伝子名が DB にないものは報告して落とす
+"""
+import argparse
+import csv
+import shutil
+import sqlite3
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+COLUMNS = ["source_protein", "target_protein", "interaction_type", "effect", "direct", "condition", "pmids", "evidence", "confidence",
+           "status", "note", "verified_on", "verified_note", "partner", "site", "evidence_kind", "necessity", "redundant_with",
+           "strength", "layer", "timing", "stage"]
+DB = ROOT / "data" / "sp" / "pathways.db"
+OUT_DIR = ROOT / "sample_data" / "sp" / "literature"
+NOT_FOUND = ROOT / "docs" / "curation" / "sp" / "genes_not_found.csv"
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("folder", type=Path)
+    ap.add_argument("--round", type=int, required=True)
+    ap.add_argument("--drive", type=Path, default=None)
+    args = ap.parse_args()
+    con = sqlite3.connect(DB)
+    names = {g.upper(): g for (g,) in con.execute("select gene_name from proteins")}
+    names.update({s.upper(): g for g, s in con.execute("select gene_name, standard_name from proteins")})
+    rows, seen, dropped = [], set(), []
+    for path in sorted(args.folder.glob("genes_part*/genes_part*.csv")) + sorted(args.folder.glob("genes_part*.csv")):
+        with open(path, encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                a, b = names.get((r.get("source_protein") or "").strip().upper()), names.get((r.get("target_protein") or "").strip().upper())
+                pmids = (r.get("pmids") or "").strip()
+                if not a or not b or not pmids or not (r.get("status") or "").strip():
+                    dropped.append((path.name, r.get("source_protein"), r.get("target_protein"), "遺伝子が DB にない" if not (a and b) else "PMID か status が空"))
+                    continue
+                key = (a, b, (r.get("interaction_type") or "").strip().lower())
+                if key in seen:
+                    continue
+                seen.add(key)
+                out = {c: (r.get(c) or "").strip() for c in COLUMNS}
+                out.update(source_protein=a, target_protein=b, evidence="", stage=out["stage"] or "primary")
+                rows.append(out)
+        if args.drive:
+            args.drive.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(path, args.drive / path.name)
+            for extra in path.parent.glob("genes_*"):
+                if extra.is_file() and extra != path:
+                    shutil.copy2(extra, args.drive / extra.name)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_path = OUT_DIR / f"verified_sp_round{args.round}.csv"
+    with open(out_path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=COLUMNS)
+        w.writeheader()
+        w.writerows(rows)
+    # 見つからなかった遺伝子
+    existing = {}
+    if NOT_FOUND.exists():
+        with open(NOT_FOUND, encoding="utf-8") as f:
+            existing = {r["gene"]: r for r in csv.DictReader(f)}
+    added = 0
+    for path in sorted(args.folder.glob("genes_part*/genes_not_found_part*.csv")) + sorted(args.folder.glob("genes_not_found_part*.csv")):
+        with open(path, encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                g = names.get((r.get("gene") or "").strip().upper())
+                if g and g not in existing:
+                    existing[g] = {"gene": g, "searched_on": r.get("searched_on", ""), "read_pmids": r.get("read_pmids", ""), "note": r.get("note", "")}
+                    added += 1
+    with open(NOT_FOUND, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["gene", "searched_on", "read_pmids", "note"])
+        w.writeheader()
+        w.writerows(existing.values())
+    from collections import Counter
+    print(f"関係 {len(rows)} 行 → {out_path.relative_to(ROOT)}（status: {dict(Counter(r['status'] for r in rows))}）")
+    print(f"見つからず {added} 遺伝子を追加（合計 {len(existing)}）→ {NOT_FOUND.relative_to(ROOT)}")
+    for d in dropped:
+        print("  落とした:", d)
+
+
+if __name__ == "__main__":
+    main()

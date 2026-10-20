@@ -105,6 +105,17 @@ GO_RULES = [
     ("GO:0045892", "transcription", "inhibit"),     # negative regulation of DNA-templated transcription
     ("GO:0043161", "proteolysis", "none"),          # proteasome-mediated ubiquitin-dependent protein catabolic process
     ("GO:0031145", "proteolysis", "none"),          # anaphase-promoting complex-dependent catabolic process
+    ("GO:0006511", "proteolysis", "none"),          # ubiquitin-dependent protein catabolic process
+    ("GO:0032436", "proteolysis", "none"),          # positive regulation of proteasomal ubiquitin-dependent protein catabolic process
+    ("GO:1905786", "proteolysis", "none"),          # positive regulation of anaphase-promoting complex-dependent catabolic process
+    ("GO:0046827", "localization", "activate"),     # positive regulation of protein export from nucleus
+    ("GO:0042307", "localization", "activate"),     # positive regulation of protein import into nucleus
+    ("GO:0120113", "localization", "none"),         # cytoplasm to vacuole targeting by the NVT pathway
+    # 2026-10-20 に足した分子機能（分類していなかった用語の見直し）
+    ("GO:0015035", "enzymatic", "none"),            # protein-disulfide reductase activity
+    ("GO:0061656", "sumoylation", "none"),          # SUMO conjugating enzyme activity
+    ("GO:0004660", "prenylation", "none"),          # protein farnesyltransferase activity
+    ("GO:0019706", "other", "none"),                # protein-cysteine S-palmitoyltransferase activity
 ]
 
 

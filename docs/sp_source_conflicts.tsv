@@ -1,33 +1,23 @@
 区分	上流	下流	種類	採用した作用	内容
-GO の用語を分類していない					GO:0015035 protein-disulfide reductase activity（has_input つき 17 行）
-GO の用語を分類していない					GO:0120113 cytoplasm to vacuole targeting by the NVT pathway（has_input つき 15 行）
 GO の用語を分類していない					GO:0003713 transcription coactivator activity（has_input つき 12 行）
 GO の用語を分類していない					GO:0042393 histone binding（has_input つき 8 行）
 GO の用語を分類していない					GO:1990896 protein localization to cell cortex of cell tip（has_input つき 6 行）
 GO の用語を分類していない					GO:0050265 RNA uridylyltransferase activity（has_input つき 6 行）
 GO の用語を分類していない					GO:0003714 transcription corepressor activity（has_input つき 6 行）
 GO の用語を分類していない					GO:0000730 DNA recombinase assembly（has_input つき 6 行）
-GO の用語を分類していない					GO:0046827 positive regulation of protein export from nucleus（has_input つき 5 行）
-GO の用語を分類していない					GO:0032436 positive regulation of proteasomal ubiquitin-dependent protein catabolic process（has_input つき 5 行）
 GO の用語を分類していない					GO:0030234 enzyme regulator activity（has_input つき 4 行）
-GO の用語を分類していない					GO:0019706 protein-cysteine S-palmitoyltransferase activity（has_input つき 4 行）
-GO の用語を分類していない					GO:0061656 SUMO conjugating enzyme activity（has_input つき 4 行）
 GO の用語を分類していない					GO:0140210 protein transport along microtubule to kinetochore（has_input つき 4 行）
 GO の用語を分類していない					GO:0004324 ferredoxin-NADP+ reductase activity（has_input つき 4 行）
-GO の用語を分類していない					GO:1905786 positive regulation of anaphase-promoting complex-dependent catabolic process（has_input つき 3 行）
 GO の用語を分類していない					GO:0003723 RNA binding（has_input つき 3 行）
 GO の用語を分類していない					GO:0003729 mRNA binding（has_input つき 3 行）
-GO の用語を分類していない					GO:0042307 positive regulation of protein import into nucleus（has_input つき 3 行）
 GO の用語を分類していない					GO:0030695 GTPase regulator activity（has_input つき 3 行）
 GO の用語を分類していない					GO:0006895 Golgi to endosome transport（has_input つき 3 行）
 GO の用語を分類していない					GO:0019948 SUMO activating enzyme activity（has_input つき 3 行）
 GO の用語を分類していない					GO:0034067 protein localization to Golgi apparatus（has_input つき 3 行）
 GO の用語を分類していない					GO:0097248 maintenance of protein location in cell cortex of cell tip（has_input つき 3 行）
-GO の用語を分類していない					GO:0006511 ubiquitin-dependent protein catabolic process（has_input つき 3 行）
 GO の用語を分類していない					GO:0008574 plus-end-directed microtubule motor activity（has_input つき 3 行）
 GO の用語を分類していない					GO:0015421 ABC-type oligopeptide transporter activity（has_input つき 3 行）
 GO の用語を分類していない					GO:0006357 regulation of transcription by RNA polymerase II（has_input つき 2 行）
-GO の用語を分類していない					GO:0004660 protein farnesyltransferase activity（has_input つき 2 行）
 GO の用語を分類していない					GO:0035372 protein localization to microtubule（has_input つき 2 行）
 GO の用語を分類していない					GO:0042147 retrograde transport, endosome to Golgi（has_input つき 2 行）
 GO の用語を分類していない					GO:0004169 dolichyl-phosphate-mannose-protein mannosyltransferase activity（has_input つき 2 行）
