@@ -2160,3 +2160,7 @@ dynein heavy chain,dhc1,ダイニン重鎖は dhc1 だけ
 mat1-Pc,mat2-Pc,発現型の名前（DB は沈黙型の mat2-Pc）
 mat1-Pm,mat2-Pi,発現型の名前（DB は沈黙型の mat2-Pi）
 mat1-Pi,mat2-Pi,同上
+Argonaute,ago1,アルゴノートは ago1 だけ
+Triman,tri1,
+P-factor,map2,P 因子は map2 だけ
+SUMO,pmt3,SUMO は pmt3 だけ
