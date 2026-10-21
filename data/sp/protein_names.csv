@@ -2173,3 +2173,9 @@ mat-Pm,mat2-Pi,PomBase の別名
 mat2-Pm,mat2-Pi,PomBase の別名
 matPm,mat2-Pi,PomBase の別名
 mei1,mat2-Pi,PomBase の別名
+Translin,tsn1,トランスリンは tsn1 だけ
+Polo kinase,plo1,ポロキナーゼは plo1 だけ
+securin,cut2,セキュリンは cut2 だけ
+eIF2α,tif211,ギリシャ文字の表記
+TORC1,tor2,TORC1 の触媒サブユニット（要旨が TORC1 としか書かないとき）
+TORC2,tor1,TORC2 の触媒サブユニット
