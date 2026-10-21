@@ -31,3 +31,13 @@
   だけの遺伝子が多く、原著がない）。文献で確認した遺伝子 577 → 864（16.9%）。reject の例: fcp1 → cdc20（論文の Pol2 は RNA ポリメラーゼ II）、
   cki1 → dss1（キナーゼは CK2）、atf1/pcr1 → ade6（組換えホットスポットの活性化で転写ではない）。
   下書きと照合の結果は Google Drive の PombePathway調査/2026-10-21_一次調査2回目/。
+- 2026-10-21 二次調査 1 回目（`verified_sp_pairs1.csv`、93 行、stage は ortholog）: 出芽酵母で文献確認済みの関係をオルソログ対に写した一覧
+  （`docs/compare/sp_secondary_worklist.tsv`）から、1:1 のオルソログで転写制御以外、両方に名前のある 400 組。決まりは `docs/curation/drafts/rules_pairs_sp.md`
+  （出芽酵母の記録は探す組の手がかりにだけ使う）。分裂酵母の論文で確かめられた組 76、見つからなかった組 327（`docs/curation/sp/pairs_not_found.csv`）。
+  120 判定のうち「両方の遺伝子に言及」98、本文からの引用 17。落とした 4 行は要旨が MPF・separase・Cig2 としか書かないもの。
+  出芽酵母と形が違った組が 30 ほど: 向きが逆（ndc80 → ark1、atg11 → atg1、cdc2 → cdc18、mrc1・swi1・crb2 → cds1、atg14 → atg38、ire1 → bip1）、
+  リン酸化でなく局在や遺伝学（bub1 → bub3、cdc2 → plo1、cdc42 → sec3）、作用が逆（cdc2 → cdc10 は分裂酵母では促進）。
+  見つからない組は分裂酵母の個別研究がない領域（ミトコンドリアの組み立て因子、COG・TRAPP・CCT・APC/C の副サブユニット）と、
+  出芽酵母の CDK・Aurora・Cdc14 の基質が分裂酵母では個別に報告されていないものに集中する。
+  文献で確認した遺伝子 864 → 925（18.0%）。一次だけの関係 988 本、二次で加わった関係 82 本。
+  下書きと照合の結果は Google Drive の PombePathway調査/2026-10-21_二次調査1回目/。

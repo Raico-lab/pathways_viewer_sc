@@ -26,6 +26,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("folder", type=Path)
     ap.add_argument("--round", type=int, required=True)
+    ap.add_argument("--name", default=None, help="出力のファイル名（既定は verified_sp_round<N>.csv。二次調査は verified_sp_pairs<N>.csv など）")
     ap.add_argument("--drive", type=Path, default=None)
     ap.add_argument("--parts", default="genes_part*", help="部ごとのフォルダ名の形（例: r2_part*）")
     ap.add_argument("--verify", type=Path, default=None,
@@ -72,11 +73,11 @@ def main() -> None:
         if args.drive:
             args.drive.mkdir(parents=True, exist_ok=True)
             shutil.copy2(path, args.drive / path.name)
-            for extra in path.parent.glob("genes_*"):
+            for extra in list(path.parent.glob("genes_*")) + list(path.parent.glob("pairs_*")):
                 if extra.is_file() and extra != path:
                     shutil.copy2(extra, args.drive / extra.name)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    out_path = OUT_DIR / f"verified_sp_round{args.round}.csv"
+    out_path = OUT_DIR / (args.name or f"verified_sp_round{args.round}.csv")
     with open(out_path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS)
         w.writeheader()

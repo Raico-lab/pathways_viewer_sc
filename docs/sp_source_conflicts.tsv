@@ -102,4 +102,5 @@ GO の用語を分類していない					GO:0030036 actin cytoskeleton organizat
 文献で注記	pph3	rad21	dephosphorylation	抑制	要旨: PP4 は Wpl1・コヒーシンと共沈し、Wpl1 が PP4 依存に Rad21 を脱リン酸化させる。PP4 変異は Eso1 を欠く細胞を生存させる（28438891）（PMID: 28438891）
 文献で注記	oca2	cha4	phosphorylation	作用不明	要旨: Oca2 は Cha4 と Ago1 と結合する（20404084）（PMID: 20404084）
 文献で注記	sti1	hsp90	inhibition	作用不明	要旨: 分裂酵母 Hsp90 は二量体で ATP 依存の構造変化を示し、コシャペロン Sti1 と Aha1 が結合して活性を調節する。Sti1 の親和性が高い（23664927）（PMID: 23664927）
+文献の性質の食い違い	atg11	atg1	activation		⚠ 文献で necessity が食い違う（necessary / both）
 文献の性質	nda2	gtb1	binding		種類の合う関係が DB にない（性質を入れていない）
