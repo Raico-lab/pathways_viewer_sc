@@ -66,6 +66,8 @@ actin,act1,アクチンは act1 だけ
 cofilin,adf1,コフィリンは adf1 だけ
 beta-tubulin,nda3,β-チューブリンは nda3 だけ
 dynein,dhc1,ダイニンの重鎖
+TFIIF alpha,tfg1,
+CTD,rpb1,RNA ポリメラーゼ II の CTD は rpb1 の一部
 SPAC1610.05,mrx11,PomBase の別名
 mug31,pom34,PomBase の別名
 kdm5,jmj2,PomBase の別名
@@ -2171,5 +2173,3 @@ mat-Pm,mat2-Pi,PomBase の別名
 mat2-Pm,mat2-Pi,PomBase の別名
 matPm,mat2-Pi,PomBase の別名
 mei1,mat2-Pi,PomBase の別名
-TFIIF alpha,tfg1,
-CTD,rpb1,RNA ポリメラーゼ II の CTD は rpb1 の一部

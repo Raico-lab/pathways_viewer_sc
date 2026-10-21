@@ -34,7 +34,7 @@ SGD = ROOT / "raw_data" / "SGD_features.tab"
 POMBASE = ROOT / "raw_data" / "sp" / "POMBASE" / "gene_IDs_names_products.tsv"
 PROTEIN_NAMES = ROOT / "data" / "protein_names.csv"
 SPECIES = "sc"
-YEAST_WORDS = {"sc": r"yeast|cerevisiae", "sp": r"pombe|fission yeast"}
+YEAST_WORDS = {"sc": r"yeast|cerevisiae", "sp": r"pombe|fission[ -]yeast"}
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 
 
@@ -171,7 +171,8 @@ def main():
     info = pubmed(pmids) if pmids else {}
 
     def mentioned(gene: str, text: str) -> bool:
-        return any(re.search(r"\b" + re.escape(n) + r"p?\b", text, re.I) for n in names.get(gene.upper(), {gene}))
+        # 名前の後ろに大文字が続く書き方（Cds1Chk2、Gad8AKT のようにオルソログ名を上付きで添えるもの）も言及とみなす
+        return any(re.search(r"(?<![A-Za-z0-9])" + re.escape(n) + r"p?(?-i:(?![a-z0-9]))", text, re.I) for n in names.get(gene.upper(), {gene}))
 
     def norm(t: str) -> str:
         return re.sub(r"[^a-z0-9]", "", t.lower())
