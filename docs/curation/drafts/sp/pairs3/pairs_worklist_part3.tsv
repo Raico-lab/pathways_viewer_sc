@@ -1,0 +1,68 @@
+sp_source	sp_target	sc_source	sc_target	sc_type	sc_effect	sc_evidence	sp_type	sp_effect	sp_level	sp_evidence
+kap104	tfg2	KAP104	TFG2	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19366694; 要旨: Tfg2p は Kap104p の基質で、PY-NLS を介して核へ運ばれる（19366694）; 確度: high				
+kap113	cdc10	KAP120	SWI6	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 20219973; 要旨: β インポーチン Kap120 は Mpk1 が制御する Swi6 の NLS に結合するが、Cdc28 が制御する NLS には結合しない（20219973）; 確度: medium				
+kap113	rpf1	KAP120	RPF1	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 16581791; 要旨: Kap120 は Rpf1 の核への取り込み受容体。試験管内で直接結合し Ran-GTP で外れる（16581791）; 確度: high				
+kap114	rpf1	KAP114	RPF1	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 16581791; 要旨: Kap120・Kap114・Nmd5 を欠く株で Rpf1 の核への取り込みが損なわれる（16581791）; 間接の作用（直接かは不明）; 確度: medium				
+kap123	bud20	KAP123	BUD20	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 23045392; 要旨: 細胞質の Bud20 は Kap123 依存の経路で核へ戻る（23045392）; 間接の作用（直接かは不明）; 確度: high				
+kap95	cdc10	KAP95	SWI6	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 20587033; 要旨: Swi6 の体内での核への取り込みは Kap95 に依存する。Kap95 は Swi4・Swi6・Mbp1 の取り込みを担い Start に欠かせない（20587033）; 確度: high				
+kap95	pcy1	KAP95	PCT1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19141610; 要旨: Kap95 の働きを下げるとホスファチジルコリン合成がほぼ失われる（Pct1 が核外にあっても）（19141610）; 間接の作用（直接かは不明）; 確度: medium				
+kap95	pmk1	KAP95	SLT2	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19930464; 要旨: Kap95 が Slt2 と Rlm1 の核への取り込みを担う（19930464）; 間接の作用（直接かは不明）; 確度: medium				
+kap95	res1	KAP95	SWI4	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 20587033; 要旨: Swi4 の NLS（371〜376）は核への移行に必要かつ十分で、この NLS による取り込みは Kap95 と Srp1 が担う（20587033）; 確度: high				
+kap95	res2	KAP95	MBP1	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 20587033; 要旨: Kap95 を失うと Mbp1 は主に細胞質に見える。Mbp1 に Kap95 と Srp1 に依存する重複した NLS が 2 つある。kap95 変異でも核への蓄積は完全には消えない（20587033）; 確度: high				
+kap95	ssb3	KAP95	RFA3	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 21332387; 要旨: Kap95 を欠く細胞で RPA サブユニット（Rfa1・Rfa2・Rfa3）が主に細胞質に残る。Kap95 が RPA の主な核輸送因子（21332387）; 間接の作用（直接かは不明）; 確度: medium				
+kap95	whi5	KAP95	WHI5	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19713766; 要旨: Whi5 の核への取り込みは Kap95 と Cse1 に依存し、N 末端の 2 つの古典的 NLS（重複して働く）による（19713766）; 確度: high				
+kgd4	dld1	KGD4	LPD1	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 25165143; 本文: kgd4 欠失では Lpd1 が Kgd1・Kgd2 と一緒に移動しない。Lpd1 と Kgd1・Kgd2 の安定な結合は Kgd4 に依存（25165143）; 確度: high				
+kri1	mis3	KRI1	KRR1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 11027267; 要旨: Kri1 と Krr1 は共免疫沈降し、krr1 変異タンパク質は Kri1 との結合が弱い。どちらも 18S rRNA の合成に必要（11027267）; 間接の作用（直接かは不明）; 確度: high				
+krp1	kei1	KEX2	KEI1	proteolysis	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19726565; 要旨: Kei1 はゴルジ中層に局在し、後期ゴルジのエンドペプチダーゼ Kex2 に切断される（19726565）; 間接の作用（直接かは不明）; 確度: medium				
+ksp1	ste13	KSP1	DHH1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 29438499; 要旨: グルコース欠乏で Snf1 と TORC1 の信号が Ksp1 に集まり、Ksp1 が eIF4G をリン酸化する。Ksp1 に依存した eIF4G のリン酸化は特定の mRNA（解糖系・リボソームタンパク質）の分解を Dhh1 の呼び込みを通じて調節する。KSP1 を欠くとグルコース欠乏での Dhh1 と解糖系 mRNA の結合が大きく減る（29438499）; 間接の作用（indirect（eIF4G のリン酸化を介する））; 条件: グルコース飢餓; 確度: mediu				
+kti12	elp1	KTI12	IKI3	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 30916349; 要旨: Kti12 は Elongator に直接結合し、ATP 加水分解が tRNA アンチコドンの修飾に要る。本文: 結合相手は Elp1（30916349）; 確度: high				
+laa2	sip1	LAA2	LAA1	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 30523155; 要旨: Laa2 は Laa1 と AP-1 の両方に結合し、その γ-ear 結合モチーフは Laa1-AP-1 の結合に必須（30523155）; 確度: high				
+lam1	gtr1	MEH1	GTR1	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 31579828; 要旨: EGOC の構造で Ego1 が Ego2・Ego3・Gtr1-Gtr2 を包み、Ego3 が Gtr1-Gtr2 と結合して複合体を安定にする。EGO-TC は Gtr1-Gtr2 を膜に呼び寄せるのに必要かつ十分で、適切な TORC1 の信号に要る（31579828）; 確度: high				
+lam1	gtr2	MEH1	GTR2	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 31579828; 要旨: EGOC の構造で Ego1 が Ego2・Ego3・Gtr1-Gtr2 を包み、Ego3 が Gtr1-Gtr2 と結合して複合体を安定にする。EGO-TC は Gtr1-Gtr2 を膜に呼び寄せるのに必要かつ十分で、適切な TORC1 の信号に要る（31579828）; 確度: high				
+lam2	gtr2	SLM4	GTR2	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 31579828, 23123112; 要旨: EGOC の構造で Ego1 が Ego2・Ego3・Gtr1-Gtr2 を包み、Ego3 が Gtr1-Gtr2 と結合して複合体を安定にする。EGO-TC は Gtr1-Gtr2 を膜に呼び寄せるのに必要かつ十分で、適切な TORC1 の信号に要る（31579828）。Ego3 の二量体の形が EGO 複合体のまとまりと働きに欠かせない（23123112）; 確度: high				
+las1	grc3	LAS1	GRC3	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 28652339; 要旨: Las1 に依存して Grc3 の一本鎖 RNA へのキナーゼ活性が上がる（28652339）; 確度: high				
+leo1	paf1	LEO1	PAF1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 11884586; 要旨: Ctr9・Rtf1・Leo1 は Paf1・Cdc73・Pol II と結合する（Srb メディエーターとは結合しない）（11884586）; 間接の作用（直接かは不明）; 確度: high				
+lid2	clr6	ECM5	RPD3	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 23878396; 要旨: Snt2 と Ecm5 が Rpd3 を少数のプロモーターへ呼び込む（ChIP-seq）（23878396）; 間接の作用（直接かは不明）; 確度: medium				
+lid2	snt2	ECM5	SNT2	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 23878396; 要旨: Snt2・Ecm5・Rpd3 は物理的に結合する（23878396）; 間接の作用（直接かは不明）; 確度: high				
+lig4	pol4	DNL4	POL4	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 12235149; 要旨: 今の向き（UniProt）と一致。Pol4 は N 末端の BRCT 領域で Dnl4 に直接結合し、この結合が Pol4 の DNA 合成活性を高める（Dnl4-Lif1 の連結活性も少し高まる）（12235149）; 確度: high				
+lip2	gcv3	LIP2	GCV3	enzymatic	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19570983; 要旨: LIP2 と LIP5 は Lat1・Kgd2・Gcv3 の 3 つのリポイル化に必要（19570983）; 間接の作用（直接かは不明）; 確度: high				
+lip5	gcv3	LIP5	GCV3	enzymatic	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19570983; 要旨: LIP2 と LIP5 は Lat1・Kgd2・Gcv3 の 3 つのリポイル化に必要（19570983）; 間接の作用（直接かは不明）; 確度: high				
+lkh1	rpc53	KNS1	RPC53	phosphorylation	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22364741; 要旨: ラパマイシン後に核へ集まった Kns1 が Rpc53 のリン酸化をプライミングし、Mck1 がリン酸化する。Pol III の働きを抑える（22364741）; 条件: ラパマイシン; 確度: high; 公開データ: BioGRID（PMID 22364741） リン酸化・作用不明				
+lrs1	gtr1	CDC60	GTR1	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22424774; 要旨: Cdc60 はロイシンに依存して EGOC の Gtr1 と結合し、この結合はロイシンの信号を TORC1 に伝えるのに必要かつ十分（22424774）; 条件: アミノ酸の再添加; 確度: high				
+lsb5	shd1	LSB5	SLA1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 15651983; 要旨: Lsb5 の Sla1（HD1 ドメイン）・Las17 との結合部位を決めた（15651983）; 確度: medium				
+lsb5	wsp1	LSB5	LAS17	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 15651983; 要旨: Lsb5 の Sla1（HD1 ドメイン）・Las17 との結合部位を決めた（15651983）; 確度: medium				
+lsb6	wsp1	LSB6	LAS17	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 16216926; 要旨: 触媒不活性の Lsb6 も Las17 と相互作用しエンドソームの運動を促す（16216926）; 確度: high				
+lsg1	lsc1	CTK3	CTK2	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 33431688; 要旨: Ctk3 は Ctk1 と Ctk2 の両方と広く相互作用して CTDK-1 の組み立てに寄与する（33431688）; 確度: high				
+lsh1	bip1	LHS1	KAR2	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 20430899; 要旨: Kar2 の ATPase 活性は Sil1 と Lhs1 の 2 つのヌクレオチド交換因子で高められ、結合の仕組みは異なる（20430899）; 確度: high				
+lsk1	rps2	CTK1	RPS2	phosphorylation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 17545469; 要旨: Ctk1 は翻訳中のリボソームに結合し、Rps2 の S238 をリン酸化する。Ctk1 を除いた細胞と rps2-S238A は、読み違いが増えて翻訳伸長に欠陥を示す（17545469）; 確度: high; 公開データ: BioGRID（PMID 17545469） リン酸化・作用不明				
+lsm1	atg1	LSM1	ATG1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 30527663; 要旨: 窒素飢餓後 lsm1Δ では Atg1・Atg9 のタンパク質量が野生型ほど上がらない（30527663、本文）; 条件: 窒素飢餓; 確度: medium				
+lsm1	dcp2	LSM1	DCP2	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 10761922, 10747033; 要旨: Lsm1〜Lsm7 の変異で mRNA の脱キャップが妨げられ、Lsm1-7 は脱キャップ酵素（Dcp1）・Pat1 と共沈する（10761922）。LSM1・6・7・PAT1 の欠失で報告 mRNA の半減期が延び、たまる mRNA はキャップが付いたままで脱キャップの段階で止まる（10747033）; 確度: medium				
+lsm2	pdc2	LSM2	PAT1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24247251; 要旨: Lsm2・Lsm3 が Pat1C と Lsm1-7 複合体の結合をつなぐ。結晶構造と、構造に基づく変異で生体内の脱キャップの活性化に重要と示す（24247251）; 確度: high				
+lsm3	lsm5	LSM3	LSM5	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 18329667; 要旨: Lsm3 の八量体は酵母の抽出液から Lsm6・Lsm2・Lsm5 を直接引き寄せる（18329667）; 確度: medium				
+lsm4	lsm8	LSM4	LSM8	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24240276, 11333229; 要旨: Lsm2-8 環の結晶構造で並びは Lsm3-2-8-4-7-5-6（24240276）。Lsm2 と Lsm4 が Lsm8 に接すると考えられる（11333229）; 確度: high				
+lsm6	sla1	LSM6	LHP1	other	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 11333229; 要旨: LSM5・LSM6・LSM7 の欠失で LHP1 が増殖に必須になる。Lhp1 は Lsm2-8 複合体と重複して U6 snRNA を安定化する（11333229）; 間接の作用（直接かは不明）; 確度: medium				
+lsm7	pabp	LSM7	PAB1	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 35764627; 要旨: Lsm7 の相分離した凝集体が足場となり Pab1 の分離とストレス顆粒の形成を促す。lsm7 欠失で顆粒形成が減る（35764627）; 間接の作用（直接かは不明）; 確度: medium				
+lto1	rli1	LTO1	RLI1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 26182403; 要旨: Lto1 の欠乏で Rli1 の Fe-S 成熟が損なわれる。Lto1 は CIA 標的化複合体に、Yae1 が Rli1 に結合する（26182403）; 間接の作用（via YAE1）; 確度: high				
+lub1	cnp1	DOA1	CSE4	ubiquitination	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 23525333; 要旨: Doa1 は Cse4 のユビキチン化に働き、Cse4 の分解を調節する（23525333）; 間接の作用（直接かは不明）; 確度: medium				
+lub1	hse1	DOA1	HSE1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24607902; 要旨: Doa1 の PFU と Hse1 の SH3 が 5 μM の親和性で結合。Doa1 N438 と Hse1 W254 が重要（24607902）; 確度: high				
+lub1	nup124	DOA1	NUP1	proteolysis	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 38302116; 要旨: NPC に入った Nup1-GFP は熱ストレスで特にプロテアソーム分解され、San1・Cdc48・Doa1 に依存（38302116）; 間接の作用（via SAN1）; 条件: 熱ショック; 確度: medium				
+lvs1	atg8	BPH1	ATG8	inhibition	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 35343566; 要旨: Bph1 を失うと通常の増殖でもエンドソームで Atg8 が脂質化され液胞内腔に送られる（35343566）; 間接の作用（直接かは不明）; 確度: medium				
+lys7	lys1	LYS5	LYS2	enzymatic	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 10320345; 要旨: Lys5 が CoA を使って Lys2 の Ser880 をホスホパンテテイン化し、触媒できる形にする（10320345）; 確度: high				
+maf1	rpc1	MAF1	RPO31	binding	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 16762835, 16762835, 20887893; 要旨: Pol III の最大サブユニット C160 が Maf1 の標的。抑制の条件では脱リン酸化された Maf1 が核に集まり Pol III との結合が増える（16762835）。Maf1 が Pol III のクランプに結合し、Brf1・TBP とプロモーター DNA の複合体への Pol III の呼び込みを妨げる（20887893）; 確度: high				
+maf1	tit1	MAF1	MOD5	localization	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 7732762; 要旨: maf1 変異株では Mod5p-I の細胞内の局在が変わり、核に誤局在する（7732762）; 間接の作用（直接かは不明）; 確度: medium				
+mak16	rpf1	MAK16	RPF1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 41231949; 要旨: Fe/S クラスターの配位を壊すと Mak16 が不安定になり Mak16-Rpf1 複合体の形成が損なわれ 25S rRNA が減る（41231949）; 確度: high				
+mak5	nop16	MAK5	NOP16	other	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24312670; 要旨: mak5 変異との合成致死スクリーンで Rpl14・Ebp2・Nop16・Rpf1 が見つかった（24312670）; 間接の作用（直接かは不明）; 確度: low				
+mal2	fta2	MCM21	CTF19	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 10323865; 要旨: Ctf19・Mcm21・Okp1 はセントロメアの構成要素で、おそらく複合体を作り CBF3 とほかの構成要素をつなぐ（10323865）; 間接の作用（直接かは不明）; 確度: medium				
+mam2	git5	STE2	STE4	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 23613469, 10664449; 要旨: 受容体に活性化されると Gα が Gβγ から離れ、Gβ がリン酸化される（23613469）。Ste4 の変異体は Gpa1 との結合は弱いが Ste2 の C 末端とは普通に結合する（10664449）; 条件: 接合; 確度: high				
+mam2	rgs1	STE2	SST2	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 16990133; 要旨: Sst2 の DEP ドメインが Ste2 への結合を担い、その結合が RGS を基質の Gα の近くに置いて抑制を促す。Sst2 はリン酸化されていない Ste2 の尾部にだけ結合する（16990133）; 条件: 接合; 確度: medium				
+mas1	arg11	MAS1	ARG56	proteolysis	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 32997570; 要旨: ミトコンドリアのプロセシングペプチダーゼ（MPP）が Arg5,6 前駆体を N 末端と内部で切断して 2 つの酵素に分ける（32997570）; 確度: high; 公開データ: BioGRID（PMID 32997570） タンパク質分解（プロセシング）・作用不明				
+mas1	iph1	MAS1	STE23	proteolysis	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 28228553; 本文: mas1 変異ミトコンドリアでは Ste23 前駆体は取り込まれるがプレ配列が切られない（28228553）; 確度: high				
+mas1	mas2	MAS1	MAS2	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 3061808, 2905264; 要旨: MAS1 と MAS2 が MPP の 2 つのサブユニットをコードする（3061808）。精製酵素は 2 つの非同一サブユニットからなり、分けると活性を失う（2905264）; 確度: high; 公開データ: BioGRID（PMID 42190651） タンパク質分解（プロセシング）・作用不明				
+mas5	cdc2	YDJ1	CDC28	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 18443039; 要旨: ydj1Δ では Tpk2 と同様に Cdc28 の成熟も遅れる（18443039）; 間接の作用（直接かは不明）; 確度: medium				
+mas5	cdc42	YDJ1	CDC42	inhibition	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 36350310; 要旨: 活性型 Cdc42 は Rsp5 と HSP40/HSP70 でユビキチン化され分解される（36350310）。本文: Cdc42 の分解には Rsp5 と Ydj1・Ssa1 が要る; 間接の作用（直接かは不明）; 確度: medium				
+mba1	cox20	MBA1	COX20	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 27550809; 要旨: Cox20 は Mba1 と翻訳中のミトリボソームと Cox2 依存に複合体を作る（27550809）; 間接の作用（直接かは不明）; 確度: high				
+mbf1	gcn2	MBF1	GCN2	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 39566505; 要旨: Mbf1 は衝突リボソームと相互作用して Gcn2 の活性化を仲立ちし、ストレスでの eIF2α リン酸化と GCN4 の翻訳の脱抑制に要る。Gcn4 の共役因子ではない（39566505）; 間接の作用（直接かは不明）; 確度: high				
+mcl1	chl1	CTF4	CHL1	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 27397686; 要旨: Ctf4 は Chl1 が GINS・Pol α と共有する結合モチーフを介して Chl1 ヘリカーゼをレプリソームに呼び込む（27397686）; 条件: S 期; 確度: high				
+mcl1	mus7	CTF4	MMS22	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 26849847; 要旨: Rtt101-Mms22 は S 期に Ctf4 の WD40 ドメインを介してレプリソームと結合（26849847）; 間接の作用（直接かは不明）; 条件: S 期; 確度: high				
+mcp7	dmc1	MND1	DMC1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 16581767; 要旨: Mnd1/Hop2 は Dmc1 による相同染色体間の安定な鎖侵入を確かにする DNA 間の相互作用に必要（16581767）; 間接の作用（直接かは不明）; 条件: 胞子形成; 確度: medium				
+mcs6	cdk9	KIN28	SGV1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22796944; 要旨: Kin28 は Bur1 の呼び込みを促して Spt5 のリン酸化を高める（22796944）; 確度: medium				

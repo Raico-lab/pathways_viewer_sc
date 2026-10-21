@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+1	rpl1201	SPCC16C4.13c	3	60S ribosomal protein L12.1/L12A, ribophagy receptor	←set11 methylation [18195021] | ←fhl1 transcription | ←ubp15 deubiquitination	
+1	sre2	SPBC354.05c	3	DNA-binding transcription factor, membrane-tethered Sre2	←dsc1 ubiquitination [21504829] | ←rbd2 proteolysis [27655872] | ←ubp9 deubiquitination	
+1	cki1	SPBC1347.06c	2	serine/threonine protein kinase (CK1 family) Cki1	→dss1 phosphorylation [37463013] | →its3 phosphorylation [9873063]	
+1	mde5	SPAC25H1.09	2	glycosyl hydrolase family 13, meiosis specific, Mde5	←mei4 transcription [10747048] | ←lkh1 phosphorylation	
+1	rbd1	SPBC13E7.11	2	mitochondrial rhomboid family peptidase Rbd1	→msp1 proteolysis [20621843] | ←zas1 transcription	
+1	seb1	SPAC222.09	2	poly(A)site selection protein Seb1	←rpb1 binding [28367989] | ←dsk1 phosphorylation	
+1	tif225	SPAC8C9.15c	2	translation initiation factor eIF2B epsilon subunit	←tif211 inhibition [31048492] | →tif211 activation [27627185]	
+1	apc11	SPAC343.03	1	anaphase-promoting complex ubiquitin -protein ligase E3 subunit Apc11	→cut2 ubiquitination [10651900]	
+1	cbp1	SPBC1105.04c	1	CENP-B homolog Cbp1, domesticated transposable element	→mat1-Mc binding [22042869]	
+1	cdc123	SPAP27G11.03	1	translation initiation factor eIF2 assembly protein	→tif213 other [35796993]	
+1	cdc20	SPBC25H2.13c	1	DNA polymerase epsilon catalytic subunit Pol2	←skp1 proteolysis [23349636]	fcp1→cdc20 dephosphorylation（reject）
+1	cnd3	SPCC188.03	1	condensin complex non-SMC subunit Cnd3	←pli1 sumoylation [31072933]	
+1	gtr2	SPCC777.05	1	RagC/D GTPase Gtr2	→tor2 activation [29199950]	
+1	jnm1	SPCC11E10.03	1	dynactin complex subunit, dynamitin Jnm1	←mmi1 binding [28765164]	
+1	mde7	SPCC320.07c	1	RNA-binding protein Mde7	←mei4 transcription [10747048]	
+1	mgr3	SPAP27G11.02	1	mitochondrial inner membrane i-AAA protease complex TPR repeat subunit Mgr3	→yme1 binding [35820914]	mgr3→yme1 binding（flag）
+1	mis13	SPBC409.09c	1	MIS12/MIND complex Mis13/Dsn1	←ark1 phosphorylation [29180432]	ark1→mis13 phosphorylation（flag）
+1	mug105	SPAC25H1.04	1	K48-linkage specific deubiquitinase, implicated in DNA damage response	→ubi4 deubiquitination [29476094]	
+1	myo51	SPBC2D10.14c	1	myosin type V	←rng3 other [19098712]	
+1	nda2	SPBC16A3.15c	1	tubulin alpha 1	←alp14 enzymatic [22696680]	nda2→gtb1 binding（flag）
+1	orc4	SPBP23A10.13	1	origin recognition complex subunit Orc4	←hsk1 phosphorylation [12604790]	
+1	tif213	SPBC17G9.09	1	translation initiation factor eIF2 gamma subunit	←cdc123 other [35796993]	
+1	tif222	SPAC343.14c	1	translation initiation factor eIF2B beta subunit	←tif211 inhibition [31048492]	
+1	tif223	SPAC4D7.09	1	translation initiation factor eIF2B gamma subunit	←tif211 inhibition [31048492]	
+1	tif224	SPAC21E11.06	1	translation initiation factor eIF2B delta subunit	←tif211 inhibition [31048492]	
+2	erg6	SPBC16E9.05	6	sterol 24-C-methyltransferase Erg6	←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←sre1 transcription | ←ubp15 deubiquitination	
+2	gst2	SPCC965.07c	6	glutathione S-transferase Gst2	←pap1 transcription | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	hxk1	SPAC24H6.04	6	hexokinase 1	←php3 transcription | ←sak1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	ilv5	SPBC56F2.12	6	acetohydroxyacid reductoisomerase	←fhl1 transcription | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	ogm2	SPAPB1E7.09	6	ER membrane protein O-mannosyltransferase Ogm2	←sst2 deubiquitination | ←SPAC3F10.12c transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	pgi1	SPBC1604.05	6	glucose-6-phosphate isomerase	←sst2 deubiquitination | ←SPAC3F10.12c transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	pho843	SPCC2H8.02	6	plasma membrane inorganic phosphate transmembrane transporter Pho843	←sst2 deubiquitination | ←php3 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	plr1	SPAC9E9.11	6	pyridoxal reductase Plr1	←dsk1 phosphorylation | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	pmr1	SPBC31E1.02c	6	plasma membrane P-type ATPase, calcium transporting Pmr1	←sst2 deubiquitination | ←prz1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	pro2	SPAC17H9.13c	6	glutamate 5-kinase Pro2	←sst2 deubiquitination | ←zas1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rod1	SPAC31A2.12	6	arrestin family ubiquitin ligase substrate adaptor Rod1	←sst2 deubiquitination | ←cdc2 phosphorylation | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rpb2	SPAC23G3.01	6	DNA-directed RNA polymerase II complex subunit Rpb2	←dsk1 phosphorylation | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rpl1001	SPBC18E5.04	6	60S ribosomal protein L10	←fhl1 transcription | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rpl13	SPAC664.05	6	60S ribosomal protein L13	←dsk1 phosphorylation | ←fhl1 transcription | ←sfp1 transcription | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rpl1901	SPBC56F2.02	6	60S ribosomal protein L19	←fhl1 transcription | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rpl3002	SPAC1250.05	6	60S ribosomal protein L30	←fhl1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination | ←ubp5 deubiquitination	
+2	rpl502	SPBC11C11.09c	6	60S ribosomal protein L5	←fhl1 transcription | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rps101	SPAC13G6.02c	6	40S ribosomal protein S3a	←dsk1 phosphorylation | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rps20	SPCC576.09	6	40S ribosomal protein S20	←fhl1 transcription | ←sfp1 transcription | ←deb1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination	
+2	rps3	SPBC16G5.14c	6	40S ribosomal protein S3	←fhl1 transcription | ←fep1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	ser3	SPCC364.07	6	D-3 phosphoglycerate dehydrogenase Ser3	←toe1 transcription | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	sir1	SPAC10F6.01c	6	sulfite reductase beta (catalytic) subunit Sir1	←dsk1 phosphorylation | ←zip1 transcription | ←rst2 transcription | ←prr1 transcription | ←adn2 transcription	
+2	ssz1	SPAC57A7.12	6	ribosome-associated chaperone, heat shock protein 70 family, Ssz1	←dsk1 phosphorylation | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	sul2	SPAC869.05c	6	plasma membrane sulfate transmembrane transporter Sul2	←sst2 deubiquitination | ←zip1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	sut1	SPAC2F3.08	6	plasma membrane sucrose/maltose:proton symporter Sut1	←pcr1 transcription | ←hsr1 transcription | ←adn2 transcription | ←pho7 transcription | ←fil1 transcription	
+2	tal1	SPCC1020.06c	6	transaldolase Tal1	←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←SPBC56F2.05c transcription | ←ubp15 deubiquitination	
+2	thf1	SPBC839.16	6	C1-5,6,7,8-tetrahydrofolate (THF) synthase, trifunctional enzyme Thf1	←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←sre1 transcription | ←ubp15 deubiquitination	
+2	tif301	SPBC17D11.05	6	translation initiation factor eIF3a	←sst2 deubiquitination | ←cdc2 phosphorylation | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	tti2	SPBC1604.17c	6	TTT co-chaperone complex subunit Tti2	→hsp90 binding | →tel1 binding | →rad3 binding | →tra2 binding | →tra1 binding	
+2	vti1	SPBC3B9.10	6	late Golgi and vacuolar membrane v-SNARE Vti1	←sst2 deubiquitination | ←toe3 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	yrs1	SPCC1672.05c	6	cytoplasmic tyrosine-tRNA ligase Yrs1	←toe1 transcription | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	SPAC1002.20	SPAC1002.20	5	dubious	←fhl1 transcription | ←php3 transcription | ←fep1 transcription | ←prr1 transcription | ←atf1 transcription	
+2	SPAC1834.13	SPAC1834.13	5	dubious	←hsr1 transcription | ←rst2 transcription | ←prr1 transcription | ←adn2 transcription | ←atf1 transcription	
+2	SPAC1F8.08	SPAC1F8.08	5	dubious	←php3 transcription | ←rst2 transcription | ←adn2 transcription | ←atf1 transcription | ←rgt1 transcription	
+2	SPAC24H6.13	SPAC24H6.13	5	plasma membrane calcium permeable gated cation channel	←php3 transcription | ←phx1 transcription | ←adn2 transcription | ←pho7 transcription | ←adn3 transcription	
+2	SPAC3F10.16c	SPAC3F10.16c	5	GTP binding protein, HSR1-related	←fhl1 transcription | ←sfp1 transcription | ←sst2 deubiquitination | ←sak1 transcription | ←ubp9 deubiquitination	
+2	SPAC4C5.03	SPAC4C5.03	5	vacuolar basic amino acid transporter, CTNS/PQ domain protein	←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination | ←ubp5 deubiquitination	
+2	SPAC513.04	SPAC513.04	5	Schizosaccharomyces pombe specific protein, implicated in mating	←deb1 transcription | ←res2 transcription | ←ste11 transcription | ←cdc10 transcription | ←res1 transcription	
+2	SPAC56E4.03	SPAC56E4.03	5	aromatic aminotransferase	←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination | ←ubp5 deubiquitination	
+2	SPAC9E9.01	SPAC9E9.01	5	dubious	←deb1 transcription | ←php3 transcription | ←rst2 transcription | ←adn2 transcription | ←atf1 transcription	
+2	SPAPB15E9.06	SPAPB15E9.06	5	dubious	←rst2 transcription | ←rsv2 transcription | ←adn2 transcription | ←atf1 transcription | ←adn3 transcription	
+2	SPAPB17E12.14c	SPAPB17E12.14c	5	6-phosphofructo-2-kinase	←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination | ←ubp5 deubiquitination	
