@@ -2167,3 +2167,7 @@ mat-Pm,mat2-Pi,PomBase の別名
 mat2-Pm,mat2-Pi,PomBase の別名
 matPm,mat2-Pi,PomBase の別名
 mei1,mat2-Pi,PomBase の別名
+actin,act1,アクチンは act1 だけ
+cofilin,adf1,コフィリンは adf1 だけ
+beta-tubulin,nda3,β-チューブリンは nda3 だけ
+dynein,dhc1,ダイニンの重鎖
