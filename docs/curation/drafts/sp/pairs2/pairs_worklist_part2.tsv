@@ -1,0 +1,68 @@
+sp_source	sp_target	sc_source	sc_target	sc_type	sc_effect	sc_evidence	sp_type	sp_effect	sp_level	sp_evidence
+dpb4	dpb3	DPB4	DPB3	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 34362907; 要旨: Dpb4 は Pol ε で Dpb3 と、ISW2 で Dls1 とヒストン様の二量体を作る。Dpb3 との組は Rad9 の DSB への結合を助ける（34362907）; 確度: high				
+dph1	dph2	DPH1	DPH2	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24422557; 要旨: 酵母の Dph1 と Dph2 は複合体を作り、試験管内で第 1 段階を触媒するのに十分（24422557）; 確度: high				
+dph3	dph2	KTI11	DPH2	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24422557; 要旨: Dph3（Kti11）は還元状態で Dph1-Dph2 の Fe-S クラスターを還元する電子供与体として働く（24422557）; 確度: high				
+dpm2	dpm1	DPM2	DPM1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 33255655; 要旨: Yil102c-A（DPM2）は Dpm1 と直接結合し、DPM 合成酵素の活性に影響する（33255655）; 確度: high				
+dre2	tah18	DRE2	TAH18	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19194512; 要旨: Dre2 はストレスのないときの Tah18 の結合相手として同定された（19194512）; 確度: medium				
+dre4	prp19	URN1	PRP19	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 21386897; 要旨: Urn1 は Prp19 と直接相互作用し、U2・U5・U6 snRNA やスプライシング因子と共精製される（21386897）; 確度: high				
+dsc1	zip2	TUL1	ZRT3	ubiquitination	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 26527740; 要旨: Tul1 は Zrt3 の一部のユビキチン化に関わり、亜鉛が多いと Zrt3 が分解される。Zrt3 の分解には Tul1 と Rsp5 の両方が寄与する（26527740）; 条件: 亜鉛の再添加; 確度: medium				
+dsc2	dsc1	DSC2	TUL1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 25078903; 要旨: Tul1 E3 リガーゼは Tul1・Dsc2・Dsc3・Ubx3 からなり、働きに各サブユニットが要る（25078903）; 間接の作用（直接かは不明）; 確度: high				
+dsc5	dsc3	UBX3	DSC3	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 26527740; 本文: Dsc 複合体の Tul1・Cdc48・Dsc2・Dsc3 が Ubx3-Flag と化学量論的に共沈する（26527740）; 間接の作用（直接かは不明）; 確度: medium				
+dsc5	ede1	UBX3	EDE1	other	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 26362318; 要旨: Ubx3 はエンドサイトーシスの被覆の新しい構成要素で、早く来る Ede1 の動態とパッチの寿命を調節する（26362318）; 間接の作用（直接かは不明）; 確度: medium				
+dsk2	fbp1	DSK2	FBP1	other	inhibit	文献で確認（2026-10-05、PubMed で PMID と要旨を確認）; PMID: 20206597; 要旨: FBPase のカタボライト分解に Cdc48-Ufd1-Npl4 複合体とユビキチン受容体 Dsk2・Rad23 が要り、ポリユビキチン化と分解の間で働く（20206597）; 間接の作用（直接かは不明）; 条件: グルコースの再添加; 確度: medium				
+dss1	rpn3	SEM1	RPN3	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24412063; 要旨: Sem1 が Rpn3 と Rpn7 をつかんで lid への順序立った組み込みを担う（24412063）; 確度: high				
+dss1	rpn7	SEM1	RPN7	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24412063; 要旨: Sem1 が Rpn3 と Rpn7 をつかんで lid への順序立った組み込みを担う（24412063）; 確度: high				
+dss1	rsv2	SEM1	RPN4	proteolysis	inhibit	文献で確認（2026-10-05、PubMed で PMID と要旨を確認）; PMID: 11248031; 要旨: RPN4 は非常に不安定（半減期約 2 分）で、RPN2 に直接結合し、組み上がったプロテアソームに分解される負のフィードバック（11248031）; 確度: high; フィードバック（下流から上流への作用）; 複合体 26S proteasome（上流）として（論文は複合体の名前で書いている）				
+dss4	ypt1	DSS4	YPT1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 11419942; 要旨: DSS4 は Ypt1 から GDP を外せるが非常に遅い（最大速度定数 約 0.01/秒）（11419942）; 確度: high				
+dss4	ypt2	DSS4	SEC4	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 9218467; 要旨: Dss4 は Sec4 と複合体を作り、試験管内で Sec4 からの GDP・GTP の解離を速める（9218467）; 確度: high				
+dug1	dug2	DUG1	DUG2	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 17179087; 要旨: Dug1p・Dug2p・Dug3p は Dug1p-Dug2p と Dug2p-Dug3p の相互作用で GSH 分解の複合体を作る（17179087）; 間接の作用（直接かは不明）; 確度: high				
+eaf6	mst1	EAF6	ESA1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 36417436; 要旨: NuA4 の構造で、Piccolo モジュールのサブユニット Esa1・Yng2・Eaf6 の位置を決めた（36417436）; 確度: medium				
+eaf7	alp13	EAF7	EAF3	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24843044, 27535225; 要旨: Eaf7 は Eaf5 と Eaf3 を橋渡しする（24843044）。Eaf3/5/7 は NuA4 の H3K36me2/3 への結合を促す（27535225）; 確度: high				
+eap1	atg1	EAP1	ATG1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 30973873; 要旨: 窒素飢餓で Eap1 は Dhh1 と結合し、Atg1 と Atg13 の翻訳を助ける。Dhh1 は ATG1・ATG13 mRNA の開始コドン直後の構造領域に依存してその翻訳を上げる（30973873）; 間接の作用（直接かは不明（Dhh1 と結合））; 条件: 窒素飢餓; 確度: medium				
+eap1	atg13	EAP1	ATG13	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 30973873; 要旨: 窒素飢餓で Eap1 は Dhh1 と結合し、Atg1 と Atg13 の翻訳を助ける。Dhh1 は ATG1・ATG13 mRNA の開始コドン直後の構造領域に依存してその翻訳を上げる（30973873）; 間接の作用（直接かは不明（Dhh1 と結合））; 条件: 窒素飢餓; 確度: medium				
+eap1	dcp2	EAP1	DCP2	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22890846; 要旨: Puf5 の抑制には Eap1 が要る。Eap1 は脱キャップを促して mRNA の分解を速め、EAP1 の欠失で脱キャップが大きく減り、脱アデニル化されキャップの付いた mRNA がたまる。Eap1 は Puf5 と Dhh1 に結合する（22890846）; 確度: medium				
+eap1	pom34	EAP1	POM34	inhibition	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19571182; 要旨: SPB の挿入に失敗すると SESA（Smy2・Eap1・Scp160・Asc1）が POM34 mRNA の翻訳開始を特異的に抑え、Pom34 の減少が SPB 複製の変異体の生存を回復させる（19571182）; 間接の作用（直接かは不明）; 確度: high				
+ebp2	brx1	EBP2	BRX1	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22319211; 要旨: Brx1 は前駆体リボソームへの安定な結合に Ebp2 を要するが、逆は要らない。両者はツーハイブリッドで強く結合する（22319211）; 間接の作用（直接かは不明）; 確度: high				
+ecm29	pre10	ECM29	PRE10	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 27302526; 要旨: Ecm29 がプロテアソームに結合するには α7（Pre10）の C 末端のリン酸化された尾部が要る（27302526）; 確度: high				
+edc3	dcp2	EDC3	DCP2	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 20832728; 要旨: Pat1・Edc3・Dhh1・Scd6 はみな脱キャップ酵素に結合するが、活性を高めるのは Pat1 と Edc3 だけ（20832728）; 確度: high				
+edc3	mlo3	EDC3	YRA1	inhibition	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 17317628; 要旨: Mex67 と Crm1 が YRA1 前駆体 mRNA の核外輸送を促し、細胞質で前駆体は脱キャップ活性化因子 Edc3 とイントロンの配列に依存する 5′→3′ 分解を受ける（17317628）; 確度: high				
+efr3	stt4	EFR3	STT4	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19075114; 要旨: Efr3 は PIK 斑への Ypp1 と Stt4 の集合に必須（19075114）; 間接の作用（直接かは不明）; 確度: high	binding	none	B	PomBase GO 注釈: protein-membrane adaptor activity（GO:0043495）; 証拠コード: NAS; 出典: GO_REF:0000051; 実験の規模: 個別実験あり
+efr3	ypp1	EFR3	YPP1	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19075114; 要旨: Efr3 は PIK 斑への Ypp1 と Stt4 の集合に必須（19075114）; 間接の作用（直接かは不明）; 確度: high				
+eif21	exo2	YGR054W	XRN1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 38011112; 要旨: eIF2A はエキソヌクレアーゼ Xrn1 などの mRNA 分解因子と物理的・機能的に結びつく（38011112）; 間接の作用（直接かは不明）; 確度: medium				
+elc1	rpb1	ELC1	RPO21	ubiquitination	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 19920177, 36161924; 要旨: DNA 損傷で Rsp5 がモノユビキチンをつけた RNAPII に、Elc1/Cul3 複合体が K48 鎖をつくり分解を起こす（19920177）。PAF1C は損傷後の Elongin-Cullin による Rpb1 のポリユビキチン化と分解を促す（36161924）。要旨では Rpo21 を RNAPII・Rpb1 と呼ぶ。19920177 はヒトの細胞の結果も含むが K48 鎖の段は酵母の Elc1/Cul3; 間接の作用（direct（Elon				
+elf1	sup35	NEW1	SUP35	other	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 21453424; 要旨: 全長 New1 は ATP 依存に Sup35NM のアミロイド線維を断片化し、この働きは Hsp104 によらない（21453424）; 確度: medium				
+elg1	mhf1	ELG1	MHF1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 23624835; 要旨: Elg1 が Mhf1/Mhf2 のヒストン様複合体と物理的に接触し、MPH1・CHL1 と遺伝的に相互作用する（23624835）; 間接の作用（直接かは不明）; 確度: medium				
+elg1	mhf2	ELG1	MHF2	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 23624835; 要旨: Elg1 は Mhf1/Mhf2 複合体と物理的に接し、MPH1・CHL1 と遺伝的に相互作用する（23624835）; 間接の作用（直接かは不明）; 確度: medium				
+elp2	elp1	ELP2	IKI3	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 25960406; 要旨: Elp2 の結晶構造と変異解析で、WD40 の折りたたみが Elp1・Elp3 との結合に要る。Elp2 は Elongator の集合の要（25960406）; 確度: high				
+elp2	elp3	ELP2	ELP3	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 25960406; 要旨: Elp2 の結晶構造と変異解析で、WD40 の折りたたみが Elp1・Elp3 との結合に要る。Elp2 は Elongator の集合の要（25960406）; 確度: high				
+elp2	elp5	ELP2	IKI1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 12424236; 要旨: Tot2p（Elp2p）と Tot5p（Elp5p）の結合は Tot1p（Elp1p）に依存し、elp4Δ・elp6Δ でも失われる（12424236）; 確度: high				
+elp5	elp4	IKI1	ELP4	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22343726; 要旨: Elp4・Elp5・Elp6 の亜複合体は六量体の RecA 様 ATPase の環で、3 つとも複合体の維持に必要（22343726）; 確度: high				
+elp6	elp4	ELP6	ELP4	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22343726; 要旨: Elp456 亜複合体の結晶構造。Elp4・Elp5・Elp6 のそれぞれが複合体の安定に重要（22343726）; 確度: high				
+emc1	emc3	EMC1	EMC3	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 32494008; 要旨: 出芽酵母の EMC は 8 つの構成要素からなり、膜貫通部分を Emc4・5・6 と Emc1・Emc3 の膜貫通部分が作る（32494008）; 確度: medium				
+emc10	emc1	EMC10	EMC1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 32494008; 本文: 精製した EMC は Emc1–7 と Emc10 の 8 サブユニットからなり、内腔側の領域は Emc1・Emc7・Emc10 がつくる（32494008）; 間接の作用（直接かは不明）; 確度: medium				
+emc4	emc5	EMC4	EMC5	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 32494008; 要旨: 酵母 EMC は 8 つのサブユニットからなり、膜貫通部分は Emc4・Emc5・Emc6 と Emc1・Emc3 で作られる（32494008）; 間接の作用（直接かは不明）; 確度: high				
+emc6	emc3	EMC6	EMC3	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 32494008; 要旨: 出芽酵母 EMC のクライオ電顕構造。膜貫通部分は Emc4・Emc5・Emc6 と Emc1・Emc3 の膜貫通ドメインからなる（32494008）; 確度: high				
+emc7	pma1	SOP4	PMA1	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 12230471; 要旨: sop4Δ で野生型 Pma1 の小胞体からの搬出が遅れる（12230471）; 間接の作用（直接かは不明）; 確度: high				
+emr1	mdm10	MCO6	MDM10	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 38377000; 要旨: Mco6 は Mdm10 と SAM 装置の一部として組み立てられる。Mco6 を欠く細胞では Mdm10 の量が変わる（38377000）; 間接の作用（直接かは不明）; 確度: high				
+end3	pan1	END3	PAN1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24118836; 要旨: End3 の C 末端の End3 リピートが Pan1 の中央コイルドコイルの N 側と結合（24118836）; 確度: high				
+end4	pan1	SLA2	PAN1	inhibition	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 17151356; 要旨: Sla2 は Pan1 の Arp2/3 活性化を試験管内で特異的に抑え、pan1 の部分欠損変異が sla2ΔCC の温度感受性・エンドサイトーシス・アクチンの異常を抑える（17151356）; 確度: medium				
+epl1	mst1	EPL1	ESA1	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 28108589, 15964809; 要旨: Epl1 の構造上の役割が Esa1 の活性を高めるのに重要（28108589）。Epl1 の EPcA 領域と Yng2 の N 末端が Esa1 と共にヌクレオソームに作用するのに十分（15964809）; 確度: high				
+epr1	arx1	JJJ1	ARX1	localization	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 17652132; 要旨: Jjj1 がないと Arx1・Alb1 が pre-60S に結合したまま細胞質に溜まる。Jjj1 は主に Arx1・Alb1 の放出に要る（17652132）; 間接の作用（直接かは不明）; 確度: high				
+erb1	ytm1	ERB1	YTM1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 26657628; 要旨: Ytm1 と Erb1 はβプロペラ同士で結合し、結合面の変異は 60S の成熟を止める（26657628）; 確度: high				
+erf4	erf2	SHR5	ERF2	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22904317; 要旨: Erf4 はユビキチン依存の経路で Erf2 の安定性を調節し、パルミトイル-Erf2 中間体の安定な形成に要る。Erf4 がないと中間体の加水分解が速まり Ras2 へのパルミトイル転移が減る（22904317）; 確度: medium				
+erg27	erg7	ERG27	ERG7	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 12842197; 要旨: Erg27 は Erg7 と結合し、Erg7 が脂肪滴に付くのを助け、ER と脂肪滴での分解を防ぐ。脂肪滴での Erg7 の活性に Erg27 が必要で、erg27 では短くなった Erg7 がミクロソームに誤って局在する（12842197）; 確度: medium				
+erg28	erg25	ERG28	ERG25	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 12119386; 要旨: Erg25p は Erg27p・Erg28p と共免疫沈降する。Erg28p は脱メチル化複合体の膜の足場と提案（12119386）; 間接の作用（直接かは不明）; 確度: high				
+erg28	erg26	ERG28	ERG26	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 12119386; 要旨: Erg25・Erg26・Erg27・Erg28 を含む複合体が取れた。Erg28 は Erg27 などをつなぐ膜貫通の足場と考えられる（12119386）; 確度: medium				
+erg28	erg27	ERG28	ERG27	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 12119386; 要旨: Erg28 は Erg27 と相互に共免疫沈降し、Erg25-28 を含む複合体が取れる。Erg28 は Erg27 などをつなぎとめる膜貫通の足場と提案（12119386）; 確度: medium				
+erv1	cmc1	ERV1	CMC1	enzymatic	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 22767599; 要旨: Cmc1 の生理的で効率のよい酸化に Erv1 と Mia40 が要る。Cmc1 は Mia40 と中間体を作り Erv1 で放される（22767599）; 確度: high; 公開データ: BioGRID（PMID 22767599） 酵素活性・修飾なし・作用不明				
+erv1	mia40	ERV1	MIA40	enzymatic	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24625320, 19076451, 17959605; 要旨: Erv1 の 2 つのシャトルシステインは、MIA 経路の基質の取り込みと Mia40 の酸化に必要（24625320）。基質を酸化した Mia40 は還元され、働きを取り戻すには酸化し直される必要があり、それを Erv1 が行う（19076451、総説）。還元型の Mia40 C 末端断片は試験管内で Erv1 に酸化される（17959605）; 確度: high; 公開データ: BioGRID（PMID 18787558, 1795				
+erv41	erv46	ERV41	ERV46	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 17077122; 要旨: Erv41 と Erv46 は COPII 小胞の主な構成要素で、小胞体とゴルジの間を巡る複合体をつくる（17077122）; 確度: high				
+erv46	gls1	ERV46	CWH41	localization	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 25583996; 要旨: Erv41-Erv46 の働きがないと小胞体の酵素グルコシダーゼ I（Gls1）が誤って局在し液胞で分解される。Gls1 の内腔ドメインが複合体に pH 依存に結合（25583996）; 間接の作用（直接かは不明）; 確度: high				
+esf2	dbp8	ESF2	DBP8	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 16772403; 要旨: Esf2 は Dbp8 に結合し、ATP の Km を下げて Dbp8 の ATPase 活性を高める（16772403）; 確度: high				
+exo2	gcn2	XRN1	GCN2	activation	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 38440860; 要旨: Xrn1 は Gcn1・Gcn2 と共沈する。飢餓での増殖は Xrn1 に依存し、eIF2α-P の低下と相関する。Xrn1 は直接か間接に効率のよい Gcn2 の活性化に要る（38440860）; 確度: medium				
+exo70	sec5	EXO70	SEC5	binding	activate	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 18946089; 要旨: Exo70 のドメイン C を除くとエキソシストへの Sec5 と Sec6 の組み込みに欠陥が出る（18946089）; 間接の作用（直接かは不明）; 確度: medium				
+fab1	fig4	FAB1	FIG4	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 18653468; 要旨: Fab1 はシャペロニン様ドメインで Vac14・Fig4 と結合し、液胞の複合体を作る（18653468）; 確度: high				
+fab1	sst1	FAB1	VNX1	inhibition	inhibit	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 29791245; 本文: vnx1 の欠失・切断変異が fab1Δ の生育の欠陥を抑圧。PI(3,5)P2 は液胞へのカリウムの取り込みを Vnx1 を抑えることで調節すると考察（29791245）; 間接の作用（直接かは不明）; 確度: medium				
+faf1	mis3	FAF1	KRR1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 24990943; 要旨: Krr1 と Faf1 の結合を特異的に壊すと 18S rRNA の初期のプロセシングが損なわれ致死になるが、両者の前駆リボソームへの取り込みは妨げない（24990943）; 確度: high				
+faf1	utp24	FAF1	FCF1	binding	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 16762320; 要旨: Fcf1 と Fcf2 は 40S の形成因子 Faf1 の TAP 精製で同定され、核小体に局在し 18S rRNA の合成に要る（16762320）; 間接の作用（直接かは不明）; 確度: medium				
+fap7	cdh1	FAP7	DIM1	localization	none	文献で確認（2026-10-04、PubMed で PMID と要旨を確認）; PMID: 28890337; 要旨: Fap7 が回転状態の形成を促し、Dim1 を前駆 40S サブユニットから放出させる（28890337）; 間接の作用（直接かは不明）; 確度: high				
