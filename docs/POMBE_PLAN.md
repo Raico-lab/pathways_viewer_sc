@@ -132,7 +132,7 @@
 6. 二次の文献確認を関係の組ごとに回す（1 回目 2026-10-21 済み: 400 組のうち 76 組で確かめ、327 組は見つからず。`docs/curation/drafts/rules_pairs_sp.md`）
 7. 条件別の発現と細胞周期の発現を集め、`data/sp/expression.db` を作る（2026-10-20 に PomBase の定性の記録で作った。細胞周期の時期の発現の山は未着手）
 8. 四分類と新規候補を出し、`docs/compare/summary.md` にまとめる
-9. ブラウザ版を Raico-lab/pathways_viewer_sp に公開する。出芽酵母版の使い方のスライドと操作ガイドに分裂酵母版の節を足す
+9. ブラウザ版を Raico-lab/pathways_viewer_sp に公開する（2026-10-21 済み: https://raico-lab.github.io/pathways_viewer_sp/ ）。出芽酵母版の使い方のスライドと操作ガイドに分裂酵母版の節を足す（未）
 
 ## 9. 落とし穴
 
