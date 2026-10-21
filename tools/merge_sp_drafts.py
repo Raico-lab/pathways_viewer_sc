@@ -41,6 +41,15 @@ def main() -> None:
     con = sqlite3.connect(DB)
     names = {g.upper(): g for (g,) in con.execute("select gene_name from proteins")}
     names.update({s.upper(): g for g, s in con.execute("select gene_name, standard_name from proteins")})
+    synonyms = ROOT / "data" / "sp" / "protein_names.csv"   # PomBase の別名（rhp51 → rad51 など）。1 つの遺伝子に決まるものだけ
+    if synonyms.exists():
+        from collections import Counter
+        with open(synonyms, encoding="utf-8") as f:
+            syn = [(r["name"].strip().upper(), r["gene"].strip()) for r in csv.DictReader(f) if r.get("note") == "PomBase の別名"]
+        count = Counter(n for n, _ in syn)
+        for n, g in syn:
+            if count[n] == 1 and n not in names and g.upper() in names:
+                names[n] = names[g.upper()]
     complexes = ROOT / "data" / "sp" / "complex_groups.csv"   # 複合体の名前（TORC1 など）も相手に書ける（取り込みで構成遺伝子に広げる）
     if complexes.exists():
         with open(complexes, encoding="utf-8") as f:

@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+2	SPAC24B11.07c	SPAC24B11.07c	2	oxidoreductase	←cdc2 phosphorylation | ←ubp15 deubiquitination	
+2	SPAC24B11.14	SPAC24B11.14	2	dubious	←php3 transcription | ←SPAC3F10.12c transcription	
+2	SPAC26F1.07	SPAC26F1.07	2	aldose reductase (NADPH)	←lkh1 phosphorylation | ←sre1 transcription	
+2	SPAC323.07c	SPAC323.07c	2	MatE family transmembrane transporter	←toe1 transcription | ←php3 transcription	
+2	SPAC4F10.16c	SPAC4F10.16c	2	plasma membrane phospholipid-translocating ATPase complex, ATPase subunit	←fhl1 transcription | ←deb1 transcription	
+2	SPAC56E4.07	SPAC56E4.07	2	N-acetyltransferase	←sre1 transcription | ←mmi1 binding	
+2	SPAC56F8.13	SPAC56F8.13	2	dubious	←SPAC11D3.17 transcription | ←zas1 transcription	
+2	SPAC57A10.08c	SPAC57A10.08c	2	lipid particle hydrolase	←gsf1 transcription | ←mmi1 binding	
+2	SPAC5H10.04	SPAC5H10.04	2	NADPH dehydrogenase, (Old yellow enzyme) involved in small alpha,beta-unsaturated carbonyl compounds	←SPAC3H8.08c transcription | ←toe3 transcription	
+2	SPAC644.09	SPAC644.09	2	pyridoxal phosphate homeostasis protein	←zas1 transcription [29735745] | ←ams2 transcription	
+2	SPAC6B12.14c	SPAC6B12.14c	2	conserved eukaryotic protein, human HAPSTR1 ortholog, stress response protein	←deb1 transcription | ←sak1 transcription	
+2	SPAC750.01	SPAC750.01	2	NADP-dependent aldo/keto reductase, unknown biological role, implicated in cellular detoxification, regulation of potassium transport	←pap1 transcription | ←SPBC16G5.17 transcription	
+2	SPAC9G1.07	SPAC9G1.07	2	Schizosaccharomyces specific protein	←cdc2 phosphorylation | ←sre1 transcription	
+2	SPBC1105.13c	SPBC1105.13c	2	dubious	←php3 transcription | ←hsf1 transcription	
+2	SPBC1348.12	SPBC1348.12	2	DNA-binding transcription factor	←SPAC3H8.08c transcription | ←SPBC16G5.17 transcription	
+2	SPBC1652.02	SPBC1652.02	2	plasma membrane amino acid transmembrane transporter	←zas1 transcription [29735745] | ←ams2 transcription	
+2	SPBC16H5.12c	SPBC16H5.12c	2	DUF2433 metallo phosphatase superfamily conserved fungal protein	←dsk1 phosphorylation | ←lkh1 phosphorylation	
+2	SPBC1773.12	SPBC1773.12	2	DNA-binding transcription factor, zf-fungal binuclear cluster type	→dal52 transcription | ←SPBC1773.16c transcription	
+2	SPBC17A3.05c	SPBC17A3.05c	2	DNAJ/DUF1977, human DNAJB12 homolog, Hsp70 co-chaperone	←deb1 transcription | ←cdc2 phosphorylation	
+2	SPBC2A9.02	SPBC2A9.02	2	NADH-dependent glycolaldehyde/furfural/butyraldehyde/propylaldehydealdehyde reductase	←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	SPBC3E7.07c	SPBC3E7.07c	2	ribosome-associated chaperone for eEF1A, human PBDC1 ortholog	←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	SPBC409.08	SPBC409.08	2	spermine family transmembrane transporter	←SPAC1327.01c transcription | ←php3 transcription	
+2	SPBC530.07c	SPBC530.07c	2	TENA/THI family protein, domain found in context with a broad range of enzymes	←ubp15 deubiquitination | ←thi5 transcription	
+2	SPBC947.06c	SPBC947.06c	2	spermidine family transmembrane transporter	←SPAC11D3.17 transcription | ←fep1 transcription	
+2	SPBP4H10.07	SPBP4H10.07	2	ubiquitin-protein ligase E3, unknown specificity, implicated in vesicle fusion, possibly multiple pathways	←ubp9 deubiquitination | ←ubp4 deubiquitination	
+2	SPBPB21E7.11	SPBPB21E7.11	2	dubious	←toe3 transcription | ←SPBC16G5.17 transcription	
+2	SPBPB2B2.07c	SPBPB2B2.07c	2	S. pombe specific DUF999 family protein 7	←SPAC3H8.08c transcription | ←SPBC16G5.17 transcription	
+2	SPBPB7E8.02	SPBPB7E8.02	2	PSP1 family protein	←php3 transcription | ←cdc2 phosphorylation	
+2	SPCC13B11.02c	SPCC13B11.02c	2	dubious	←php3 transcription | ←loz1 transcription	
+2	SPCC1529.01	SPCC1529.01	2	transmembrane transporter	←php3 transcription | ←adn3 transcription	
+2	SPCC1739.01	SPCC1739.01	2	E3 ubiquitin ligase, makorin family	←lkh1 phosphorylation | ←cdc2 phosphorylation	
+2	SPCC1840.07c	SPCC1840.07c	2	vacuolar endopolyphosphatase	←ubp15 deubiquitination | ←ubp5 deubiquitination	
+2	SPCC24B10.18	SPCC24B10.18	2	DUF2462 family protein, human Leydig cell tumor 10 kDa protein homolog, implicated in rRNA transcription or rRNA processing	←deb1 transcription | ←sak1 transcription	
+2	SPCC4F11.05	SPCC4F11.05	2	dubious	←prr1 transcription | ←pho7 transcription	
+2	SPCC569.07	SPCC569.07	2	aromatic aminotransferase	←toe3 transcription | ←mmi1 binding	
+2	SPCC594.02c	SPCC594.02c	2	DUF2456 family conserved fungal protein	←adn2 transcription | ←atf1 transcription	
+2	SPCC594.03	SPCC594.03	2	Schizosaccharomyces pombe specific protein	←adn2 transcription | ←atf1 transcription	
+2	Tf2-11	SPBC1289.17	2	retrotransposable element/transposon Tf2-type	←lkh1 phosphorylation | ←pho7 transcription	
+2	ade10	SPCPB16A4.03c	2	bifunctional IMP cyclohydrolase/phosphoribosylaminoimidazolecarboxamideformyltransferase	←fhl1 transcription | ←atf1 transcription	
+2	adg3	SPCC18.01c	2	cell wall beta-glucosidase Adg3	←ace2 transcription [15689498] | ←deb1 transcription	
+2	alp5	SPBP23A10.08	2	Ino80, NuA4 and Swr1 complex actin-like protein Arp4	←deb1 transcription | ←fep1 transcription	
+2	aly2	SPBC2D10.04	2	arrestin family ubiquitin ligase substrate adaptor Aly2	←php3 transcription | ←cdc2 phosphorylation	
+2	amt1	SPCPB1C11.01	2	plasma membrane ammonium transmembrane transporter, high affinity Amt1	←php3 transcription | ←php2 transcription	
+2	arg6	SPBC725.14	2	acetylglutamate synthase Arg6	←zas1 transcription | ←fkh2 transcription	
+2	aro1	SPAC1834.02	2	pentafunctional aromatic polypeptide Aro1	←SPAC11D3.17 transcription | ←rsv2 transcription	
+2	ask1	SPBC27.02c	2	DASH complex subunit Ask1	←lkh1 phosphorylation | ←cdc2 phosphorylation	
+2	asn2	SPBC4F6.11c	2	glutamine amidotransferase type 2 domain and asparagine synthase domain containing protein, implicated in amino acid metabolism	←deb1 transcription | ←sak1 transcription	
+2	asr1	SPCC126.07c	2	ubiquitin-protein ligase E3 Asr1	←deb1 transcription | ←zas1 transcription	
+2	atg1801	SPAC589.07c	2	autophagy associated WD repeat protein (PROPPIN) Atg18a	←toe1 transcription | ←ste11 transcription	
+2	atg20	SPCC16A11.08	2	autophagy associated PX/BAR domain sorting nexin Atg20	←fep1 transcription | ←SPAC3F10.12c transcription	
+2	atp10	SPAC4G8.11c	2	mitochondrial F1-FO ATP synthase chaperone, Atp10	←zas1 transcription | ←ams2 transcription	
+2	bet3	SPAC644.18c	2	TRAPP I, II and III complex RabGEF subunit Bet3	←fhl1 transcription | ←fep1 transcription	
+2	brf1	SPBC13E7.10c	2	transcription factor TFIIIB complex subunit Brf1	←zas1 transcription | ←cdc2 phosphorylation	
+2	bro1	SPAC17G6.05c	2	BRO1 domain protein Bro1	←fhl1 transcription | ←ubp5 deubiquitination	
+2	brr2	SPAC9.03c	2	U5 snRNP complex ATPase subunit Brr2	←deb1 transcription | ←ubp4 deubiquitination	
+2	bsu1	SPAC17A2.01	2	plasma membrane high-affinity import carrier for pyridoxine, pyridoxal, and pyridoxamine Bsu1	←ubp9 deubiquitination | ←thi5 transcription	
+2	bud20	SPAC19B12.11c	2	zinc finger ribosome biogenesis protein Bud20	←sfp1 transcription | ←mmi1 binding	
+2	byr3	SPAC13D6.02c	2	translational activator, zf-CCHC type zinc finger protein	←fhl1 transcription | ←deb1 transcription	
+2	cay1	SPBC2F12.12c	2	cactin, spliceosome complex subunit	←sak1 transcription | ←fkh2 transcription	
+2	cbh1	SPAC9E9.10c	2	CENP-B homolog Cbh1, domesticated transposable element	←SPAC3H8.08c transcription | ←SPBC16G5.17 transcription	
+2	cbh2	SPBC14F5.12c	2	CENP-B homolog Cbh2, domesticated transposable element	←pcr1 transcription | ←atf1 transcription	
+2	cct2	SPAC1D4.04	2	chaperonin-containing T-complex beta subunit Cct2	←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	cfh2	SPCC417.05c	2	SEL1/TPR repeat protein Cfh2	←ubp9 deubiquitination | ←ubp4 deubiquitination	
+2	cip1	SPBC16A3.18	2	splicing factor, RNA-binding protein Cip1	←dsk1 phosphorylation | ←lkh1 phosphorylation	
+2	cip2	SPAC12G12.03	2	splicing factor, RNA-binding protein Cip2	←zas1 transcription | ←cdc2 phosphorylation	
+2	ckb2	SPBC2G5.02c	2	CK2 family regulatory subunit beta Ckb2	←toe3 transcription | ←rsv2 transcription	
+2	cmc4	SPAC4F10.22	2	mitochondrial intermembrane space protein, unknown biological role Cmc4	←sak1 transcription | ←fkh2 transcription	

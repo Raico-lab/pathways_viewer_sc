@@ -556,3 +556,310 @@ iss1,pla1,FIP1,PAP1,2026-10-21,40908147,iss1[tiab] AND pla1[tiab]: どちらも 
 iss1,yth1,FIP1,YTH1,2026-10-21,,iss1[tiab] AND yth1[tiab]: 0 件
 ist1,did2,IST1,DID2,2026-10-21,,ist1[tiab] AND did2[tiab]; did2[tiab]: 0 件
 ist1,vps4,IST1,VPS4,2026-10-21,28242692,ist1[tiab] AND vps4[tiab]: IST1 が出るのはヒト細胞の実験だけで、分裂酵母の Ist1 と Vps4 の関係は書かれていない
+nse1,nse3,NSE1,NSE3,2026-10-22,,二次調査 1・2 回目で済み（verified_sp_pairs に同じ組がある）
+pch1,cdk9,BUR2,SGV1,2026-10-22,,二次調査 1・2 回目で済み（verified_sp_pairs に同じ組がある）
+pph3,maf1,PPH3,MAF1,2026-10-22,,二次調査 1・2 回目で済み（verified_sp_pairs に同じ組がある）
+scd2,cdc42,BEM1,CDC42,2026-10-22,,二次調査 1・2 回目で済み（verified_sp_pairs に同じ組がある）
+aha1,hsp90,AHA1,HSC82,2026-10-22,,二次調査 1・2 回目で済み（verified_sp_pairs に同じ組がある）
+aha1,hsp90,AHA1,HSP82,2026-10-22,,二次調査 1・2 回目で済み（verified_sp_pairs に同じ組がある）
+cdc2,wee1,CDC28,SWE1,2026-10-22,,二次調査 1・2 回目で済み（verified_sp_pairs に同じ組がある）
+rbd1,msp1,PCP1,MGM1,2026-10-22,20621843;26613727,rbd1[tiab] AND msp1[tiab] は 0 件。20621843 の要旨は Msp1 が rhomboid と m-AAA プロテアーゼで切断されると書くが rhomboid の遺伝子名（rbd1）は出ず、本文は PMC にない。26613727 は総説
+rgp1,ryh1,RGP1,YPT6,2026-10-22,21035342;20623139,rgp1[tiab] AND ryh1[tiab] は 0 件。21035342 は Ryh1 の GEF を名指ししない。20623139 は Ric1 を Ryh1 の GEF の構成要素としこれは ric1→ryh1 の関係。Rgp1 は分裂酵母の要旨に出ない
+slp1,cut2,CDC20,PDS1,2026-10-22,21389117;26882497;35923846;36108046;11029045,slp1[tiab] AND cut2[tiab] は 0 件。35923846・36108046 の要旨は slp1 の枯渇や Slp1 量の低下で securin（Cut2）の分解が遅れると書くが cut2 の名は出ず、Slp1 による Cut2 のユビキチン化そのものは書かれない
+srb10,rpb1,SSN3,RPO21,2026-10-22,26219431;25154415;18310102,srb10・cdk8 と CTD／rpb1 の分裂酵母の論文なし。26219431 は Ctk3/Lsg1 の構造。25154415 の Cdk8 の標的は Fkh2（srb10→fkh2 は確認済み）
+tan1,nat10,TAN1,KRE33,2026-10-22,38295128;25402480,tan1[tiab] AND nat10[tiab] は 0 件。38295128 は tan1Δ の tRNA 分解、25402480 は Nat10 による SSU rRNA のアセチル化で、Tan1 と Nat10 の関係は書かれない
+tif211,tif222,SUI2,GCD7,2026-10-22,31048492;26901872,分裂酵母の eIF2B の構造論文は、リン酸化 eIF2α が eIF2B（複合体）の交換活性を阻害すると書くが、β サブユニット（tif222）の遺伝子名は要旨に出ない
+tif225,tif211,GCD6,SUI2,2026-10-22,27627185;26901872,分裂酵母の eIF2B の構造論文は eIF2B（複合体）が eIF2 の GEF と書くが、ε サブユニット（tif225）の遺伝子名は要旨に出ない
+php3,hem3,HAP3,HEM3,2026-10-22,40015273,php3[tiab] AND hem3[tiab] は 0 件。40015273 は 89 の転写因子の ChIP-seq の網羅的なアトラスで、要旨に個別の標的はない
+prz1,pmr1,CRZ1,PMR1,2026-10-22,40015273;26896331,26896331 は Prz1 の標的を transcriptome・ChIP-chip で調べたが、要旨では Δpmr1 は誘導条件として使われるだけで pmr1 が標的とは書かれない
+prr1,prz1,SKN7,CRZ1,2026-10-22,40015273;26896331,prr1[tiab] AND prz1[tiab] は 0 件。40015273 は網羅的な ChIP-seq のアトラス
+cdc2,alp14,CDC28,STU2,2026-10-22,27984725;16920624,27984725 はリン酸化プロテオミクスで要旨に基質名なし。cdc2[tiab] AND alp14[tiab] AND phosphorylat* は 16920624 だけで、Alp14 は Dis1 と重複する相手としてしか出ない
+cdc2,dfp1,CDC28,DBF4,2026-10-22,27984725;10411894,dfp1[tiab] AND (cdc2 OR CDK) AND phosphorylat* は 0 件。10411894 では Dfp1 の S 期の過剰リン酸化は Cds1 依存で、Cdc2 によるリン酸化は書かれない
+cdc2,dnt1,CDC28,NET1,2026-10-22,27984725;24006256;36108046,dnt1 の論文（SIN の抑制、Wee1 の抑制、APC/C の活性化）に Cdc2 による Dnt1 のリン酸化は書かれない
+cdc2,gef1,CDC28,FUS2,2026-10-22,27984725,gef1[tiab] AND (cdc2 OR CDK OR cdk1) AND phosphorylat* は 0 件。Gef1 のリン酸化の論文は Rad24（14-3-3）や Orb6 に関するもの
+cdc2,nup40,CDC28,NUP53,2026-10-22,27984725,nup40[tiab] は欠失解析 1 件だけ。リン酸化の論文なし
+cdc2,pob1,CDC28,BOI1,2026-10-22,27984725,pob1[tiab] AND phosphorylat* は 0 件
+cdc2,rga3,CDC28,RGA1,2026-10-22,27984725,(rga3 OR rga4) AND (cdc2 OR cdk1 OR CDK) は 0 件
+cdc2,rga3,CDC28,RGA2,2026-10-22,27984725,(rga3 OR rga4) AND (cdc2 OR cdk1 OR CDK) は 0 件
+cdc2,rga4,CDC28,RGA1,2026-10-22,27984725,(rga3 OR rga4) AND (cdc2 OR cdk1 OR CDK) は 0 件。rga4 のリン酸化は Pom1 による（18328707）
+cdc2,rga4,CDC28,RGA2,2026-10-22,27984725,(rga3 OR rga4) AND (cdc2 OR cdk1 OR CDK) は 0 件。rga4 のリン酸化は Pom1 による（18328707）
+cdc2,sep1,CDC28,HCM1,2026-10-22,27984725;15829570;18057023;15509866,Sep1 の論文に Cdc2 による Sep1 のリン酸化は書かれない（15829570 は Mcs6 複合体、18057023 は Plo1 が Mbx1 をリン酸化）
+cdc2,spo12,CDC28,SPO12,2026-10-22,27984725;15509866,spo12[tiab] は 4 件で、いずれも spo12 の転写（Fkh2・Sep1・Plo1）の話。リン酸化の論文なし
+cwp1,ras1,RAM2,RAS1,2026-10-22,10617635;9781874,cwp1[tiab] は 9781874（GGTase I の α サブユニット）だけ。10617635 は FTase の β サブユニット cpp1 と Ras1 のファルネシル化で、cwp1 の名は要旨に出ない
+cwp1,ras1,RAM2,RAS2,2026-10-22,10617635;9781874,cwp1[tiab] は 9781874（GGTase I の α サブユニット）だけ。10617635 は FTase の β サブユニット cpp1 と Ras1 のファルネシル化で、cwp1 の名は要旨に出ない
+naa20,cdc8,NAT3,TPM1,2026-10-22,20807799;17452625,Cdc8 の N 末端アセチル化の論文（17452625・20807799）はアセチル化の働きを書くが、酵素（Naa20／NatB）の名は要旨に出ない。cdc8 AND acetyl* AND (NatB OR naa20 OR nat3) は 0 件
+pka1,atf1,TPK1,SKO1,2026-10-22,23640764;30301783,pka1[tiab] AND atf1[tiab] は 2 件で、どちらも Pka1 による Atf1 のリン酸化は書かれない（30301783 は Tf2 の誘導に Pka1・Atf1 が要る遺伝学）。23640764 は Sds23 のリン酸化
+pli1,top2,NFI1,TOP2,2026-10-22,28552615;19763952;36562208,pli1[tiab] AND top2[tiab] は 0 件。Top2 の SUMO 化の論文（28552615・36562208）に SUMO リガーゼ Pli1 の名は出ない
+pli1,top2,SIZ1,TOP2,2026-10-22,28552615;19763952;36562208,pli1[tiab] AND top2[tiab] は 0 件。Top2 の SUMO 化の論文（28552615・36562208）に SUMO リガーゼ Pli1 の名は出ない
+rng3,myo1,SHE4,MYO5,2026-10-22,19098712;24244528;19805578,否定: 24244528 の要旨は Rng3 がミオシン II（Myo2）に特異的で、ほかのアクチン構造での非通常型ミオシンのモーター機能には要らないと書く。19098712・19805578 では Rng3 は 5 つ全部のミオシン重鎖の mRNA と翻訳中に結合する（遺伝子名は要旨に出ない）
+rng3,myo51,SHE4,MYO4,2026-10-22,19098712;24244528;19805578,否定: 24244528 の要旨は Rng3 がミオシン II（Myo2）に特異的で、非通常型ミオシンのモーター機能には要らないと書く。19098712 では Rng3 は 5 つ全部のミオシン重鎖の mRNA と翻訳中に結合する（遺伝子名は要旨に出ない）
+rng3,myo52,SHE4,MYO4,2026-10-22,19098712;24244528;19805578,否定: 24244528 の要旨は Rng3 がミオシン II（Myo2）に特異的で、非通常型ミオシンのモーター機能には要らないと書く。19098712 では Rng3 は 5 つ全部のミオシン重鎖の mRNA と翻訳中に結合する（遺伝子名は要旨に出ない）
+sck2,ppk18,SCH9,RIM15,2026-10-22,26776736;30584685,26776736 の要旨は TORC1 が Ppk18 を抑えるとだけ書き Sck2 は出ない（本文は PMC になく取れない）。30584685 は Ppk18–Igo1 の G0 期の働きで Sck2 なし。sck2[tiab] AND ppk18[tiab]、(sck1 OR sck2) AND greatwall は 0 件
+sgo1,par1,SGO1,RTS1,2026-10-22,16541024;16541025;20383139;33888556;41786187,要旨はいずれも Sgo1 が PP2A を動原体に呼び込み協働するとだけ書き、Par1（B56）の名前が出ない。sgo1 AND par1、par1 AND (sgo1 OR shugoshin OR rec8 OR cohesin) は 0 件。本文（Nature・NCB）は PMC になし
+sti1,hsp90,STI1,HSP82,2026-10-22,,一次調査で済み（verified_sp_round1.csv に sti1→hsp90 の行がある）
+ubp15,any1,UBP15,LDB19,2026-10-22,26412298;20838651,PomBase の記録はプロテオミクス（26412298）で、要旨は 5 つの DUB が縮重的に働くとだけ書き Any1 は出ない（本文は取れず）。ubp15 AND (any1 OR rod1 OR arrestin) は 0 件
+ubp15,rod1,UBP15,ROD1,2026-10-22,26412298;20838651,同上。要旨に Rod1 は出ない。ubp15 AND (any1 OR rod1 OR arrestin) は 0 件
+ubp5,any1,UBP15,LDB19,2026-10-22,26412298;20838651,同上。要旨に Any1 は出ない。ubp5 AND (any1 OR rod1 OR arrestin) は 0 件
+ubp5,rod1,UBP15,ROD1,2026-10-22,26412298;20838651,同上。要旨に Rod1 は出ない。ubp5 AND (any1 OR rod1 OR arrestin) は 0 件
+yap18,ede1,YAP1801,EDE1,2026-10-22,39316607,39316607 は出芽酵母の論文（Yap1801/Yap1802 と Syp1 が Ede1 を呼ぶ）。yap18[tiab] は 0 件
+yih1,gcn1,YIH1,GCN1,2026-10-22,24333428;28771613,24333428 は哺乳類と出芽酵母の論文。yih1 AND gcn1 は 0 件。28771613（分裂酵母）は Gcn1 が Gcn2 の活性化に要るとだけで Yih1 は出ない
+fhl1,rpl2801,FHL1,RPL28,2026-10-22,40015273;37298423;38051102,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。37298423 は Fhl1 が HomolE ボックスに結合して RPG の試験管内転写を活性化するが、本文で fhl1 変異で下がる RPG は rpl603 と rps2202 だけで rpl2801 は出ない。38051102 は Sfp1・Ifh1・Fhl1 がリボソーム産生遺伝子を制御するとだけ
+fhl1,rpl2802,FHL1,RPL28,2026-10-22,40015273;37298423;38051102,同上。rpl2802 は出ない
+fhl1,rps2201,FHL1,RPS22B,2026-10-22,38051102;40015273;37298423,同上。37298423 の本文で下がるのは rps2202 で rps2201 ではない
+fhl1,rps2801,FHL1,RPS28A,2026-10-22,40015273;37298423;38051102,同上。rps2801 は出ない
+fhl1,rps2802,FHL1,RPS28A,2026-10-22,40015273;37298423;38051102,同上。rps2802 は出ない
+hsf1,ssa1,HSF1,SSA1,2026-10-22,40015273;24146635;27966061,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。27966061 は Hsp70（Ssa1・Ssa2・Sks2 を含む）が Hsf1 を抑え Bag101/102 が放す逆向きの関係を記すが、Hsf1 による ssa1 の転写は書かない。hsf1 AND (ssa1 OR ssa2 OR hsp70) は 4 件で該当なし
+hsf1,ssa1,HSF1,SSA4,2026-10-22,40015273;24146635;27966061,同上
+hsf1,tpx1,SKN7,TSA1,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。hsf1 AND tpx1 は 0 件
+hsr1,tps1,MSN2,TPS1,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。hsr1 AND tps1 は 0 件。hsr1[tiab] は 2 件で tps1 と無関係
+hsr1,tps1,MSN4,TPS1,2026-10-22,40015273,同上
+pcr1,pmp20,SKO1,AHP1,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。pcr1 AND (pmp20 OR pyp2) は 0 件
+pcr1,pyp2,SKO1,PTP3,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。pcr1 AND (pmp20 OR pyp2) は 0 件。pyp2 の転写の論文は Atf1 を挙げ Pcr1 は要旨に出ない
+php2,ght2,HAP2,HXT5,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。php2 AND (ght* OR gdh1 OR glucose) は 0 件
+php3,gdh1,HAP3,GDH1,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。php3 AND (ght* OR gdh1 OR hexose transporter) は 0 件
+php3,ght2,HAP3,HXT5,2026-10-22,40015273,同上
+php3,ght3,HAP3,HXT5,2026-10-22,40015273,同上
+php3,ght4,HAP3,HXT5,2026-10-22,40015273,同上
+php3,ght8,HAP3,HXT5,2026-10-22,40015273,同上
+php5,ght2,HAP5,HXT5,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。php5 AND ght2 は 0 件
+prr1,tpx1,SKN7,TSA1,2026-10-22,40015273;22344694;11129048,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。22344694 は Prr1 が Pap1 と抗酸化遺伝子（カタラーゼ・スルフィレドキシン・チオレドキシン還元酵素）を活性化するが tpx1 は挙げない。11129048 は ctt1+・trr1+ の誘導に Prr1 が要るとだけ
+prr1,trx1,SKN7,TRX2,2026-10-22,40015273;22344694;11129048,同上。trx1 は挙げられない。prr1 AND (tpx1 OR trx1 OR thioredoxin) は 22344694 の 1 件のみ
+rst2,atd1,TDA9,ALD6,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。rst2 AND (aldehyde OR atd1) は 0 件
+rsv2,rog1,RPN4,LPL1,2026-10-22,40015273,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。rsv2 AND rog1 は 0 件（rsv2[tiab] は 2 件で rog1 と無関係）
+scr1,ght6,MIG1,HXT2,2026-10-22,40015273;25411338;30922219,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。25411338 は Scr1 が高グルコースで ght5 の転写を抑えると記すが ght6 は要旨にない。30922219 は Scr1 がヘキソース取り込みの遺伝子を制御すると書くが個別名なし
+scr1,ght6,MIG1,HXT4,2026-10-22,40015273;25411338;30922219,同上
+scr1,ght6,MIG2,HXT4,2026-10-22,40015273;25411338;30922219,同上
+scr1,ght6,MIG2,HXT6,2026-10-22,40015273;25411338;30922219,同上
+sfp1,rpl35A01,SFP1,RPL33B,2026-10-22,38051102,38051102 の要旨は Sfp1 がリボソーム産生遺伝子を正に制御するとだけで rpl35A01 の名前はない（本文は取れず）。sfp1[tiab] はこの 1 件のみ
+zip1,met10,MET4,MET10,2026-10-22,40015273;22610605;15660136;28388826,40015273 は網羅的な ChIP-seq のアトラスで個別の組の制御は書かない。22610605 は Zip1 が硫黄代謝の主要タンパク質の産生に要ると書くが個別名なし（本文は取れず）。15660136 はカドミウム誘導遺伝子、28388826 は ecl1+ の制御
+zip1,met14,MET4,MET14,2026-10-22,40015273;22610605;15660136;28388826,同上
+zip1,met17,MET4,MET17,2026-10-22,40015273;22610605;15660136;28388826,同上
+zip1,sua1,MET4,MET3,2026-10-22,40015273;22610605;15660136;28388826,同上
+gcn5,set2,GCN5,SET2,2026-10-22,24909977,分裂酵母の論文は Set2 による H3K36 メチル化と Gcn5 による H3K36 アセチル化がヒストン上で拮抗する（Set2 を失うと H3K36Ac が増える）とだけで、Gcn5 が Set2 をアセチル化する記述はない。gcn5 AND set2 はこの 1 件
+iwr1,tbp1,IWR1,SPT15,2026-10-22,,iwr1[tiab] は 0 件
+iws1,set2,SPN1,SET2,2026-10-22,21844224,iws1 AND set2 は 0 件。21844224 は Spt6–Iws1 のヘテロクロマチンでの役割で Set2 は出ない
+jnm1,ssm4,JNM1,NIP100,2026-10-22,25736293;9167972;17509158,25736293 はダイナクチンの構成要素として Arp1・Mug5・Jnm1 を挙げるが Ssm4 は出ない。ssm4[tiab] 4 件に Jnm1 との関係なし
+kap104,msi2,KAP104,HRP1,2026-10-22,23279110,kap104[tiab] は 1 件（Pab2 の核輸入）で Msi2 は出ない。nab2 OR msi2 の 4 件にも Kap104 なし
+kap104,nab2,KAP104,NAB2,2026-10-22,23279110,同上。Nab2 は出ない
+kap104,tfg2,KAP104,TFG2,2026-10-22,,kap104[tiab]・(importin OR karyopherin) AND (tfg2 OR TFIIF) で分裂酵母の論文なし
+kap113,cdc10,KAP120,SWI6,2026-10-22,,kap113[tiab]・importin AND cdc10 で分裂酵母の論文なし
+kap113,rpf1,KAP120,RPF1,2026-10-22,,kap113[tiab] で分裂酵母の論文なし
+kap114,rpf1,KAP114,RPF1,2026-10-22,,kap114[tiab] で分裂酵母の論文なし
+kap123,bud20,KAP123,BUD20,2026-10-22,,kap123[tiab] で分裂酵母の論文なし
+kap95,cdc10,KAP95,SWI6,2026-10-22,,kap95[tiab]・importin AND (cdc10 OR res1 OR res2 OR MBF) で分裂酵母の論文なし
+kap95,pcy1,KAP95,PCT1,2026-10-22,,kap95[tiab] で分裂酵母の論文なし
+kap95,pmk1,KAP95,SLT2,2026-10-22,,(kap95 OR importin) AND pmk1 で分裂酵母の論文なし
+kap95,res1,KAP95,SWI4,2026-10-22,,kap95[tiab]・importin AND res1 で分裂酵母の論文なし
+kap95,res2,KAP95,MBP1,2026-10-22,,kap95[tiab]・importin AND res2 で分裂酵母の論文なし
+kap95,ssb3,KAP95,RFA3,2026-10-22,,(kap95 OR importin) AND (ssb3 OR rpa3 OR replication protein A) で分裂酵母の論文なし
+kap95,whi5,KAP95,WHI5,2026-10-22,,(kap95 OR importin) AND (whi5 OR mug54) で分裂酵母の論文なし
+kgd4,dld1,KGD4,LPD1,2026-10-22,9366254,kgd4・ymr31 で分裂酵母の論文なし。dld1 の論文（9366254）は G1/S 進行での必要性のみで Kgd4 は出てこない
+kri1,mis3,KRI1,KRR1,2026-10-22,10947840,kri1[tiab] で分裂酵母の論文なし。mis3 の論文（10947840）は 18S rRNA 形成と細胞周期の結びつきで Kri1 は出てこない
+krp1,kei1,KEX2,KEI1,2026-10-22,11115118;10931354;9418887,kei1[tiab] で分裂酵母の論文なし。Krp1 の論文は P 因子前駆体の切断と自己活性化で Kei1 は出てこない
+ksp1,ste13,KSP1,DHH1,2026-10-22,,ksp1・ppk20 で分裂酵母の論文なし
+kti12,elp1,KTI12,IKI3,2026-10-22,,kti12[tiab] で分裂酵母の論文なし
+laa2,sip1,LAA2,LAA1,2026-10-22,23028933;23840894,laa2[tiab] で分裂酵母の論文なし。Sip1 の論文（23028933・23840894）は AP-1・Rho3 との関係で Laa2 は出てこない
+lam1,gtr1,MEH1,GTR1,2026-10-22,27227887,lam1 AND (gtr1 OR gtr2 OR TORC1 OR ragulator) で分裂酵母の論文なし。Ragulator の論文（27227887）は Lam2 のみ
+lam1,gtr2,MEH1,GTR2,2026-10-22,27227887,lam1 AND (gtr1 OR gtr2 OR TORC1 OR ragulator) で分裂酵母の論文なし。Ragulator の論文（27227887）は Lam2 のみ
+las1,grc3,LAS1,GRC3,2026-10-22,21385875;37921038,分裂酵母では Grc3 を含む複合体から Las1 が見つかる（21385875）が Las1 が Grc3 の活性を高める記述はない。grc3→las1 の結合は既存の記録にある。37921038 は Chaetomium の構造
+lid2,clr6,ECM5,RPD3,2026-10-22,18957202,lid2 AND (clr6 OR deacetylase OR rpd3) で分裂酵母の論文なし。Lid2 の論文（18957202）は Dos1-Rik1 を介した Clr4 との結合で Clr6 は出てこない
+lid2,snt2,ECM5,SNT2,2026-10-22,18957202,snt2[tiab] の分裂酵母の論文なし（Fusarium のみ）。Lid2 の論文（18957202）に Snt2 は出てこない
+lig4,pol4,DNL4,POL4,2026-10-22,22093869;17483423,lig4 AND pol4 で両者の関係を書いた分裂酵母の論文なし。22093869 は Ku・リガーゼ IV・Pol4 が NHEJ の 1 塩基挿入に要ると述べるが結合や活性化は書かれていない
+lip2,gcv3,LIP2,GCV3,2026-10-22,,lip2・lip5・lipoyl・gcv3 で分裂酵母の論文なし
+lip5,gcv3,LIP5,GCV3,2026-10-22,,lip2・lip5・lipoyl・gcv3 で分裂酵母の論文なし
+lkh1,rpc53,KNS1,RPC53,2026-10-22,23376070,(lkh1 OR kic1) AND (rpc53 OR polymerase III) で分裂酵母の論文なし。Lkh1 の基質は Rum1・Csx1・Tup など（既存の記録 lkh1→rum1）
+lrs1,gtr1,CDC60,GTR1,2026-10-22,,(lrs1 OR leucyl-tRNA synthetase) AND (gtr1 OR TORC1 OR rapamycin) で分裂酵母の論文なし
+lsb5,shd1,LSB5,SLA1,2026-10-22,,lsb5[tiab] で分裂酵母の論文なし
+lsb5,wsp1,LSB5,LAS17,2026-10-22,,lsb5[tiab] で分裂酵母の論文なし
+lsb6,wsp1,LSB6,LAS17,2026-10-22,,lsb6・SPAC824.01・wsp1 AND phosphatidylinositol で分裂酵母の論文なし
+lsg1,lsc1,CTK3,CTK2,2026-10-22,26219431,lsg1・ctk3 の論文（26219431）は Lsg1 の N 末端ドメインの結晶構造で Lsc1 は出てこない（CTDK-I 全体の説明は出芽酵母）
+lsh1,bip1,LHS1,KAR2,2026-10-22,,lsh1[tiab]・bip1 AND exchange で分裂酵母の論文なし
+lsk1,rps2,CTK1,RPS2,2026-10-22,,(lsk1 OR ctk1) AND (rps2 OR ribosom*) で分裂酵母の論文なし。Lsk1 の論文は Pol II CTD の Ser2 リン酸化
+lsm1,atg1,LSM1,ATG1,2026-10-22,,lsm1 AND (atg1 OR autophag*) で分裂酵母の論文なし
+lsm1,dcp2,LSM1,DCP2,2026-10-22,19430462;28031482,Lsm1 と Dcp2 の直接の関係は書かれていない。ウリジル化依存の脱キャップは Lsm1-7 複合体が担う（19430462、Dcp2 は名指しされない）。Dcp2 と相互作用し脱キャップに要るのは Pdc2（28031482。pdc2→dcp2 として下書きに書いた）
+lsm2,pdc2,LSM2,PAT1,2026-10-22,28031482;32513655,Lsm2 は名指しされず Lsm1-7 複合体としてのみ書かれる（Pdc2 が Lsm1-7 と複合体を作る、Pat1 が Lsm1-7 の RNA 結合を高める）。pdc2→lsm1 として下書きに書いた
+lsm3,lsm5,LSM3,LSM5,2026-10-22,22615807,分裂酵母の結晶構造（22615807）では Lsm3 は単独で七量体、Lsm5/6/7 は別の下位複合体で、Lsm3 と Lsm5 の結合は書かれていない
+lsm4,lsm8,LSM4,LSM8,2026-10-22,22615807,lsm8[tiab] の分裂酵母の論文なし。Lsm4 の結晶構造（22615807）は単量体〜三量体で Lsm8 は出てこない
+lsm6,sla1,LSM6,LHP1,2026-10-22,,(lsm6 OR lsm) AND (sla1 OR La protein OR lhp1) AND U6 で分裂酵母の論文なし
+lsm7,pabp,LSM7,PAB1,2026-10-22,,lsm7 AND (pabp OR pab1 OR stress granule) で分裂酵母の論文なし
+lto1,rli1,LTO1,RLI1,2026-10-22,,lto1・rli1 で分裂酵母の論文なし
+lub1,cnp1,DOA1,CSE4,2026-10-22,14993272,lub1 AND (cnp1 OR CENP-A) で分裂酵母の論文なし。Lub1 の論文（14993272）はユビキチン量の維持と Cdc48 との結合
+lub1,hse1,DOA1,HSE1,2026-10-22,14993272,lub1[tiab] の分裂酵母の論文（14993272・21247416）に Hse1 は出てこない
+lub1,nup124,DOA1,NUP1,2026-10-22,14993272,lub1[tiab] の分裂酵母の論文に Nup124 は出てこない
+lvs1,atg8,BPH1,ATG8,2026-10-22,28944093,lvs1 AND (atg8 OR autophag*) で分裂酵母の論文なし。lvs1 の論文（28944093）は液胞の大きさの制御で Atg8 は出てこない
+maf1,rpc1,MAF1,RPO31,2026-10-22,31833215;33475456;36794724,分裂酵母の Maf1 は Pol III 転写の抑制因子として書かれるが Rpc1（最大サブユニット）との結合は書かれていない（maf1[tiab] の 7 報の要旨）
+maf1,tit1,MAF1,MOD5,2026-10-22,26857223,maf1 AND (tit1 OR mod5 OR isopentenyl) で分裂酵母の論文なし。tit1 の論文（26857223）に Maf1 は出てこない
+mak16,rpf1,MAK16,RPF1,2026-10-22,,mak16[tiab] で分裂酵母の論文なし
+mak5,nop16,MAK5,NOP16,2026-10-22,,mak5 AND nop16・mak5 AND ribosom* で分裂酵母の論文なし
+mam2,git5,STE2,STE4,2026-10-22,15659165;11014802,Mam2 と Git5 の関係を書いた分裂酵母の論文なし。分裂酵母の Git5（Gβ）は Gpa2・Git3 とともにグルコース/cAMP 経路で働き（11014802）、フェロモン受容体 Mam2 の G タンパク質は要旨で名指しされない（15659165）
+mam2,rgs1,STE2,SST2,2026-10-22,10417652;11554925;12172965,Rgs1 はフェロモン応答を負に制御し接合に要る（10417652・11554925）が Mam2 との結合は書かれていない
+mas1,arg11,MAS1,ARG56,2026-10-22,16835444,mas1・processing peptidase AND arg11 で分裂酵母の論文なし。MPP の論文（16835444）は Rsm22-Cox11 の切断で Mas1 の遺伝子名も Arg11 も出てこない
+mas1,iph1,MAS1,STE23,2026-10-22,,mas1・processing peptidase AND (iph1 OR mug138) で分裂酵母の論文なし
+mas1,mas2,MAS1,MAS2,2026-10-22,16835444,mas1 AND mas2 で分裂酵母の論文なし。MPP の論文（16835444）はサブユニット名を書かない
+mas5,cdc2,YDJ1,CDC28,2026-10-22,,mas5 AND cdc2 で分裂酵母の論文なし
+mas5,cdc42,YDJ1,CDC42,2026-10-22,24146635,mas5 AND cdc42 の論文（24146635）は熱ストレスでの Cdc42 活性の低下と Ssa2-Mas5 による Hsf1 の抑制を述べるが、Mas5 が Cdc42 を抑えるとは書かれていない（mas5→hsf1 として下書きに書いた）
+mba1,cox20,MBA1,COX20,2026-10-22,,mba1・cox20 で分裂酵母の論文なし
+mbf1,gcn2,MBF1,GCN2,2026-10-22,,mbf1[tiab] で分裂酵母の論文なし
+mcl1,chl1,CTF4,CHL1,2026-10-22,15226378,mcl1 AND chl1 で分裂酵母の論文なし。15226378 は出芽酵母の論文（分裂酵母は ctf18・dcc1 変異の言及のみ）
+mcl1,mus7,CTF4,MMS22,2026-10-22,19819763,mcl1 AND (mus7 OR mms22) で分裂酵母の論文なし。Mms22/Mus7 の論文（19819763）は Mms1 との複合体で Mcl1 は出てこない
+mcs6,pmc4,KIN28,MED4,2026-10-22,15829570,mcs6[tiab] AND pmc4[tiab]／(mcs6 OR crk1 OR cdk7) AND (med4 OR pmc4)／mcs6 AND mediator: 0 件か無関係。15829570 は Mcs6 複合体とメディエーターの Sep10 の遺伝学的関係だけで、Med4（Pmc4）のリン酸化は書かれていない
+mdm34,mmm1,MDM34,MMM1,2026-10-22,37717872,mdm34[tiab] AND mmm1[tiab]／mdm34 OR mmm1 OR ERMES: 分裂酵母の論文は 37717872 だけで、Wat1・Tor2 と Mmm1 の相互作用を書くが Mdm34 は出てこない
+mdm35,ups1,MDM35,UPS1,2026-10-22,,mdm35[tiab] AND ups1[tiab]／mdm35 OR ups1: 0 件。分裂酵母の論文がない（PomBase では ups1 は hem4 の別名でもある）
+mdn1,rsa4,REA1,RSA4,2026-10-22,30318141,mdn1[tiab] AND rsa4[tiab]／(mdn1 OR rea1 OR rsa4 OR ytm1): 分裂酵母 Mdn1 の構造論文 30318141 は MIDAS が組み立て因子に結合すると書くが Rsa4 を名指ししない
+mdn1,ytm1,REA1,YTM1,2026-10-22,30318141,mdn1[tiab] AND ytm1[tiab]／(mdn1 OR rea1 OR rsa4 OR ytm1): 30318141 の要旨は Ytm1 を名指ししない
+med14,mis4,RGR1,SCC2,2026-10-22,,med14[tiab] AND mis4[tiab]／(med14 OR pmc1) AND (mis4 OR scc2 OR cohesin)／(mis4 OR scc2) AND (mediator OR med14 OR RNA polymerase II): 0 件か無関係（33176147 は Mis4 の DNA 結合）
+med15,tfa1,GAL11,TFA1,2026-10-22,20622008,med15[tiab] AND tfa1[tiab]／(med15 OR gal11) AND (tfa1 OR tfa2 OR TFIIE): 0 件。20622008 は分裂酵母の Med15 が Hrp1 と副複合体を作り core Mediator に安定に含まれないと書くが TFIIE は出てこない
+med15,tfa2,GAL11,TFA2,2026-10-22,20622008,med15[tiab] AND tfa2[tiab]／(med15 OR gal11) AND (tfa1 OR tfa2 OR TFIIE): 0 件。20622008 に TFIIE の記述なし
+med31,med7,SOH1,MED7,2026-10-22,15356001;10625684,med31[tiab] AND med7[tiab]／(med31 OR soh1 OR sep10) AND med7: 0 件。15356001 は Soh1/Med31 が分裂酵母メディエーターの安定な構成要素と書くが Med7 は出てこない。10625684 は Med7 の相同体がメディエーターにあると書くだけ
+med9,med7,CSE2,MED7,2026-10-22,,med9[tiab] AND med7[tiab]／med9 AND (med7 OR med4 OR pmc4)／mediator AND (med7 OR med9 ...): 分裂酵母で Med9 を名指しした論文なし
+med9,pmc4,CSE2,MED4,2026-10-22,,med9[tiab] AND pmc4[tiab]／med9 AND (med7 OR med4 OR pmc4): 0 件
+mek1,rad54,MEK1,RAD54,2026-10-22,16532353,mek1[tiab] AND rad54[tiab]／mek1 AND (rhp54 OR rad54)／mek1 AND (rhp54 OR rad51 OR rhp51): 16532353 は Rad51 の焦点形成が Mek1 に依存しないと書くだけで Rad54（Rhp54）のリン酸化は出てこない
+met1,met8,MET1,MET8,2026-10-22,,met1[tiab] AND met8[tiab]／met1 OR met8 OR siroheme: 分裂酵母の論文なし（当たりは線虫・Hansenula など）
+mex67,tho1,MEX67,HPR1,2026-10-22,11073978;14963046,mex67[tiab] AND tho1[tiab]／mex67 AND (tho1 OR hpr1 OR THO OR TREX)／mex67[tiab]: 分裂酵母 Mex67 の論文（Rae1・核膜孔との結合）に THO・Tho1 は出てこない
+mgr2,tim21,MGR2,TIM21,2026-10-22,,mgr2[tiab] AND tim21[tiab]／mgr2 OR romo1／tim21 OR tim23: 0 件
+mgr2,tim23,MGR2,TIM23,2026-10-22,,mgr2[tiab] AND tim23[tiab]／mgr2 OR romo1／tim21 OR tim23: 0 件
+mgs1,pcn1,MGS1,POL30,2026-10-22,,mgs1[tiab] AND pcn1[tiab]／mgs1 AND PCNA／mgs1[tiab]: 分裂酵母の論文なし（14643434 は総説で分裂酵母の Mgs1 の記述ではない）
+mhr1,mrpl51,MHR1,MRPL51,2026-10-22,,mhr1[tiab] AND mrpl51[tiab]／mhr1 OR mrpl51: 0 件
+mia40,cmc1,MIA40,CMC1,2026-10-22,,mia40[tiab] AND cmc1[tiab]／mia40 OR tim40／(mia40 OR tim40 OR cox19 OR mrp10 OR cmc1 OR mix17): 分裂酵母の Mia40 の論文なし（cmc1 の当たりは Clr4 複合体の別の遺伝子）
+mia40,cox19,MIA40,COX19,2026-10-22,,mia40[tiab] AND cox19[tiab]／mia40 OR tim40: 0 件
+mia40,mix17,MIA40,MIX17,2026-10-22,,mia40[tiab] AND mix17[tiab]／mia40 OR tim40: 0 件
+mia40,mrp10,MIA40,MRP10,2026-10-22,,mia40[tiab] AND mrp10[tiab]／mia40 OR tim40: 0 件
+mic19,mic60,MIC19,MIC60,2026-10-22,38692277,mic19[tiab] AND mic60[tiab]／(mic19 OR mic25 OR mic60 OR MICOS): 38692277 は分裂酵母 MICOS（中心サブユニット 4 つ）と Mmc1 の論文で、要旨は Mic19・Mic60 を名指ししない
+mim1,mom14,MIM1,OM14,2026-10-22,33138913,mim1[tiab] AND mom14[tiab]／mim1 OR tom13／tom20 OR tom5 OR ugo1 OR mom14 OR om14: 分裂酵母 Mim1 の論文（33138913・33475472）は Atg43 と Tom70 だけで Om14 は出てこない
+mim1,tom20,MIM1,TOM20,2026-10-22,33138913,mim1[tiab] AND tom20[tiab]／tom20 OR tom5 OR ugo1 ...: 0 件。33138913 に Tom20 の記述なし
+mim1,tom5,MIM1,TOM5,2026-10-22,33138913,mim1[tiab] AND tom5[tiab]／tom20 OR tom5 OR ugo1 ...: 0 件
+mim1,ugo1,MIM1,UGO1,2026-10-22,33138913,mim1[tiab] AND ugo1[tiab]／tom20 OR tom5 OR ugo1 ...: 0 件
+mip1,rpc2,KOG1,RET1,2026-10-22,17762865,mip1[tiab] AND rpc2[tiab]／mip1 AND (sumo OR RNA polymerase III OR tRNA OR rpc82 OR rpc53): 17762865 の MIP1 は Dictyostelium の STUbL で無関係。分裂酵母の TORC1（Mip1）による RNAPIII サブユニットの SUMO 化の論文なし
+mip1,rpc53,KOG1,RPC53,2026-10-22,17762865,mip1[tiab] AND rpc53[tiab]／mip1 AND (sumo OR ...): 分裂酵母の論文なし
+mip1,rpc82,KOG1,RPC82,2026-10-22,17762865,mip1[tiab] AND rpc82[tiab]／mip1 AND (sumo OR ...): 分裂酵母の論文なし
+mis12,mis13,MTW1,DSN1,2026-10-22,16079914;15502821;22711988,mis12[tiab] AND mis13[tiab]／mis12 AND (mis13 OR dsn1 OR nnf1 OR mis14 OR nsl1)／Mis12 complex OR MIND complex: 分裂酵母の MIND（Mis12）複合体の論文（16079914・15502821・22711988）の要旨は複合体の名前だけで Mis13 を名指ししない。16079914 の本文は Europe PMC・PMC で取れなかった
+mis13,nnf1,DSN1,NNF1,2026-10-22,16079914;29180432;18362178,mis13[tiab] AND nnf1[tiab]／(mis13 OR dsn1 OR nnf1 OR mis14): 29180432 は Mis12-Nnf1 複合体の構造（組は mis12-nnf1 で担当外）、18362178 は Mis13 が動原体のクロマチン形成に要ると書くだけ。Mis13 と Nnf1 の組を書いた要旨なし
+mis14,mis12,NSL1,MTW1,2026-10-22,16079914;15369671,mis14[tiab] AND mis12[tiab]／mis12 AND (... mis14 OR nsl1): 15369671 は Mis14 が CENP-A と独立に動原体へ集まると書くだけで Mis12 との結合は出てこない
+mlo1,nab2,THO1,NAB2,2026-10-22,,mlo1[tiab] AND nab2[tiab]／(mlo1 OR tho1) AND nab2／(mlo3 OR mlo1): 分裂酵母の Mlo1 の論文なし（当たりは mlo3）
+mlo3,dbp2,YRA1,DBP2,2026-10-22,21436456;21892171,mlo3[tiab] AND dbp2[tiab]／mlo3 AND (dbp2 OR mex67 OR uap56 OR sub2): 0 件。分裂酵母 Mlo3 の論文は RNA 品質管理と Clr4・RNAi の関係で、Dbp2 は出てこない
+mlo3,mex67,YRA1,MEX67,2026-10-22,21436456;11073978,mlo3[tiab] AND mex67[tiab]／mlo3 AND (dbp2 OR mex67 OR uap56 OR sub2)／mex67[tiab]: 0 件。Mex67 の論文（Rae1・核膜孔）に Mlo3 は出てこない
+mlo3,uap56,YRA1,SUB2,2026-10-22,21436456,mlo3[tiab] AND uap56[tiab]／mlo3 AND (... uap56 OR sub2): 0 件
+mmm1,mdm12,MMM1,MDM12,2026-10-22,9024686;37717872,mmm1[tiab] AND mdm12[tiab]／(mdm12 OR mdm10 OR mdm34) AND (mmm1 OR ERMES OR ER-mitochondria): 0 件。9024686 は分裂酵母 Mdm12 相同体の出芽酵母での発現、37717872 は Mmm1 と Wat1・Tor2 の相互作用で、Mmm1-Mdm12 の組はない
+mms1,mrc1,MMS1,MRC1,2026-10-22,21183410;19819763,mms1[tiab] AND mrc1[tiab]／mms1 OR mms22: 分裂酵母 Mms1-Mms22 の論文（21183410・19819763・17660542）の要旨に Mrc1 は出てこない
+mms19,cia2,MET18,CIA2,2026-10-22,21725325,mms19[tiab] AND cia2[tiab]／mms19 OR cia2／(mms19 OR cia2) AND (rad15 OR TFIIH OR iron-sulfur): 分裂酵母 Mms19 の論文 21725325 は Dos2-Rik1-Mms19-Cdc20 複合体で、Cia2 は出てこない
+mms19,rad15,MET18,RAD3,2026-10-22,21725325,mms19[tiab] AND rad15[tiab]／(mms19 OR cia2) AND (rad15 OR TFIIH OR iron-sulfur): 0 件。21725325 に Rad15 の記述なし
+moa1,fzr2,SPO13,AMA1,2026-10-22,42275214;40112985,moa1[tiab] AND fzr2[tiab]／moa1 AND (fzr2 OR mde4 OR msa1 OR mto1 OR APC OR monopolin)／(mde4 OR msa1 OR mto1 OR fzr2) AND (meiosis OR moa1): 42275214 は Moa1 が APC/C-Slp1 で分解されると書く（向きが逆で相手は Slp1）。Moa1 による Fzr2 の制御は書かれていない
+moa1,mde4,SPO13,LRS4,2026-10-22,17627824,moa1[tiab] AND mde4[tiab]／(mde4 OR ...) AND (meiosis OR moa1): 17627824 は Pcs1-Mde4 の体細胞分裂での merotelic 付着の抑制で、Moa1 は出てこない
+moa1,msa1,SPO13,RIM4,2026-10-22,,moa1[tiab] AND msa1[tiab]／(mde4 OR msa1 OR mto1 OR fzr2) AND (meiosis OR moa1): Msa1 と Moa1 を組にした論文なし
+moa1,mto1,SPO13,SPC72,2026-10-22,23401002,moa1[tiab] AND mto1[tiab]／(... mto1 ...) AND (meiosis OR moa1): 23401002 はテロメアでの MTOC 形成（Mto1）で Moa1 は出てこない
+mon2,dop1,MON2,DOP1,2026-10-22,,mon2[tiab] AND dop1[tiab]／mon2 OR dop1: 0 件
+mot1,tbp1,MOT1,SPT15,2026-10-22,,mot1[tiab] AND tbp1[tiab]／mot1 AND (tbp OR tbp1 OR TATA-binding)／(tbp OR TATA-binding protein) AND (mot1 OR ATPase): 0 件
+mot2,ecm29,MOT2,ECM29,2026-10-22,26279681;28841135;37279920,mot2[tiab] AND ecm29[tiab]／(mot2 OR not4) AND (ecm29 OR jmj2 OR kdm5 OR rpt5 OR srb11 OR cyclin C OR proteasome OR demethylase)／(mot2 OR not4): 分裂酵母 Mot2 の論文は Ccr4-Not のヘテロクロマチンと Mei2 のユビキチン化で、Ecm29 は出てこない
+mot2,jmj2,MOT2,JHD2,2026-10-22,26279681;28841135;37279920,mot2[tiab] AND jmj2[tiab]／(mot2 OR not4) AND (... jmj2 OR kdm5 ...)／(jmj2 OR kdm5 OR ecm29 OR rpt5 OR srb11) AND (ubiquitin OR degradation): 0 件
+mot2,rpt5,MOT2,RPT5,2026-10-22,26279681;28841135;37279920,mot2[tiab] AND rpt5[tiab]／(mot2 OR not4) AND (... rpt5 OR proteasome ...): 0 件
+mot2,srb11,MOT2,SSN8,2026-10-22,26279681;28841135;37279920,mot2[tiab] AND srb11[tiab]／(mot2 OR not4) AND (... srb11 OR cyclin C ...): 0 件
+mpd1,cnx1,MPD1,CNE1,2026-10-22,,mpd1[tiab] AND cnx1[tiab]／mpd1 AND (cnx1 OR cal1 OR calnexin)／calnexin AND (mpd1 OR protein disulfide isomerase OR PDI): 0 件
+mpe1,ysh1,MPE1,YSH1,2026-10-22,,mpe1[tiab] AND ysh1[tiab]・mpe1[tiab] で分裂酵母の論文なし
+mph1,cnp20,MPS1,CNN1,2026-10-22,,mph1[tiab] AND cnp20[tiab]・CENP-T[tiab] AND Mph1[tiab]・cnp20[tiab] AND phosphorylat* で 0 件
+mph1,dam1,MPS1,DAM1,2026-10-22,22375062,mph1[tiab] AND dam1[tiab]・Mph1[tiab] AND DASH[tiab] で 0 件。分裂酵母で Dam1 をリン酸化するのは Plo1（22375062）で Mph1 の記述なし
+mph1,mob1,MPS1,MOB1,2026-10-22,,mph1[tiab] AND mob1[tiab]・Mph1[tiab] AND Mob1[tiab] で 0 件
+mph1,pcp1,MPS1,SPC110,2026-10-22,9601094,mph1[tiab] AND pcp1[tiab]・Mph1[tiab] AND (Pcp1 OR Sfi1 OR SPB) で該当なし。9601094 の要旨は、Mph1 は Mps1 と違い SPB 複製には要らないと書く（SPB の経路は否定的）
+mph1,sfi1,MPS1,SFI1,2026-10-22,9601094,mph1[tiab] AND sfi1[tiab] で 0 件。9601094 は Mph1 が SPB 複製の経路には働かないと書く
+mpn1,sla1,USB1,LHP1,2026-10-22,,mpn1[tiab] AND sla1[tiab]・usb1[tiab] OR mpn1[tiab] で分裂酵母の論文なし（ヒト Mpn1 の論文のみ）
+mpp6,rrp40,MPP6,RRP40,2026-10-22,31768990,mpp6[tiab] AND rrp40[tiab] で 0 件。Mpp6[tiab] では分裂酵母エクソソームの再構成法（31768990）があるが Rrp40 との関係は要旨にない
+mre11,dna2,MRE11,DNA2,2026-10-22,15485922;21931565,mre11[tiab] AND dna2[tiab]・rad32[tiab] AND dna2[tiab]。15485922 はテロメアの一本鎖突出に Dna2 が要り Rad32 のヌクレアーゼ活性に依らないことを示すが、Mre11 が Dna2 を呼ぶ記述はない。21931565 は Sgs1-Dna2 を出芽酵母の話として書くだけ
+mrp4,mrps16,MRP4,MRPS16,2026-10-22,,mrp4[tiab] AND mrps16[tiab]・mitochondrial ribosom* AND (mrp4 OR mrps16) で該当なし
+mrpl25,sfp1,MRPL25,SFP1,2026-10-22,,mrpl25[tiab] AND sfp1[tiab]・mrpl25[tiab] OR mrp25[tiab] で 0 件。sfp1[tiab] の分裂酵母の論文（38051102）は TORC1-Sfp1 で Mrpl25 の記述なし
+mrpl35,mrp7,MRPL35,MRP7,2026-10-22,,mrpl35[tiab] AND mrp7[tiab] で 0 件
+mrpl35,mrpl28,MRPL35,MRPL28,2026-10-22,,mrpl35[tiab] AND mrpl28[tiab] で 0 件
+mrs6,sfp1,MRS6,SFP1,2026-10-22,,mrs6[tiab] AND sfp1[tiab]・mrs6[tiab] で分裂酵母の論文なし
+mrs6,ypt1,MRS6,YPT1,2026-10-22,1597466,mrs6[tiab] AND ypt1[tiab]・Rab escort[tiab] で 0 件。1597466 は Ypt1 のゲラニルゲラニル化と膜結合を示すが Mrs6 の記述なし
+mrs6,ypt2,MRS6,SEC4,2026-10-22,,mrs6[tiab] AND ypt2[tiab]・mrs6[tiab] で 0 件
+mrt4,mex67,MRT4,MEX67,2026-10-22,,mrt4[tiab] AND mex67[tiab]・mrt4[tiab]・mex67[tiab] AND (60S OR ribosom*) で 0 件
+mrx15,cox2,MRX15,COX2,2026-10-22,,mrx15[tiab] AND cox2[tiab]・mrx15[tiab] で 0 件
+msa1,fzr2,RIM4,AMA1,2026-10-22,15166138,msa1[tiab] AND fzr2[tiab]・msa1[tiab] AND (mfr1 OR fzr2) で 0 件。15166138 は Msa1 が性分化を抑える RNA 結合タンパク質と書くが Fzr2 の記述なし
+msh3,rad16,MSH3,RAD1,2026-10-22,28341698,msh3[tiab] AND rad16[tiab]・(swi4 OR msh3) AND (swi9 OR rad16) で 0 件。28341698 は Msh3 が反復配列の安定化に Exo1・Rad51 などと働くと書くが Rad16 の記述なし
+msl1,lea1,MSL1,LEA1,2026-10-22,,msl1[tiab] AND lea1[tiab]・lea1[tiab] OR msl1[tiab]・U2 snRNP[tiab] で該当なし
+msn5,cdc10,MSN5,SWI6,2026-10-22,22496451,msn5[tiab] AND cdc10[tiab]・cdc10[tiab] AND (export* OR exportin) で 0 件。分裂酵母の msn5 の論文（22496451）は Prz1 の話で Cdc10 の記述なし
+msn5,pot1,MSN5,CDC13,2026-10-22,,msn5[tiab] AND pot1[tiab]・pot1[tiab] AND (nuclear import OR karyopherin) で 0 件
+msn5,whi5,MSN5,WHI5,2026-10-22,,msn5[tiab] AND whi5[tiab]・whi5[tiab] OR mug54[tiab] で該当なし（41585493 は Whi5 と MBF の話で Msn5 の記述なし）
+mso1,ypt2,MSO1,SEC4,2026-10-22,32432970,mso1[tiab] AND ypt2[tiab] で 0 件。分裂酵母の mso1 の論文（32432970）は Sec1 との関係だけで Ypt2 の記述なし
+mss116,rpo41,MSS116,RPO41,2026-10-22,38604460,mss116[tiab] AND rpo41[tiab] で 0 件。38604460 は Mss116 がミトリボソームの組み立てと翻訳に要ると書き、Rpo41 の記述なし。rpo41[tiab] は 21357609 だけ
+mst1,atg3,ESA1,ATG3,2026-10-22,,mst1[tiab] AND atg3[tiab]・Mst1[tiab] AND (autophag* OR Atg3)・atg3[tiab] で該当なし
+mst1,nup60,ESA1,NUP60,2026-10-22,,mst1[tiab] AND nup60[tiab]・Mst1[tiab] AND (Nup60 OR mRNA export)・nup60[tiab] で該当なし
+mst1,xlf1,ESA1,NEJ1,2026-10-22,,mst1[tiab] AND xlf1[tiab]・Mst1[tiab] AND (Xlf1 OR Nej1 OR NHEJ)・xlf1[tiab] OR nej1[tiab] で該当なし（Xlf1 のリン酸化は Cdk1、25533340）
+mtf2,rpo41,MTF2,RPO41,2026-10-22,29458562;38499152,mtf2[tiab] AND rpo41[tiab]・ppr12[tiab] OR mtf2[tiab]。分裂酵母の Mtf2 は cox1 mRNA の翻訳活性化複合体 Mrh5C の足場で（29458562・38499152）、Rpo41 との結合は書かれていない
+mti3,atp9,AIM23,OLI1,2026-10-22,31350787,mti3[tiab] AND atp9[tiab]・mti3[tiab]。31350787 は mti3 欠失がミトコンドリア翻訳に影響しないと書く（否定的）。Atp9 の記述なし
+mti3,cox1,AIM23,COX1,2026-10-22,31350787;34119521,mti3[tiab] AND cox1[tiab]。34119521 は Ppr10・Mpa1 が Mti2・Mti3 の mt-SSU 結合に要ることを示し、31350787 は mti3 欠失がミトコンドリア翻訳に影響しないと書く。Mti3→Cox1 の記述なし
+mtm1,sod2,MTM1,SOD2,2026-10-22,,mtm1[tiab] AND sod2[tiab]・mtm1[tiab] AND mitochond*・sod2[tiab] AND (manganese OR carrier) で該当なし
+mtq1,mrf1,MTQ1,MRF1,2026-10-22,,mtq1[tiab] AND mrf1[tiab]・mtq1[tiab] OR mtq2[tiab] で 0 件
+mtq2,erf1,MTQ2,SUP45,2026-10-22,,mtq2[tiab] AND erf1[tiab]・sup45[tiab] AND methyl*・erf1[tiab] OR sup45[tiab] で該当なし（eRF1-eRF3 の結合の論文のみ）
+mtr10,srp2,MTR10,NPL3,2026-10-22,,mtr10[tiab] AND srp2[tiab]・mtr10[tiab]・srp2[tiab] AND (import* OR karyopherin OR nuclear) で該当なし
+mts4,rsv2,RPN1,RPN4,2026-10-22,35075549,mts4[tiab] AND rsv2[tiab]・rsv2[tiab] AND proteasom* で該当なし。35075549 は rsv2 がプロテアソーム遺伝子の発現を上げる転写因子と書くが Rsv2 自身の分解の記述なし
+mtx1,tom22,SAM37,TOM22,2026-10-22,30228203,mtx1[tiab] AND tom22[tiab]・sam37[tiab] OR mtx1[tiab]・tom22[tiab] で該当なし（30228203 の分裂酵母の部分は Tom70 の話）
+mtx2,sam50,SAM35,SAM50,2026-10-22,,mtx2[tiab] AND sam50[tiab]・sam35[tiab] OR mtx2[tiab]・sam50[tiab] で 0 件
+mub1,rsv2,MUB1,RPN4,2026-10-22,34848435,mub1[tiab] AND rsv2[tiab] で 0 件。mub1[tiab] の分裂酵母の論文（34848435）は RNA 結合タンパク質 Mub1 とエクソソームの話で Rsv2 の記述なし
+mug161,dbr1,DRN1,DBR1,2026-10-22,9001235,mug161[tiab] AND dbr1[tiab] で 0 件。dbr1[tiab] の分裂酵母の論文（9001235 など）に Mug161 の記述なし
+mug182,nnr2,NNR1,NNR2,2026-10-22,,mug182[tiab] AND nnr2[tiab]・NADHX[tiab] で 0 件
+mug64,hob1,GVP36,RVS167,2026-10-22,,mug64[tiab] AND hob1[tiab]・hob1[tiab] OR hob3[tiab] で該当なし（Hob1 の相手は Nak1・Wsp1・Ku など）
+mug64,hob3,GVP36,RVS161,2026-10-22,,mug64[tiab] AND hob3[tiab]・hob1[tiab] OR hob3[tiab] で該当なし
+mug8,cdc42,MSB1,CDC42,2026-10-22,,mug8[tiab] AND cdc42[tiab]・mug8[tiab] で 0 件
+mug84,gpi2,GPI19,GPI2,2026-10-22,,mug84[tiab] AND gpi2[tiab]・GPI-GlcNAc[tiab] OR mug84[tiab] OR gpi2[tiab] で分裂酵母の論文なし
+mus7,mrc1,MMS22,MRC1,2026-10-22,17307401;17660542,mus7[tiab] AND mrc1[tiab]・mms22[tiab] OR mus7[tiab]。17307401・17660542 は Mus7/Mms22 が複製に伴う DNA 損傷の修復に働くと書くが Mrc1 の記述なし
+mvp1,vps1,MVP1,VPS1,2026-10-22,,mvp1[tiab] AND vps1[tiab]・mvp1[tiab] で 0 件。vps1[tiab] の論文（19643199 など）に Mvp1 の記述なし
+mxr2,mge1,MXR2,MGE1,2026-10-22,,mxr2[tiab] AND mge1[tiab]・MsrB[tiab] OR mxr2[tiab]・mge1[tiab] で該当なし（MsrB の論文はストレス耐性の話）
+myr1,gpa1,NMT1,GPA1,2026-10-22,,myr1[tiab] AND gpa1[tiab]・N-myristoyl*[tiab] AND gpa1[tiab]・myr1[tiab] OR myristoyl*[tiab] で該当なし
+mzm1,rip1,MZM1,RIP1,2026-10-22,,mzm1[tiab] AND rip1[tiab]・new18[tiab] OR mzm1[tiab]・rip1[tiab] AND (assembl* OR chaperone) で該当なし
+naa20,act1,NAT3,ACT1,2026-10-22,,naa20[tiab] AND act1[tiab]・nat3[tiab] OR naa20[tiab] OR NatB[tiab]・NatB[tiab] AND actin[tiab] で分裂酵母の論文なし
+naa20,vps1,NAT3,VPS1,2026-10-22,,naa20[tiab] AND vps1[tiab]・nat3[tiab] OR naa20[tiab] OR NatB[tiab] で分裂酵母の論文なし
+naa30,ubc12,MAK3,UBC12,2026-10-22,34019809,naa30[tiab] AND ubc12[tiab] で 0 件。分裂酵母 NatC の論文（34019809）は基質の選び方を書くが Ubc12 の記述なし
+nab3,seb1,NAB3,NRD1,2026-10-22,27401558;30341288,nab3[tiab] AND seb1[tiab]。27401558・30341288 は分裂酵母には NNS 型の終結がなく Seb1 は Nrd1 様だが別の働きをすると書き、Nab3 は出芽酵母の複合体としてしか出てこない
+naf1,cbf5,NAF1,CBF5,2026-10-22,,naf1[tiab] AND cbf5[tiab]、naf1[tiab]、cbf5[tiab] OR dyskerin[tiab] のどれも分裂酵母の論文が 0 件
+nan1,rrp36,NAN1,RRP36,2026-10-22,15356263,nan1[tiab] AND rrp36[tiab] は 0 件。nan1[tiab] OR utp17[tiab] OR rrp36[tiab] で出る 15356263 は主に出芽酵母の論文で Rrp36 に触れない
+nan1,utp20,NAN1,UTP20,2026-10-22,15356263,nan1[tiab] AND utp20[tiab] は 0 件。15356263 は Nan1/Utp17 の枯渇で G1 停止を示すだけで Utp20 に触れない
+nas2,rpt5,NAS2,RPT5,2026-10-22,,nas2[tiab] AND rpt5[tiab]、nas2[tiab] が 0 件。分裂酵母のプロテアソーム組み立てシャペロンの論文が見つからない
+nas6,rpt3,NAS6,RPT3,2026-10-22,,nas6[tiab] AND rpt3[tiab]、nas6[tiab] が 0 件
+nbr1,atg1,ATG19,ATG1,2026-10-22,26365378;26384663,nbr1[tiab] AND atg1[tiab] は 0 件。否定に近い: 分裂酵母の Nbr1 が担う液胞への輸送（NVT 経路）は中心的な Atg タンパク質を必要とせず ESCRT に依存する（26365378 の要旨）。Atg1 との結合や活性化は書かれていない
+nbs1,xrc4,XRS2,LIF1,2026-10-22,24847916;28292918,nbs1[tiab] AND xrc4[tiab] は 0 件。Xrc4 の論文（24847916）は Lig4 との結合だけで Nbs1 に触れない。MRN が NHEJ を促す論文（28292918）は Xrc4 に触れない
+nca2,atp6,NCA2,ATP6,2026-10-22,21727087,nca2[tiab] AND atp6[tiab]、nca2[tiab] が 0 件。atp6 はミトコンドリアゲノムと PPR タンパク質の論文（21727087）にだけ出る
+ncb2,bur6,NCB2,BUR6,2026-10-22,,ncb2[tiab] AND bur6[tiab]、ncb2[tiab] OR bur6[tiab] OR dpb3[tiab] OR NC2[tiab] が 0 件
+ngg1,gcn5,NGG1,GCN5,2026-10-22,24846945;19056896,ngg1[tiab] AND gcn5[tiab] で出る 24846945（中国語誌）は Gcn5・Sgf29・Ngg1 を SAGA のアセチル化モジュールの構成要素として並べるだけで、Ngg1 と Gcn5 の関係は書かれていない。19056896 は分裂酵母 SAGA の構成が出芽酵母と同じと書くが要旨に Ngg1/Ada3 は出てこない
+nhp2,cbf5,NHP2,CBF5,2026-10-22,10502409,nhp2[tiab] AND cbf5[tiab] は 0 件。分裂酵母 Nhp2（p17nhp2）の論文（10502409）は核小体の局在と出芽酵母との相補だけで Cbf5 に触れない
+nhp2,nop10,NHP2,NOP10,2026-10-22,10502409,nhp2[tiab] AND nop10[tiab] は 0 件。10502409 は Nop10 に触れない
+nht1,ino80,NHP10,INO80,2026-10-22,25701403;19933844,nht1[tiab] AND ino80[tiab] は 0 件。Nht1 の論文（25701403）はドキソルビシン耐性と Rhp54 の焦点形成で Ino80 に触れない。分裂酵母 Ino80 複合体の精製（19933844）の要旨は Iec1・Arp8・Ies6・Ies2 を挙げ Nht1 を挙げない
+nip7,nop8,NIP7,NOP8,2026-10-22,,nip7[tiab] AND nop8[tiab]、nip7[tiab] OR nop8[tiab] が分裂酵母で 0 件
+nip7,rrp43,NIP7,RRP43,2026-10-22,,nip7[tiab] AND rrp43[tiab] が 0 件
+noc4,nop14,NOC4,NOP14,2026-10-22,,noc4[tiab] AND nop14[tiab]、noc4[tiab] OR nop14[tiab] が分裂酵母で 0 件
+nog1,nsa2,NOG1,NSA2,2026-10-22,,nog1[tiab] AND nsa2[tiab]、nsa2[tiab] が分裂酵母で 0 件
+nog2,nmd3,NOG2,NMD3,2026-10-22,,nog2[tiab] AND nmd3[tiab]、nog2[tiab] OR nmd3[tiab] が分裂酵母で 0 件
+nop56,fib1,NOP56,NOP1,2026-10-22,,nop56[tiab] AND fib1[tiab]、nop56[tiab]、fibrillarin[tiab] AND nop5* が分裂酵母で 0 件
+nop6,mra1,NOP6,EMG1,2026-10-22,,nop6[tiab] AND mra1[tiab]、mra1[tiab] AND (nop6 OR nep1 OR emg1) が 0 件
+nop9,nob1,NOP9,NOB1,2026-10-22,,nop9[tiab] AND nob1[tiab]、nop9[tiab] OR nob1[tiab] が分裂酵母で 0 件
+not1,ste13,CDC39,DHH1,2026-10-22,26804377,not1[tiab] AND ste13[tiab]、ste13[tiab] AND (not1 OR ccr4 OR dhh1) が 0 件。分裂酵母 CCR4-NOT の構造論文（26804377）の本文にも Ste13/Dhh1 は出てこない
+not2,ada2,CDC36,ADA2,2026-10-22,26804377,not2[tiab] AND ada2[tiab] が 0 件。26804377 の本文にも Ada2 は出てこない
+npa3,fet5,NPA3,GPN3,2026-10-22,9551201,npa3[tiab] AND fet5[tiab] が 0 件。fet5 の論文（9551201）は遺伝子構造の報告だけ
+npl4,fbp1,NPL4,FBP1,2026-10-22,26537787,npl4[tiab] AND fbp1[tiab] が 0 件。分裂酵母 Npl4 の論文（26537787）は SUMO 化基質の Cdc48-Ufd1-Npl4 への送り込みで Fbp1 に触れない
+npl4,rpb1,NPL4,RPO21,2026-10-22,26537787,npl4[tiab] AND rpb1[tiab] が 0 件。26537787 は Rpb1 の分解に触れない
+nse2,cdc20,MMS21,POL2,2026-10-22,15601841;35612306,nse2[tiab] AND (cdc20 OR pol2) が 0 件。分裂酵母で報告されている Nse2 の SUMO 化の標的は Smc6・Nse3（15601841）と Rqh1（35612306）で、Pol2 は書かれていない
+nse2,kap114,MMS21,KAP114,2026-10-22,15601841,nse2[tiab] AND kap114[tiab] が 0 件。Kap114 の SUMO 化は分裂酵母の論文に見つからない
+nse2,ssp2,MMS21,SNF1,2026-10-22,15601841,nse2[tiab] AND ssp2[tiab] が 0 件。Ssp2（AMPK）の SUMO 化は分裂酵母の論文に見つからない
+nse2,top3,MMS21,TOP3,2026-10-22,15601841;21408210,nse2[tiab] AND top3[tiab] が 0 件。21408210 は Nse2 と Top1 による DNA 損傷の抑制で、Top3 の SUMO 化は書かれていない
+nta1,ate1,NTA1,ATE1,2026-10-22,36226970,nta1[tiab] AND ate1[tiab]、nta1[tiab] が 0 件。分裂酵母 Ate1 の論文（36226970）はアルギニル化の表現型で Nta1 に触れない
+ntr1,prp43,SPP382,PRP43,2026-10-22,31219728;30467716,ntr1[tiab] AND prp43[tiab] で出る 31219728 は Ntr1-TAP の精製で、相互作用相手の一覧は補足資料にあり要旨・本文に Prp43 との組の記述がない。30467716 はオルソログの比較研究で、要旨は分裂酵母を名指しせず Ntr1-Prp43 の結合が保存されていると書くだけ
+ntr2,brr2,NTR2,BRR2,2026-10-22,31219728,ntr2[tiab] AND brr2[tiab] で出る 31219728 は Ntr2-TAP・Brr2-TAP の精製で、要旨・本文には Nrl1 が共精製されることしか書かれていない。Ntr2 と Brr2 の結合は本文に出てこない
+ntr2,ntr1,NTR2,SPP382,2026-10-22,31219728,ntr2[tiab] AND ntr1[tiab] で出る 31219728 は同上。Ntr1 と Ntr2 の組の記述が要旨・本文にない
+nuf2,mph1,NUF2,MPS1,2026-10-22,26900649;22184248,nuf2[tiab] AND mph1[tiab] が 0 件。分裂酵母では Ndc80 のヘアピン領域が Mph1 の動原体への呼び込みの足場になる（26900649）。Nuf2 については書かれていない（ndc80→mph1 の組になる）
+nup186,nup45,NUP192,NUP49,2026-10-22,24637836,nup186[tiab] AND nup45[tiab]、nup186[tiab] が 0 件。分裂酵母 NPC の構成の論文（24637836）の要旨は個々の組を書かない
+nup44,nsp1,NUP57,NSP1,2026-10-22,24637836,nup44[tiab] AND nsp1[tiab]、nup44[tiab] が 0 件
+nup44,nup45,NUP57,NUP49,2026-10-22,24637836,nup44[tiab] AND nup45[tiab]、nup44[tiab] が 0 件
+nur1,clp1,NUR1,CDC14,2026-10-22,27451393,nur1[tiab] AND clp1[tiab]、nur1[tiab] AND (clp1 OR flp1 OR lem2) で Clp1 との関係は 0 件。分裂酵母 Nur1 の論文（27451393）は Lem2-Nur1 とヘテロクロマチンのサイレンシングで Clp1 に触れない
+nxt1,mex67,MTR2,MEX67,2026-10-22,14963046;11073978,nxt1[tiab] AND mex67[tiab] が 0 件。14963046 は分裂酵母の TAP 補因子ホモログを p15 と名づけ、Mex67 の NES は p15 がなくても働くと書くが、p15 と Mex67 の結合や局在への作用は要旨に書かれていない
+oct1,coq5,OCT1,COQ5,2026-10-22,,oct1[tiab] AND coq5[tiab]、oct1[tiab] OR coq5[tiab] が分裂酵母で 0 件
+oma1,cox1,OMA1,COX1,2026-10-22,,oma1[tiab] AND cox1[tiab]、oma1[tiab] が分裂酵母で 0 件
+oms1,cox1,OMS1,COX1,2026-10-22,,oms1[tiab] AND cox1[tiab]、oms1[tiab] が分裂酵母で 0 件
+orb6,ace2,CBK1,ACE2,2026-10-22,23649273;24972934,orb6[tiab] AND ace2[tiab] で出る 23649273 は出芽酵母 RAM の説明で Ace2 に触れるだけ。orb6[tiab] AND (ace2 OR cell separation OR phosphorylat*) でも Orb6 による Ace2 のリン酸化は見つからない（24972934 は MOR と細胞分離の関係で Ace2 を挙げない）
+orc2,cwf4,ORC2,CLF1,2026-10-22,,orc2[tiab] AND cwf4[tiab]、orc2[tiab] AND (cwf4 OR syf3 OR clf1) が 0 件
+ost5,ost1,OST5,OST1,2026-10-22,,ost5[tiab] AND ost1[tiab]、ost5[tiab] OR ost1[tiab] OR oligosaccharyltransferase[tiab] で Ost5 と Ost1 の論文が 0 件
+oxr1,vma5,OXR1,VMA5,2026-10-22,,oxr1[tiab] AND vma5[tiab]、oxr1[tiab] が分裂酵母で 0 件
+paa1,rad9,TPD3,DDC1,2026-10-22,,paa1[tiab] AND rad9[tiab]、paa1[tiab] AND (rad9 OR tap42 OR TORC1) が 0 件
+paa1,tap42,TPD3,TAP42,2026-10-22,,paa1[tiab] AND tap42[tiab]、tap42[tiab] AND (pp2a OR paa1 OR pab1) が 0 件
+pab1,atg13,CDC55,ATG13,2026-10-22,28041796;24634168,pab1[tiab] AND atg13[tiab] が 0 件。分裂酵母 PP2A-B55(Pab1) の脱リン酸化標的として書かれているのは Gad8（28041796）などで、Atg13 は書かれていない
+pab1,cut1,CDC55,ESP1,2026-10-22,25487150,pab1[tiab] AND cut1[tiab] が 0 件。分裂期の PP1-PP2A リレーの論文（25487150）も Cut1 に触れない
+pab1,cut9,CDC55,CDC16,2026-10-22,25487150,pab1[tiab] AND cut9[tiab] が 0 件。APC/C の脱リン酸化は分裂酵母の論文に見つからない
+pab1,rad9,CDC55,DDC1,2026-10-22,,pab1[tiab] AND rad9[tiab] が 0 件
+pab1,rga1,CDC55,LRG1,2026-10-22,24336750,pab1[tiab] AND rga1[tiab] が 0 件。PP2A-Pab1 と Rho1 の論文（24336750、Etd1）は Rga1 に触れない

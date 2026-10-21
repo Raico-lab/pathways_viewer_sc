@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+2	cnt5	SPBC17G9.08c	2	ArfGAP, centaurin Cnt5	←moc3 transcription | ←cdc2 phosphorylation	
+2	crb3	SPAC13G7.08c	2	rixosome complex WD repeat subunit Crb3	←sst2 deubiquitination | ←ubp9 deubiquitination	
+2	cut8	SPAC17C9.13c	2	tethering factor for nuclear proteasome Cut8	←fep1 transcription | ←gsf1 transcription	
+2	dal2	SPAC1F7.09c	2	allantoicase Dal2	←ubp4 deubiquitination | ←ubp5 deubiquitination	
+2	dal52	SPBC1773.15	2	allantoate transporter family Dal5h	←SPBC1773.12 transcription | ←SPBC1773.16c transcription	
+2	dbl7	SPBC651.12c	2	Schizosaccharomyces specific protein, double strand break localizing Dbl7	←cdc2 phosphorylation | ←sre1 transcription	
+2	dfg502	SPBC1198.07c	2	plasma membrane mannan endo-1,6-alpha-mannosidase Dfg502	←sak1 transcription | ←esc1 transcription	
+2	dgc1	SPAC5H10.01	2	mitochondrial D-glutamate cyclase Dgc1	←SPAC11D3.17 transcription | ←fep1 transcription	
+2	dsd1	SPBC3B8.07c	2	dihydroceramide delta-4 desaturase	←zas1 transcription | ←ams2 transcription	
+2	dys1	SPBC1271.04c	2	eIF-5A-deoxyhypusine synthase Dys1	←rsv2 transcription | ←ubp15 deubiquitination	
+2	eas1	SPAC18G6.13	2	ubiquitin family protein (FoldSeek), possible PF15874 family (Pfam-N), implicated in mRNA splicing or RNA surveillance	←fhl1 transcription | ←SPAC11D3.17 transcription	
+2	esl1	SPBC2F12.03c	2	EST1 family nonsense-mediated decay protein	←fhl1 transcription | ←cdc2 phosphorylation	
+2	etr1	SPAC26F1.04c	2	enoyl-[acyl-carrier protein] reductase	←pcr1 transcription | ←sre1 transcription	
+2	fet5	SPAC4D7.12c	2	predicted GTPase with a role in RNA polymerase localization	←zas1 transcription | ←ubp15 deubiquitination	
+2	fft2	SPCC1235.05c	2	histone chaperone/ATP-dependent chromatin remodeller SMARCAD1 family Fft2	←deb1 transcription | ←res1 transcription	
+2	fma2	SPBC14C8.03	2	methionine aminopeptidase Fma2	←lkh1 phosphorylation | ←ubp4 deubiquitination	
+2	frs1	SPAC23A1.12c	2	cytoplasmic phenylalanine-tRNA ligase beta subunit Frs1	←ubp15 deubiquitination | ←ubp5 deubiquitination	
+2	fub2	SPBP4G3.03	2	PI31 proteasome regulator Fub2	←SPAC3H8.08c transcription | ←SPBC16G5.17 transcription	
+2	gal1	SPBPB2B2.13	2	galactokinase Gal1	←hsf1 transcription | ←SPBC16G5.17 transcription	
+2	gal10	SPBPB2B2.12c	2	UDP-glucose 4-epimerase/aldose 1-epimerase Gal10	←hsf1 transcription | ←SPBC16G5.17 transcription	
+2	gas1	SPAC19B12.02c	2	cell wall 1,3-beta-glucanosyltransferase Gas1	←sak1 transcription | ←fkh2 transcription	
+2	gcd1	SPCC794.01c	2	glucose dehydrogenase Gcd1	←php3 transcription | ←atf1 transcription	
+2	ght6	SPCC1235.13	2	plasma membrane glucose/fructose:proton symporter Ght6	←scr1 transcription | ←SPBC56F2.05c transcription	
+2	ght8	SPCC548.06c	2	plasma membrane hexose:proton symporter, unknown specificity Ght8	←php3 transcription | ←adn3 transcription	
+2	gor1	SPACUNK4.10	2	glyoxylate reductase	←SPAC11D3.17 transcription | ←ubp9 deubiquitination	
+2	gpm1	SPAC26F1.06	2	monomeric 2,3-bisphosphoglycerate (BPG)-dependent phosphoglycerate mutase (PGAM), Gpm1	←php3 transcription | ←hsf1 transcription	
+2	gta2	SPAC343.13	2	mitochondrial glutamyl-tRNA amidotransferase beta subunit Gta2	←ace2 transcription | ←php5 transcription	
+2	gua1	SPBC2F12.14c	2	IMP dehydrogenase Gua1	←fhl1 transcription | ←sak1 transcription	
+2	hem2	SPAC1805.06c	2	porphobilinogen synthase Hem2	←ubp9 deubiquitination | ←ubp5 deubiquitination	
+2	hip1	SPBC31F10.13c	2	histone H3.3-H4 chaperone, HIR complex WD repeat subunit, hira family Hip1	←cdc2 phosphorylation | →hht3 localization	
+2	hob2	SPAC3H5.09c	2	ER-PM contact site phospholipid-binding protein Hob2	←fhl1 transcription | ←esc1 transcription	
+2	hpt1	SPAC23C11.13c	2	guanine/xanthine/hypoxanthine phosphoribosyltransferase Hpt1	←ubp9 deubiquitination | ←sre1 transcription	
+2	hry1	SPAC869.06c	2	HHE domain cation binding protein, implicated in the repair of iron-sulfur clusters damaged by oxidative and nitrosative stress	←php3 transcription | ←atf1 transcription	
+2	hsp3105	SPAC1F7.06	2	ThiJ domain protein, glyoxylase III	←cdc10 transcription | ←mmi1 binding	
+2	iec5	SPAPB1E7.14	2	Ino80 complex subunit Iec5	←dsk1 phosphorylation | ←deb1 transcription	
+2	ime4	SPAC22G7.07c	2	mRNA (N6-adenosine)-methyltransferase Ime4	←SPAC3H8.08c transcription | ←sre1 transcription	
+2	kgd1	SPBC3H7.03c	2	mitochondrial 2-oxoglutarate dehydrogenase (lipoamide) (e1 component of oxoglutarate dehydrogenase complex), Kgd1	←php3 transcription | ←moc3 transcription	
+2	kms1	SPAC3A11.05c	2	meiotic spindle pole body KASH domain protein Kms1	←pcr1 transcription | ←atf1 transcription	
+2	lnp1	SPCC1620.07c	2	lunapark Lnp1	←toe1 transcription | ←cdc2 phosphorylation	
+2	lrs1	SPAC26F1.13c	2	cytoplasmic leucine-tRNA ligase Lrs1	←fhl1 transcription | ←fkh2 transcription	
+2	lsb5	SPBC31F10.07	2	actin cortical patch component Lsb5	←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	lto1	SPCC191.08	2	CIA machinery involved in ribosome biogenesis protein Lto1	←php3 transcription | ←fep1 transcription	
+2	meu29	SPAC25H1.05	2	calcium transport factor	←SPAC3H8.08c transcription | ←mca1 transcription	
+2	mfs2	SPAC11D3.05	2	transmembrane transporter Mfs2	←php3 transcription | ←prr1 transcription	
+2	mmf2	SPAC1039.10	2	mitochondrial matrix protein, YjgF family protein Mmf2, reactive intermediate imine deaminase A homolog, NNf2, implicated in detoxification and branched amino acid biosynthesis	←klf1 transcription | ←SPAC11D3.17 transcription	
+2	mmp2	SPBC336.13c	2	mitochondrial inner membrane peptidase complex catalytic subunit 2	←cdc10 transcription | ←res1 transcription	
+2	mob2	SPCC970.04c	2	protein kinase activator Mob2	←fhl1 transcription | ←fep1 transcription	
+2	mot1	SPBC1826.01c	2	TATA-binding protein-associated transcription initiation factor Mot1	←teb1 transcription | ←cdc2 phosphorylation	
+2	mrpl31	SPCC16A11.11	2	mitochondrial ribosomal protein subunit L60	←php3 transcription | ←SPAC3F10.12c transcription	
+2	mrt4	SPBC11G11.03	2	mRNA turnover and ribosome assembly protein Mrt4	←toe1 transcription | ←sfp1 transcription	
+2	msw1	SPAC3G9.13c	2	mitochondrial tryptophan-tRNA ligase Msw1	←php3 transcription | ←mmi1 binding	
+2	mta1	SPAC16C9.02c	2	S-methyl-5-thioadenosine phosphorylase Mta1	←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	mtl2	SPAC11G7.01	2	plasma membrane-associated serine-rich cell wall sensor Mtl2	←reb1 transcription | ←cdc2 phosphorylation	
+2	mtr4	SPAC6F12.16c	2	TRAMP complex ATP-dependent RNA helicase subunit Mtr4	←dsk1 phosphorylation | ←sfp1 transcription	
+2	mug10	SPAC57A10.04	2	meiotic Rho guanine nucleotide exchange factor	←prz1 transcription | ←mmi1 binding	
+2	mug106	SPAC26F1.05	2	dubious	←php3 transcription | ←hsf1 transcription	
+2	mug133	SPAC4G9.07	2	UPF0300 family protein 2	←sre1 transcription | ←mmi1 binding	
+2	mug143	SPAC167.06c	2	Schizosaccharomyces specific protein Mug143	←pcr1 transcription | ←atf1 transcription	
+2	mug163	SPCC1620.03	2	mitochondrial protein, human C6orf136 ortholog	←deb1 transcription | ←sak1 transcription	
+2	mug45	SPBP8B7.04	2	Schizosaccharomyces specific protein, probable surface anchored protein with carbohydrate binding domains Mug45	←fhl1 transcription | ←mmi1 binding	
+2	mug8	SPAC32A11.01	2	DUF1708 (GAP) family conserved fungal protein, cell division site	←esc1 transcription | ←mmi1 binding	
+2	nat2	SPBC106.07c	2	FAM210A/B-like domain Nat2	←moc3 transcription | ←sre1 transcription	
+2	nhp2	SPAC1782.10c	2	box H/ACA snoRNP complex subunit Nhp2	←sfp1 transcription | ←zip1 transcription	
+2	nic1	SPCC1884.02	2	plasma membrane NiCoT heavy metal ion transmembrane transporter Nic1	←deb1 transcription | ←sak1 transcription	
+2	noc201	SPAC1142.04	2	Noc complex subunit Noc201	←dsk1 phosphorylation | ←sfp1 transcription	
+2	nup37	SPAC4F10.18	2	nucleoporin, WD repeat Nup37	←fhl1 transcription | ←deb1 transcription	
+2	nup97	SPCC1620.11	2	nucleoporin Nic96 homolog	←dsk1 phosphorylation | ←mca1 transcription	

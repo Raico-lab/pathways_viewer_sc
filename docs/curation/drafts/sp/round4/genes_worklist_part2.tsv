@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+2	pol1	SPAC3H5.06c	3	DNA polymerase alpha catalytic subunit	←fhl1 transcription | ←cdc10 transcription | ←res1 transcription	
+2	ppk25	SPBC32C12.03c	3	serine/threonine protein kinase Ppk25	←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+2	psc3	SPAC17H9.20	3	mitotic cohesin complex, STAG protein subunit Psc3	←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+2	pst1	SPBC12C2.10c	3	Clr6 I prime and Rpd3L histone deacetylase complex subunit Pst1	←php3 transcription | ←moc3 transcription | ←cdc2 phosphorylation	
+2	pun1	SPAC15A10.09c	3	plasma membrane anchored protein, claudin family, SUR7 subfamily, predicted membrane sensor Pun1	←sak1 transcription | ←fkh2 transcription | ←sep1 transcription	
+2	rax2	SPAC6F6.06c	3	cell polarity factor Rax2	←fhl1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	rga10	SPAC1565.02c	3	RhoGAP, with CRAL-TRIO domain Rga10	←zas1 transcription | ←sre1 transcription | ←ams2 transcription	
+2	rli1	SPBC14F5.06	3	iron-sulfur ATPase involved in ribosome biogenesis and translation Rli1	←dsk1 phosphorylation | ←sfp1 transcription | ←ubp4 deubiquitination	
+2	rna15	SPAC644.16	3	mRNA cleavage and polyadenylation specificity factor complex RNA-binding protein Rna15	←fhl1 transcription | ←deb1 transcription | ←cdc2 phosphorylation	
+2	rnf10	SPBP8B7.23	3	ubiquitin-protein ligase E3	←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+2	rpl14	SPAC1805.13	3	60S ribosomal protein L14	←fhl1 transcription | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	rpl15	SPCC576.11	3	60S ribosomal protein L15	←dsk1 phosphorylation | ←fhl1 transcription | ←sfp1 transcription	
+2	rpl1902	SPCC1682.14	3	60S ribosomal protein L19	←fhl1 transcription | ←sak1 transcription | ←fkh2 transcription	
+2	rpl2102	SPAC959.08	3	60S ribosomal protein L21	←fhl1 transcription | ←sfp1 transcription | ←ubp4 deubiquitination	
+2	rpl2401	SPAC6G9.09c	3	60S ribosomal protein L24	←fhl1 transcription | ←sfp1 transcription | ←ubp4 deubiquitination	
+2	rpl2501	SPBC106.18	3	60S ribosomal protein L25	←fhl1 transcription | ←sfp1 transcription | ←zip1 transcription	
+2	rpl26	SPBC29B5.03c	3	60S ribosomal protein L26	←fhl1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination	
+2	rpl31	SPAC890.08	3	60S ribosomal protein L31	←fhl1 transcription | ←sfp1 transcription | ←deb1 transcription	
+2	rpl3401	SPAC23A1.08c	3	60S ribosomal protein L34	←lkh1 phosphorylation | ←fhl1 transcription | ←ubp4 deubiquitination	
+2	rpl3601	SPCC970.05	3	60S ribosomal protein L36	←fhl1 transcription | ←fep1 transcription | ←ubp4 deubiquitination	
+2	rpl3801	SPBC577.02	3	60S ribosomal protein L38	←fhl1 transcription | ←sfp1 transcription | ←ubp15 deubiquitination	
+2	rpl39	SPCC663.04	3	60S ribosomal protein L39	←fhl1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	rpl8	SPBC29A3.04	3	60S ribosomal protein L7a/L8	←dsk1 phosphorylation | ←fhl1 transcription | ←fep1 transcription	
+2	rpn1301	SPBC342.04	3	19S proteasome regulatory subunit Rpn13a	←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+2	rpp102	SPBC3B9.13c	3	ribosomal protein P1 Rpp102	←fhl1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	rps1001	SPAC31G5.17c	3	40S ribosomal protein S10	←fhl1 transcription | ←ubp9 deubiquitination | ←ubp15 deubiquitination	
+2	rps1002	SPBP22H7.08	3	40S ribosomal protein S10	←dsk1 phosphorylation | ←fhl1 transcription | ←sfp1 transcription	
+2	rps1102	SPAC144.11	3	40S ribosomal protein S11	←fhl1 transcription | ←sfp1 transcription | ←zas1 transcription	
+2	rps13	SPAC6F6.07c	3	40S ribosomal protein S13	←fhl1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	rps1502	SPAC1071.07c	3	40S ribosomal protein S15	←fhl1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination	
+2	rps2501	SPBC3D6.15	3	40S ribosomal protein S25	←fhl1 transcription | ←sfp1 transcription | ←deb1 transcription	
+2	rps2502	SPAC694.05c	3	40S ribosomal protein S25	←fhl1 transcription | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+2	rps2801	SPAC25G10.06	3	40S ribosomal protein S28	←fhl1 transcription | ←deb1 transcription | ←fep1 transcription	
+2	rps3001	SPAC19B12.04	3	40S ribosomal protein S30	←fhl1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	rpt4	SPCC1682.16	3	19S proteasome base subcomplex ATPase subunit Rpt4	←ubp4 deubiquitination | ←ubp15 deubiquitination | ←ubp5 deubiquitination	
+2	sce3	SPBC18H10.04c	3	translation initiation factor	←dsk1 phosphorylation | ←lkh1 phosphorylation | ←cdc2 phosphorylation	
+2	sdh2	SPAC140.01	3	succinate dehydrogenase (ubiquinone) iron-sulfur protein subunit	←php3 transcription | ←sdh4 binding | ←sdh3 binding	
+2	sib3	SPBC17G9.06c	3	siderophore-iron biosynthesis protein Sib3	←fhl1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination	
+2	sks2	SPBC1709.05	3	heat shock protein, Hsp70 family, ribosome associated Sks2	←fhl1 transcription | ←fkh2 transcription | ←atf1 transcription	
+2	smp4	SPCPB16A4.07	3	Stm1/Oga1 family protein Smp4	←pcr1 transcription | ←atf1 transcription | ←adn3 transcription	
+2	srp40	SPBC1711.05	3	nucleocytoplasmic transport chaperone Srp40	←cdc2 phosphorylation | ←ubp9 deubiquitination | ←ubp4 deubiquitination	
+2	tam11	SPBC17D1.17	3	Schizosaccharomyces specific microprotein Tam11	←pcr1 transcription | ←fep1 transcription | ←sak1 transcription	
+2	thi9	SPAC9.10	3	plasma membrane thiamine/proton high affinity transmembrane transporter Thi9	←deb1 transcription | ←atf1 transcription | ←thi5 transcription	
+2	tif5	SPAC2F7.05c	3	translation initiation factor eIF5, Tif5	←sfp1 transcription | ←SPAC3F10.12c transcription | ←ubp9 deubiquitination	
+2	tna1	SPAC1002.16c	3	plasma membrane carboxylic acid transmembrane transporter Tna1	←toe1 transcription | ←ntu1 transcription | ←ntu2 transcription	
+2	tom22	SPAC17H9.16	3	mitochondrial TOM complex subunit Tom22	←zas1 transcription [29735745] | ←ubp4 deubiquitination | ←ams2 transcription	
+2	tra2	SPAC1F5.11c	3	NuA4 complex phosphatidylinositol pseudokinase complex subunit Tra2	←hsp90 other | ←tti2 binding | ←tti1 binding	
+2	trp1	SPBC1539.09c	3	phosphoribosylanthranilate isomerase/indole-3-glycerol-phosphate synthase/unknown aminotransferase, multifunctional enzyme Trp1	←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+2	trs23	SPBC3B9.12	3	TRAPP I, II, and III complex subunit Trs23	←fhl1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	uaf2	SPAP8A3.06	3	U2 small nuclear RNA auxiliary factor small subunit, U2AF-23	←deb1 transcription | ←sak1 transcription | ←prr1 transcription	
+2	ubi3	SPAC6G10.11c	3	ribosomal-ubiquitin fusion protein Ubi3	←fhl1 transcription | ←sak1 transcription | ←gsf1 transcription	
+2	ubi5	SPAC589.10c	3	ribosomal-ubiquitin fusion protein Ubi5	←fhl1 transcription | ←toe1 transcription | ←sfp1 transcription	
+2	utp8	SPAC1565.05	3	small subunit processome, t-UTP complex subunit Utp8	←dsk1 phosphorylation | ←sfp1 transcription | ←ste11 transcription	
+2	vma4	SPAC11E3.07	3	V-type ATPase V1 subunit E	←ubp4 deubiquitination | ←cdc10 transcription | ←ubp5 deubiquitination	
+2	wdr8	SPBC32H8.09	3	mitosis-specific spindle pole body WD repeat protein Wdr8	←sak1 transcription | ←fkh2 transcription | ←sep1 transcription	
+2	yhb1	SPAC869.02c	3	nitric oxide dioxygenase Yhb1	←toe2 transcription | ←rst2 transcription | ←prr1 transcription	
+2	SPAC10F6.14c	SPAC10F6.14c	2	mitochondrial ABC1 kinase-like protein, human ADCK5 ortholog, unknown role, possible chaperone for ubiquinone biosynthesis	←fhl1 transcription | ←SPAC11D3.17 transcription	
+2	SPAC10F6.15	SPAC10F6.15	2	UPF0300 family protein 1	←fhl1 transcription | ←SPAC11D3.17 transcription	
+2	SPAC11D3.04c	SPAC11D3.04c	2	polyketide cyclase SnoaL-like domain protein	←php3 transcription | ←prr1 transcription	
+2	SPAC11D3.18c	SPAC11D3.18c	2	plasma membrane carboxylic acid transmembrane transporter	←SPAC11D3.17 transcription | ←fep1 transcription	
+2	SPAC13G7.09c	SPAC13G7.09c	2	conserved fungal nucleolar protein, implicated in rDNA metabolism or ribosome biogenesis	←toe1 transcription | ←zas1 transcription	
+2	SPAC14C4.04	SPAC14C4.04	2	ThiJ domain protein	←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	SPAC1565.03	SPAC1565.03	2	Schizosaccharomyces specific protein	←zas1 transcription | ←ams2 transcription	
+2	SPAC1705.02	SPAC1705.02	2	SERF family protein, DUF, human 4F5S homolog, implicated in mRNA splicing	←atf1 transcription | ←mmi1 binding	
+2	SPAC17C9.11c	SPAC17C9.11c	2	zf-C2H2 type zinc finger protein/UBA domain protein	←fep1 transcription | ←gsf1 transcription	
+2	SPAC22E12.02	SPAC22E12.02	2	splicing factor, WW domain -binding Rbm42	←deb1 transcription | ←sre1 transcription	
+2	SPAC23H4.05c	SPAC23H4.05c	2	Schizosaccharomyces pombe specific protein	←zas1 transcription | ←ams2 transcription	

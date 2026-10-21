@@ -1,0 +1,68 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
+1	rpl1201	SPCC16C4.13c	3	60S ribosomal protein L12.1/L12A, ribophagy receptor	←set11 methylation [18195021] | ←fhl1 transcription | ←ubp15 deubiquitination	
+1	sre2	SPBC354.05c	3	DNA-binding transcription factor, membrane-tethered Sre2	←dsc1 ubiquitination [21504829] | ←rbd2 proteolysis [27655872] | ←ubp9 deubiquitination	
+1	cki1	SPBC1347.06c	2	serine/threonine protein kinase (CK1 family) Cki1	→dss1 phosphorylation [37463013] | →its3 phosphorylation [9873063]	
+1	mde5	SPAC25H1.09	2	glycosyl hydrolase family 13, meiosis specific, Mde5	←mei4 transcription [10747048] | ←lkh1 phosphorylation	
+1	rbd1	SPBC13E7.11	2	mitochondrial rhomboid family peptidase Rbd1	→msp1 proteolysis [20621843] | ←zas1 transcription	
+1	tif225	SPAC8C9.15c	2	translation initiation factor eIF2B epsilon subunit	←tif211 inhibition [31048492] | →tif211 activation [27627185]	
+1	apc11	SPAC343.03	1	anaphase-promoting complex ubiquitin -protein ligase E3 subunit Apc11	→cut2 ubiquitination [10651900]	
+1	cbp1	SPBC1105.04c	1	CENP-B homolog Cbp1, domesticated transposable element	→mat1-Mc binding [22042869]	
+1	mde7	SPCC320.07c	1	RNA-binding protein Mde7	←mei4 transcription [10747048]	
+1	mis13	SPBC409.09c	1	MIS12/MIND complex Mis13/Dsn1	←ark1 phosphorylation [29180432]	ark1→mis13 phosphorylation（flag）
+1	mug105	SPAC25H1.04	1	K48-linkage specific deubiquitinase, implicated in DNA damage response	→ubi4 deubiquitination [29476094]	
+1	tif222	SPAC343.14c	1	translation initiation factor eIF2B beta subunit	←tif211 inhibition [31048492]	
+1	tif223	SPAC4D7.09	1	translation initiation factor eIF2B gamma subunit	←tif211 inhibition [31048492]	
+1	tif224	SPAC21E11.06	1	translation initiation factor eIF2B delta subunit	←tif211 inhibition [31048492]	
+2	rpl1901	SPBC56F2.02	6	60S ribosomal protein L19	←fhl1 transcription | ←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp15 deubiquitination	
+2	SPCC191.10	SPCC191.10	3	Schizosaccharomyces pombe specific protein	←scr1 transcription | ←atf1 transcription | ←adn3 transcription	
+2	SPCC70.08c	SPCC70.08c	3	methyltransferase	←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+2	SPCC70.10	SPCC70.10	3	Schizosaccharomyces specific protein	←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+2	SPCC757.11c	SPCC757.11c	3	transmembrane transporter, copper binding motif	←fep1 transcription | ←prr1 transcription | ←adn2 transcription	
+2	SPCPB1C11.02	SPCPB1C11.02	3	plasma membrane amino acid transmembrane transporter	←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+2	ani1	SPBC1347.02	3	nucleophosmin-like histone chaperone/CENP-A amino terminus domain (NTD) isomerase Ani1/Fkbp39	←cdc2 phosphorylation | ←cdc10 transcription | ←res1 transcription	
+2	asp1	SPCC1672.06c	3	diphosphoinositol pentakisphosphate kinase/IP8 pyrophosphatase	←lkh1 phosphorylation | ←toe1 transcription | ←deb1 transcription	
+2	bet1	SPAC23C4.13	3	v-SNARE Bet1	←sak1 transcription | ←fkh2 transcription | ←sre1 transcription	
+2	cbl1	SPCC11E10.01	3	cysteine-S-conjugate beta-lyase Cbl1	←ubp4 deubiquitination | ←ubp5 deubiquitination | ←mmi1 binding	
+2	cdc17	SPAC20G8.01	3	ATP-dependent DNA replication ligase Cdc17	←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+2	clc1	SPBC9B6.08	3	clathrin light chain Clc1	←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+2	cmt2	SPBPB21E7.04c	3	O-methyltransferase, human COMT catechol homolog 2	←prr1 transcription | ←SPBC16G5.17 transcription | ←ubp5 deubiquitination	
+2	cog4	SPCC338.13	3	Golgi transport complex subunit Cog4	←fep1 transcription | ←sak1 transcription | ←gsf1 transcription	
+2	csr101	SPAC589.09	3	sec14 cytosolic factor family, phospholipid-intermembrane transfer protein Csr1	←toe1 transcription | ←sre1 transcription | ←ste11 transcription	
+2	ctf1	SPBC3B9.11c	3	mRNA cleavage and polyadenylation specificity factor complex RNA-binding subunit Ctf1	←fhl1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	dbp10	SPAC31A2.07c	3	ATP-dependent RNA helicase Dbp10	←dsk1 phosphorylation | ←lkh1 phosphorylation | ←cdc2 phosphorylation	
+2	dbp2	SPBP8B7.16c	3	ATP-dependent RNA helicase Dbp2	←sfp1 transcription | ←thi5 transcription | ←mmi1 binding	
+2	dcr2	SPCC1020.05	3	serine/threonine protein phosphatase Dcr2	←deb1 transcription | ←gsf1 transcription | ←prt1 transcription	
+2	dea3	SPBC1683.02	3	adenine deaminase Dea3	←pcr1 transcription | ←fep1 transcription | ←atf1 transcription	
+2	dps1	SPBPJ4664.01	3	decaprenyl diphosphate synthase subunit Dps1/Coq1	←pcr1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	dus2	SPBC1709.06	3	tRNA/mRNA dihydrouridine synthase Dus2	←fhl1 transcription | ←fkh2 transcription | ←atf1 transcription	
+2	efm2	SPCC338.11c	3	translation elongation factor EF2/EF3 lysine methyltransferase Efm2/Rgg1	←fep1 transcription | ←sak1 transcription | ←gsf1 transcription	
+2	egt2	SPBC660.12c	3	hercynylcysteine sulfoxide lyase activity (ergothioneine-forming) Egt2	←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+2	elp5	SPBC18E5.05c	3	elongator complex subunit Elp5	←fhl1 transcription | ←fep1 transcription | ←gsf1 transcription	
+2	erg31	SPAC1687.16c	3	C-5 sterol desaturase Erg31	←zas1 transcription | ←sre1 transcription | ←ams2 transcription	
+2	fum1	SPCC18.18c	3	fumarate hydratase Fum1	←sst2 deubiquitination | ←ubp9 deubiquitination | ←ubp5 deubiquitination	
+2	gst3	SPAC688.04c	3	glutathione S-transferase Gst3	←ubp9 deubiquitination | ←ubp4 deubiquitination | ←ubp5 deubiquitination	
+2	his7	SPBC29A3.02c	3	phosphoribosyl-AMP cyclohydrolase/phosphoribosyl- ATP pyrophosphohydrolase His7	←deb1 transcription | ←ubp9 deubiquitination | ←ubp4 deubiquitination	
+2	imp4	SPAC19A8.07c	3	U3 snoRNP-associated protein Imp4	←sfp1 transcription | ←deb1 transcription | ←prr1 transcription	
+2	imt2	SPCC4F11.04c	3	mannosyltransferase Imt2	←prr1 transcription | ←sre1 transcription | ←pho7 transcription	
+2	klp8	SPAC144.14	3	kinesin-like protein Klp8	←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+2	ldh1	SPAC186.08c	3	L-lactate dehydrogenase Ldh1	←toe2 transcription | ←SPBC16G5.17 transcription | ←sre1 transcription	
+2	leu2	SPAC9E9.03	3	3-isopropylmalate dehydratase Leu2	←fil1 transcription [29432178] | ←php3 transcription | ←prr1 transcription	
+2	lsc2	SPCC1620.08	3	succinate-CoA ligase beta subunit Lsc2	←deb1 transcription | ←fep1 transcription | ←atf1 transcription	
+2	ltv1	SPAC3F10.17	3	ribosome biogenesis protein Ltv1	←fhl1 transcription | ←sfp1 transcription | ←sak1 transcription	
+2	mba1	SPAC13G7.11	3	mitochondrial membrane-associated mt-ribosome receptor Mba1	←toe1 transcription | ←zas1 transcription | ←mmi1 binding	
+2	mde6	SPAC15A10.10	3	GID complex subunit	←sak1 transcription | ←fkh2 transcription | ←sep1 transcription	
+2	mpd2	SPAC4F10.13c	3	GYF domain protein	←fhl1 transcription | ←zas1 transcription | ←cdc2 phosphorylation	
+2	mrm1	SPBC1347.13c	3	mitochondrial rRNA ribose methyltransferase Mrm1	←fhl1 transcription | ←rst2 transcription | ←atf1 transcription	
+2	mrpl24	SPBC14C8.10	3	mitochondrial ribosomal protein subunit L28	←res2 transcription | ←cdc10 transcription | ←res1 transcription	
+2	mub1	SPBC31F10.10c	3	armadillo-type fold protein, zf-MYND type zinc finger protein, Mub1-Rad6-Ubr2 ubiquitin ligase complex Mub1	←toe1 transcription | ←php3 transcription | ←loz1 transcription	
+2	mud1	SPAC56F8.08	3	UBA domain protein Mud1	←ubp4 deubiquitination | ←ubp15 deubiquitination | ←ubp5 deubiquitination	
+2	mug108	SPAC29A4.12c	3	Schizosaccharomyces specific protein Mug108	←pcr1 transcription | ←loz1 transcription | ←adn3 transcription	
+2	mug116	SPAC5D6.10c	3	dubious	←adn2 transcription | ←pho7 transcription | ←prt1 transcription	
+2	mug146	SPCC1235.12c	3	Schizosaccharomyces specific protein Mug46	←php3 transcription | ←scr1 transcription | ←SPBC56F2.05c transcription	
+2	mug35	SPAC22H12.01c	3	Schizosaccharomyces specific protein Mug35	←dsk1 phosphorylation | ←hsf1 transcription | ←prr1 transcription	
+2	mvp1	SPAC3A11.06	3	sorting nexin Mvp1	←pcr1 transcription | ←cdc2 phosphorylation | ←atf1 transcription	
+2	new25	SPCC330.21	3	Schizosaccharomyces specific SAP domain containing protein	←fhl1 transcription | ←pcr1 transcription | ←fep1 transcription	
+2	ntr1	SPAC1486.03c	3	RNA-binding splicing factor Ntr1	←deb1 transcription | ←pcr1 transcription | ←atf1 transcription	
+2	oca8	SPCC16A11.10c	3	cytochrome b5	←php3 transcription | ←SPAC3F10.12c transcription | ←sre1 transcription	
+2	oga1	SPBC16A3.08c	3	ribosome preservation factor, Stm1 homolog Oga1	←dsk1 phosphorylation | ←lkh1 phosphorylation | ←fhl1 transcription	
+2	omh5	SPBC32H8.08c	3	alpha-1,2-mannosyltransferase Omh5	←sak1 transcription | ←fkh2 transcription | ←sep1 transcription	
