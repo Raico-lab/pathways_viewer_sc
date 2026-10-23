@@ -2451,6 +2451,18 @@
    ]
   },
   {
+   "pmid": "22160596",
+   "cite": "Cherkasova et al. 2012 Mol Biol Cell",
+   "title": "Altered nuclear tRNA metabolism in La-deleted Schizosaccharomyces pombe is accompanied by a nutritional stress response involving Atf1p and Pcr1p that is suppressible by Xpo-t/Los1p",
+   "url": "https://doi.org/10.1091/mbc.E11-08-0732",
+   "first": "Cherkasova",
+   "year": "2012",
+   "authors": "Cherkasova V, Maury LL, Bacikova D, Pridham K, Bähler J, Maraia RJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "29199950",
    "cite": "Chia et al. 2017 Elife",
    "title": "Ragulator and GATOR1 complexes promote fission yeast growth by attenuating TOR complex 1 through Rag GTPases",
@@ -4058,6 +4070,18 @@
    "first": "Fagerström-Billai",
    "year": "2005",
    "authors": "Fagerström-Billai F, Wright AP",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "17101775",
+   "cite": "Fagerström-Billai et al. 2007 Mol Cell Biol",
+   "title": "Individual subunits of the Ssn6-Tup11/12 corepressor are selectively required for repression of different target genes",
+   "url": "https://doi.org/10.1128/MCB.01674-06",
+   "first": "Fagerström-Billai",
+   "year": "2007",
+   "authors": "Fagerström-Billai F, Durand-Dubief M, Ekwall K, Wright AP",
    "used": [
     "literature"
    ]
@@ -6150,6 +6174,18 @@
    ]
   },
   {
+   "pmid": "2537310",
+   "cite": "Hirano et al. 1989 J Cell Biol",
+   "title": "Essential roles of the RNA polymerase I largest subunit and DNA topoisomerases in the formation of fission yeast nucleolus",
+   "url": "https://doi.org/10.1083/jcb.108.2.243",
+   "first": "Hirano",
+   "year": "1989",
+   "authors": "Hirano T, Konoha G, Toda T, Yanagida M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "36799444",
    "cite": "Hirano et al. 2023 J Biochem",
    "title": "Inner nuclear membrane proteins Lem2 and Bqt4 interact with different lipid synthesis enzymes in fission yeast",
@@ -7968,6 +8004,18 @@
    "used": [
     "literature",
     "expression"
+   ]
+  },
+  {
+   "pmid": "22895252",
+   "cite": "Kawakami et al. 2012 Genes Dev",
+   "title": "A novel RNAi protein, Dsh1, assembles RNAi machinery on chromatin to amplify heterochromatic siRNA",
+   "url": "https://doi.org/10.1101/gad.190272.112",
+   "first": "Kawakami",
+   "year": "2012",
+   "authors": "Kawakami K, Hayashi A, Nakayama J, Murakami Y",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -14813,6 +14861,18 @@
    ]
   },
   {
+   "pmid": "37805140",
+   "cite": "Porat et al. 2023 J Biol Chem",
+   "title": "Crosstalk between the tRNA methyltransferase Trm1 and RNA chaperone La influences eukaryotic tRNA maturation",
+   "url": "https://doi.org/10.1016/j.jbc.2023.105326",
+   "first": "Porat",
+   "year": "2023",
+   "authors": "Porat J, Vakiloroayaei A, Remnant BM, Talebi M, Cargill T, Bayfield MA",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "19915076",
    "cite": "Pouliot et al. 2010 Eukaryot Cell",
    "title": "abc3+ encodes an iron-regulated vacuolar ABC-type transporter in Schizosaccharomyces pombe",
@@ -18857,6 +18917,18 @@
    ]
   },
   {
+   "pmid": "11694582",
+   "cite": "Troxell et al. 2001 Mol Biol Cell",
+   "title": "pkl1(+)and klp2(+): Two kinesins of the Kar3 subfamily in fission yeast perform different functions in both mitosis and meiosis",
+   "url": "https://doi.org/10.1091/mbc.12.11.3476",
+   "first": "Troxell",
+   "year": "2001",
+   "authors": "Troxell CL, Sweezy MA, West RR, Reed KD, Carson BD, Pidoux AL, Cande WZ, McIntosh JR",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "10082789",
    "cite": "Trézéguet et al. 1999 Biochim Biophys Acta",
    "title": "Expression of the ADP/ATP carrier encoding genes in aerobic yeasts; phenotype of an ADP/ATP carrier deletion mutant of Schizosaccharomyces pombe",
@@ -21309,6 +21381,18 @@
    "first": "Yukawa",
    "year": "2018",
    "authors": "Yukawa M, Yamada Y, Yamauchi T, Toda T",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "30463883",
+   "cite": "Yukawa et al. 2019 G3 (Bethesda)",
+   "title": "Suppressor Analysis Uncovers That MAPs and Microtubule Dynamics Balance with the Cut7/Kinesin-5 Motor for Mitotic Spindle Assembly in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1534/g3.118.200896",
+   "first": "Yukawa",
+   "year": "2019",
+   "authors": "Yukawa M, Yamada Y, Toda T",
    "used": [
     "literature"
    ]

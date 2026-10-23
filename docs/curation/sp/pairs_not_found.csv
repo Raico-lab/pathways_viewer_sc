@@ -6429,3 +6429,34 @@ tps1,tps2,TPS1,TPS2,2026-10-24,12748054;18547390,事前検索の 2 本は Zygosa
 trr1,hsf1,TRR1,HSF1,2026-10-24,10348908,10348908 は Prr1 が trr1+ などの転写に要るという論文で、Hsf1 は出てこない
 trr1,prr1,TRR1,HSF1,2026-10-24,10348908;11129048;22344694,要旨は Prr1 が trr1+ の転写に要る向きだけを書く（逆向き prr1→trr1 は verified_sp_round1 にある）。Trr1 が Prr1 を抑えるとは書かない
 rrp1,top2,ULS1,TOP2,2026-10-24,31932509,否定: 31932509 は Rrp1 ではなく Rrp2 がテロメアで働き、それは Rrp2 と Top2 の相互作用を反映すると書く（Top2 との関係は Rrp2 のもの）。(rrp1 OR rrp2) AND (top2 OR topoisomerase)
+spn6,spn1,CDC12,CDC3,2026-10-24,20123972,要旨では胞子形成のセプチンは Spn2・Spn5・Spn6・Spn7 で、栄養増殖の複合体の中核サブユニット（Spn1 を含む）を含まないと書く。Spn6 と Spn1 の結合は書かれていない
+hsk1,spo6,CDC7,DBF4,2026-10-24,11739743,要旨では Hsk1 の相手は Dfp1、Spo6 は Spo4 の調節サブユニットで、2 つの Cdc7 型キナーゼ複合体は別々に書かれる。Hsk1 と Spo6 の結合は書かれていない
+spo4,dfp1,CDC7,DBF4,2026-10-24,11739743,要旨では Spo4 の相手は Spo6、Dfp1 は Hsk1 の調節サブユニットとして書かれる。Spo4 と Dfp1 の結合は書かれていない
+erd101,bip1,ERD1,KAR2,2026-10-24,33536395,検索: erd1 AND bip1 で 0 件、erd1 で 33536395。BiP の細胞表面への誤送を示したのは Erd1 相同体 Gmn2（遺伝子 erd1、SPAC227.01c）で、erd101（SPAC1D4.05c）は出てこない
+man1,vps4,HEH2,VPS4,2026-10-24,28242692;32109380,検索: man1/lem2 AND vps4。vps4 欠失の核の異常を抑えるのは lem2・cmp7 の変異（28242692）、32109380 は S. japonicus の Lem2-Nur1 と ESCRT-III/Vps4。Man1 と Vps4 の関係は書かれていない
+hip1,hhf1,HIR1,HHF1,2026-10-24,17452352;15121850,17452352 で Hip1・Slm9 が抑えると書くのは hht2-hhf2 の基礎転写だけ（hip1-hhf2 は既にある）。15121850 は hip1 欠失で core histone genes が S 期外に脱抑制されると総称で書くだけで、hhf1 は名指しされない。本文は PMC になく読めない
+hip1,hhf3,HIR1,HHF1,2026-10-24,17452352;15121850,17452352 で Hip1・Slm9 が抑えると書くのは hht2-hhf2 の基礎転写だけ。15121850 は core histone genes の総称で書くだけで hhf3 は名指しされない。本文は読めない
+hip1,hhf1,HIR1,HHF2,2026-10-24,17452352;15121850,17452352 で Hip1・Slm9 が抑えると書くのは hht2-hhf2 の基礎転写だけ（hip1-hhf2 は既にある）。15121850 は hip1 欠失で core histone genes が S 期外に脱抑制されると総称で書くだけで、hhf1 は名指しされない。本文は PMC になく読めない
+hip1,hhf3,HIR1,HHF2,2026-10-24,17452352;15121850,17452352 で Hip1・Slm9 が抑えると書くのは hht2-hhf2 の基礎転写だけ。15121850 は core histone genes の総称で書くだけで hhf3 は名指しされない。本文は読めない
+hip1,hht1,HIR1,HHT1,2026-10-24,17452352;15121850;18077559;33511417;21559379,17452352 で Hip1・Slm9 が抑えると書くのは hht2-hhf2 の基礎転写だけ（hip1-hht2 は既にある）。15121850 は core histone genes の総称。18077559 は CENP-A の G2 期の取り込みを Hip1 が抑える話、33511417・21559379 は HIRA の遺伝子抑制一般で hht1 は出てこない
+hip1,hht3,HIR1,HHT1,2026-10-24,17452352;15121850;18334479,17452352 で Hip1 が抑えると書くのは hht2-hhf2 だけ。15121850 は core histone genes の総称。18334479 は Asf1 と Hip1 B 領域の結晶構造で hht3 の転写は書かれていない
+hip1,hht1,HIR1,HHT2,2026-10-24,17452352;15121850;18077559;33511417;21559379,17452352 で Hip1・Slm9 が抑えると書くのは hht2-hhf2 の基礎転写だけ（hip1-hht2 は既にある）。15121850 は core histone genes の総称。18077559 は CENP-A の G2 期の取り込みを Hip1 が抑える話、33511417・21559379 は HIRA の遺伝子抑制一般で hht1 は出てこない
+hip1,hht3,HIR1,HHT2,2026-10-24,17452352;15121850;18334479,17452352 で Hip1 が抑えると書くのは hht2-hhf2 だけ。15121850 は core histone genes の総称。18334479 は Asf1 と Hip1 B 領域の結晶構造で hht3 の転写は書かれていない
+meu14,sle1,LSP1,SEG1,2026-10-24,12759375;22869600;24434583,検索: meu14 AND sle1 で 0 件、meu14 単独と sle1 AND eisosome。Meu14 は前胞子膜の縁に局在する減数分裂のタンパク質として書かれ、Sle1（Seg1）との関係は書かれていない
+pil2,sle1,LSP1,SEG1,2026-10-24,22869600;24434583,検索: pil2 AND sle1・pil2 AND eisosome で 0 件。sle1 の論文（24434583 は Pil1-Sle1-Syj1-Tax4 の経路）に Pil2 は出てこない
+nap2,pht1,NAP1,HTZ1,2026-10-24,,検索: nap2 AND pht1、nap2 単独、pht1 AND (nap1 OR nap2 OR chaperone)、H2A.Z AND (nap1 OR nap2) で分裂酵母の論文なし（19911051 は Msc1 と H2A.Z で Nap は出てこない）
+ypa2,ppa1,RRD2,PPH21,2026-10-24,22267499,検索: ypa2 AND ppa1 で 0 件、ypa1 OR ypa2 で 22267499。要旨は Ypa2 を主要な PP2A 活性化因子とし、触媒サブユニットとして ppa2 を挙げる。ppa1 は出てこない。本文は取得できなかった
+ypa2,ppa1,RRD2,PPH22,2026-10-24,22267499,検索: ypa2 AND ppa1 で 0 件、ypa1 OR ypa2 で 22267499。要旨は Ypa2 を主要な PP2A 活性化因子とし、触媒サブユニットとして ppa2 を挙げる。ppa1 は出てこない。本文は取得できなかった
+wsc1,rho5,SLG1,RHO1,2026-10-24,23907979;16524899;16146630,検索: wsc1 AND rho5 で 0 件。23907979 では Wsc1 は Rho1 を活性化すると書くが Rho5 は出てこない。Rho5 の論文（16524899・16146630）に Wsc1 は出てこない
+mik1,dnt1,SWE1,NET1,2026-10-24,24006256,検索: mik1 AND dnt1 で 0 件、dnt1 AND (wee1 OR mik1 OR cdc2) で 24006256。Dnt1 が下げるのは Wee1 で、Mik1 は出てこない
+tnr3,SPBC21H7.03c,THI80,PHO3,2026-10-24,1551569,検索: SPBC21H7.03c で 0 件。1551569 で tnr3 変異体が構成的に発現すると書くのは pho4 と nmt1 で、SPBC21H7.03c（イノシトールポリリン酸ホスファターゼ）は出てこない
+tor1,aat1,TOR2,TAT2,2026-10-24,26447710;35121625,26447710 では Aat1 の液胞への移行を起こすのは Tor2 の阻害で、tor1 欠失を調べたのは Agp3 だけ。35121625 では TORC2 が Pub1 を抑えて窒素ストレス下の Aat1 の細胞膜局在を支えるが、TORC2 の阻害は Torin1 と ste20 欠失で示し、本文でも Tor1 と Aat1 を直接結ぶ実験は書かれていない
+nda2,mal3,TUB1,BIM1,2026-10-24,16394105,検索: nda2 AND (mal3 OR EB1) で 0 件、mal3 AND tubulin AND binding。16394105 は α チューブリン Atb2 の変異と Mal3 の局在で、Nda2 は出てこない
+gpp74,omh2,VPS74,KRE2,2026-10-24,32918581,検索: gpp74 で 32918581、omh2 OR omh3 で 0 件。gpp74 欠失で液胞へ誤送されるのは Och1・Mnn9・Omh1 で、Omh2 は出てこない。本文は PMC にない
+gpp74,omh3,VPS74,KRE2,2026-10-24,32918581,検索: gpp74 で 32918581、omh2 OR omh3 で 0 件。gpp74 欠失で液胞へ誤送されるのは Och1・Mnn9・Omh1 で、Omh3 は出てこない。本文は PMC にない
+gpp74,omh2,VPS74,KTR3,2026-10-24,32918581,検索: gpp74 で 32918581、omh2 OR omh3 で 0 件。gpp74 欠失で液胞へ誤送されるのは Och1・Mnn9・Omh1 で、Omh2 は出てこない。本文は PMC にない
+gpp74,omh3,VPS74,KTR3,2026-10-24,32918581,検索: gpp74 で 32918581、omh2 OR omh3 で 0 件。gpp74 欠失で液胞へ誤送されるのは Och1・Mnn9・Omh1 で、Omh3 は出てこない。本文は PMC にない
+wsc1,rho5,WSC2,RHO1,2026-10-24,23907979;16524899;16146630,検索: wsc1 AND rho5 で 0 件。23907979 では Wsc1 は Rho1 を活性化すると書くが Rho5 は出てこない。Rho5 の論文（16524899・16146630）に Wsc1 は出てこない
+wsc1,rho5,WSC3,RHO1,2026-10-24,23907979;16524899;16146630,検索: wsc1 AND rho5 で 0 件。23907979 では Wsc1 は Rho1 を活性化すると書くが Rho5 は出てこない。Rho5 の論文（16524899・16146630）に Wsc1 は出てこない
+ypt71,vps1,YPT7,VPS1,2026-10-24,19453973;19643199,検索: ypt71 AND vps1 で 0 件。19643199 で Vps1 による液胞の管状化に要るのは Ypt7 で、Ypt71 は出てこない。19453973 の Ypt71 の論文に Vps1 は出てこない
+abo2,spt16,YTA7,SPT16,2026-10-24,39676666,検索: abo2 AND spt16・abo2 単独で 0 件。39676666 で FACT の Spt16 と直接結合するのは Abo1 で、Abo2 は出てこない

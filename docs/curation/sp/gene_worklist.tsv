@@ -1,19 +1,2 @@
 区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組
-1	sre2	SPBC354.05c	3	DNA-binding transcription factor, membrane-tethered Sre2	←dsc1 ubiquitination [21504829] | ←rbd2 proteolysis [27655872] | ←ubp9 deubiquitination	
-1	apc11	SPAC343.03	1	anaphase-promoting complex ubiquitin -protein ligase E3 subunit Apc11	→cut2 ubiquitination [10651900]	
-1	mug105	SPAC25H1.04	1	K48-linkage specific deubiquitinase, implicated in DNA damage response	→ubi4 deubiquitination [29476094]	
-2	apc5	SPAC959.09c	1	anaphase-promoting complex platform subcomplex scaffold TPR subunit Apc5	←dsk1 phosphorylation	
 2	arc3	SPBC1778.08c	1	ARP2/3 actin-organizing complex subunit Arc21	←grt1 transcription	
-2	dcn1	SPBC839.03c	1	neddylation protein Dcn1	←fhl1 transcription	
-2	nuc1	SPBC4C3.05c	1	DNA-directed RNA polymerase I complex large subunit Nuc1	←ubp5 deubiquitination	
-2	nup107	SPBC428.01c	1	nucleoporin Nup107	←esc1 transcription	nup107→nup120 binding（flag） | nup107→nup85 binding（flag）
-3	apc13	SPBC28E12.01c	0	anaphase-promoting complex TPR lobe accessory factor Apc13		
-3	cox1101	SPAC1420.04c	0	cytochrome c oxidase copper chaperone Cox1101/ mitochondrial ribosome assembly protein Rsm22 fusion protein		
-3	crp79	SPAC1610.03c	0	poly(A) binding protein Crp79		
-3	dsc3	SPAC20H4.02	0	Golgi Dsc E3 ligase complex subunit Dsc3		
-3	dsh1	SPBC582.04c	0	RNAi protein, Dsh1		
-3	los1	SPBP8B7.09c	0	karyopherin/importin-beta family nuclear import receptor Los1		
-3	mas1	SPBP23A10.15c	0	mitochondrial processing peptidase (MPP) complex beta subunit Mas1		
-3	sen1	SPAC6G9.10c	0	ATP-dependent 5' to 3' DNA/RNA helicase Sen1		
-3	trm1	SPBC25D12.05	0	mitochondrial tRNA (guanine-N2-)-methyltransferase Trm1.1 OR nuclear and mitochondrial tRNA (guanine-N2-)-methyltransferase Trm1.2		
-3	ypa1	SPAC4F10.04	0	serine/threonine protein phosphatase PP2A regulatory subunit, PTPA family Ypa1		
