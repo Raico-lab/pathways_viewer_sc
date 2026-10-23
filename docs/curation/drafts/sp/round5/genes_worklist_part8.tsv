@@ -1,0 +1,73 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組	paper_count	paper_pmids
+3	cut7	SPAC25G10.07c	0	kinesin-5 family plus-end directed microtubule motor, bimC subfamily Cut7			40	27834216;31474649;31122217;8395535;26909973;31089172;23973085;29167352;36655493;34864879;25348260;9490630;1538784;26258632;37205432;30463883;18418055;8898367;24589736;2145514
+2	hrp1	SPAC1783.05	1	CENP-A chaperone, CHD family Hrp1	→cnp1 localization		22	20526281;20211173;23103764;23032292;37956308;28904333;10756203;12504018;23870137;9520266;15908586;31072933;23103765;19911051;20622008;20396651;17510629;18199689;17440621;21531710
+3	ste20	SPBC12C2.02c	0	Rictor homolog, Ste20			17	19417002;15731009;23271606;7592806;7597098;9472077;10467002;23462181;18076573;10567532;8846783;41068270;17261596;9315645;32682352;8943016;19808887
+3	pms1	SPAC19G12.02c	0	MutL family mismatch-repair protein Pms1			13	9258673;31712578;17483423;12711320;7768431;11333219;10880453;11920679;9871115;28341698;10080187;12713814;11800554
+2	but1	SPAC27D7.12c	1	thioredoxin family protein But1	←php3 transcription		10	18084898;11795888;24268782;15225554;15824112;18233959;14623327;22245228;42897284;17530441
+2	tms1	SPBC1773.05c	1	xylitol dehydrogenase	←sre1 transcription		9	7737676;28305960;21552823;8543040;21567011;9346300;8223615;21559629;8522343
+2	tfs1	SPAC20H4.03c	1	general transcription elongation factor TFIIS	←ubp4 deubiquitination		8	41525994;8904334;30997531;37052630;30652128;41984257;22496451;41526646
+2	spo5	SPBC29A10.02	1	meiotic RNA-binding protein 1	←mmi1 binding		7	20855961;1417417;24506453;25023750;16896214;8203159;3442824
+2	pcm1	SPCC330.10	2	mRNA 5'-cap (guanine-N7-)-methyltransferase Pcm1	←php3 transcription | ←gsf1 transcription		6	16428435;17332744;17284461;22508988;19328067;10347220
+3	grx3	SPCC1450.06c	0	CIA machinery monothiol glutaredoxin Grx3			6	16258244;15796926;37923140;18182845;27590019;20085751
+3	ssd1	SPAC1002.12c	0	succinate-semialdehyde dehydrogenase [NAD(P)+] Ssd1			6	9846729;1944266;1848673;8886983;1311848;8387356
+3	chs1	SPAC13G6.12c	0	chitin synthase I			5	28944093;15277753;10632879;2941152;15862318
+3	lsd2	SPAC23E2.02	0	histone demethylase SWIRM2			5	32295063;23260662;17440621;38181050;29610759
+2	prp22	SPAC10F6.02c	2	ATP-dependent RNA helicase, spliceosomal Prp22	←dsk1 phosphorylation | ←lkh1 phosphorylation		4	11784857;8862522;15452114;23468430
+2	met1	SPCC1739.06c	1	uroporphyrin methyltransferase Met1	←zip1 transcription		4	16946986;1885608;17634190;16389298
+3	cup1	SPBC17G9.13c	0	mitochondrial LYR family protein Cup1/Lyr1			4	41326690;2174395;8063718;1398069
+3	pbr1	SPAC19A8.06	0	ER folding chaperone			4	34959732;7592316;21115488;31428061
+3	spt8	SPBC14C8.17c	0	SAGA complex WD repeat subunit Spt8			4	21642955;10392445;19473263;19056896
+2	aph1	SPCC4G3.02	1	bis(5'-nucleosidyl)-tetraphosphatase	←toe1 transcription		3	31538680;10970777;8554540
+2	sdj1	SPAC22E12.03c	1	glyoxylase III Sdj1	←sre1 transcription		3	26624998;24758716;26152728
+3	clr5	SPAC29B12.08	0	Clr5 protein			3	32873602;21253571;34344846
+3	idh1	SPAC11G7.03	0	isocitrate dehydrogenase (NAD+) subunit 1 Idh1			3	1996332;7903653;6841362
+3	pac2	SPAC31G5.11	0	cAMP-independent regulatory protein Pac2			3	8536311;38427716;23895552
+3	sle1	SPAC1A6.07	0	eisosome assembly protein Seg1			3	24434583;22869600;25457676
+3	wtf4	SPCC548.03c	0	wtf meiotic drive antidote Wtf4 OR wtf meiotic drive poison Wtf4			3	28631612;36477651;33108274
+2	ast1	SPCC962.05	1	nuclease, XP-G family protein Ast1	←fhl1 transcription		2	23211746;30885940
+2	hem13	SPAC222.11	1	coproporphyrinogen III oxidase Hem13	←sre1 transcription		2	28893786;28377506
+2	pit1	SPAC3C7.06c	1	serine/threonine protein kinase, meiotic, STKc MAK-like Pit1	←mmi1 binding		2	10747048;16954377
+2	tps2	SPAC3G6.09c	1	trehalose-phosphate synthase Tps2	←mca1 transcription		2	18547390;12748054
+3	arz1	SPCC1494.03	0	human RAP1 ortholog, GTPase exchange factor, Zfs1 target number 1			2	18042546;19215754
+3	cox1102	SPAC19B12.13	0	cytochrome c oxidase copper chaperone Cox1102/ mitochondrial ribosome assembly protein Rsm2202, fusion protein			2	15840584;16835444
+3	dsc3	SPAC20H4.02	0	Golgi Dsc E3 ligase complex subunit Dsc3			2	23104569;25078903
+3	ggt1	SPAC664.09	0	glutathione gamma-glutamate hydrolase Ggt1			2	16946986;23456716
+3	lsm8	SPCC1840.10	0	Lsm2-8 complex subunit Lsm8			2	21572561;32350050
+3	ngg1	SPBC28F2.10c	0	SAGA complex subunit Ngg1/Ada3			2	24846945;27466272
+3	ppc1	SPCC4B3.18	0	phosphopantothenate-cysteine ligase Cab2			2	2004701;23091701
+3	rnh201	SPAC4G9.02	0	ribonuclease H2 complex subunit Rnh201			2	29622660;39252397
+3	taf1	SPAC2G11.14	0	transcription factor TFIID complex, histone acetyltransferase and histone fold subunit Taf111			2	19913479;11270572
+3	vps15	SPBC119.07	0	serine/threonine protein kinase Vps15			2	30081750;20623139
+2	rmp1	SPAC323.08	2	RNase MRP subunit Rmp1	←toe1 transcription | ←php3 transcription		1	25401760
+2	snz1	SPAC29B12.04	2	pyridoxal 5'-phosphate synthase (glutamine hydrolysing)	←ubp4 deubiquitination | ←ubp15 deubiquitination		1	26539043
+2	atg1803	SPAC458.06	1	autophagy associated WD repeat protein (PROPPIN) Atg18c	←mca1 transcription		1	23950735
+2	dcn1	SPBC839.03c	1	neddylation protein Dcn1	←fhl1 transcription		1	28455357
+2	gmh6	SPBC1289.13c	1	alpha-1,2-galactosyltransferase Gmh6	←mmi1 binding		1	21098516
+2	meu17	SPBC14C8.05c	1	glucan alpha-1,4-glucosidase	←cdc10 transcription		1	41203586
+2	nup146	SPAC23D3.06c	1	nucleoporin, WD repeat Nup146	←cdc2 phosphorylation		1	29809148
+2	qng1	SPAC589.05c	1	tRNA queuosine nucleoside glycosylase Qng1	←toe1 transcription		1	35940128
+2	sec61	SPBC354.02c	1	Sec61 translocon alpha subunit Sec61	←SPAC3F10.12c transcription		1	9427389
+2	ubp6	SPAC6G9.08	1	ubiquitin C-terminal hydrolase Ubp6	←ubp15 deubiquitination		1	15533439
+3	alg12	SPBC1734.12c	0	dolichyl pyrophosphate Man7GlcNAc2 alpha-1,6-mannosyltransferase Alg12			1	11356840
+3	arp9	SPAC1071.06	0	SWI/SNF and RSC complex subunit Arp9			1	33956138
+3	cox14	SPCC757.15	0	cytochrome c oxidase assembly protein Cox14			1	22356826
+3	cyp4	SPBP8B7.25	0	cyclophilin family peptidyl-prolyl cis-trans isomerase Cyp4			1	32869209
+3	eno102	SPBPB21E7.01c	0	enolase			1	18727152
+3	fma1	SPBC3E7.10	0	methionine aminopeptidase Fma1			1	32049412
+3	gms2	SPAC12G12.12	0	Golgi UDP-galactose transmembrane transporter Gms2			1	27587357
+3	hpz1	SPBC2A9.07c	0	zf-PARP type zinc finger protein Hpz1, implicated in DNA metabolism			1	22970243
+3	knh4	SPBC1E8.05	0	conserved fungal cell surface protein, Kre9/Knh1 family, Knh4			1	22848669
+3	mdn1	SPCC737.08	0	rixosome complex midasin subunit Mdn1			1	30318141
+3	mrp17	SPAC343.08c	0	mitochondrial ribosomal protein subunit S6			1	33823662
+3	nhm1	SPBP4H10.20	0	m7G(5')pppN diphosphatase Nhm1			1	12366830
+3	pci2	SPBC1105.07c	0	TREX/TREX2 complex subunit Pci2			1	41562396
+3	plh1	SPBC776.14	0	phospholipid-diacylglycerol acyltransferase Plh1/Lro1			1	12963726
+3	ptn1	SPBC609.02	0	phosphatidylinositol-3,4,5-trisphosphate3-phosphatase Ptn1			1	15249580
+3	rot1	SPAC31G5.02	0	ER chaperone Rot1			1	15470097
+3	saw1	SPBC409.16c	0	DNA recombination protein Saw1			1	25777942
+3	sil1	SPAC1071.03c	0	nucleotide exchange factor for the ER lumenal Hsp70 chaperone, Sil1			1	16389298
+3	swc4	SPAC9G1.13c	0	Swr1 complex/NuA4 histone acetyltransferase complex subunit Swc4			1	37550452
+3	tlc4	SPAC17A2.02c	0	TLC domain-containing protein Tlc4			1	37078207
+3	utp22	SPBC776.08c	0	small-subunit processome, UTP-C complex subunit Utp22			1	11895476
+3	vps54	SPAC2F3.10	0	GARP complex subunit Vps54			1	35172472
+3	zpr1	SPAC15A10.04c	0	EF-1 alpha folding chaperone, zinc finger protein Zpr1			1	16362914

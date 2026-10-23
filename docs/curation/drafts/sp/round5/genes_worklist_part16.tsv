@@ -1,0 +1,73 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組	paper_count	paper_pmids
+3	rad54	SPAC15A10.03c	0	DNA-dependent ATPase Rad54/Rhp54			28	40825586;17283053;28977643;8686381;9258672;16648640;27825338;11057444;10556596;15367656;16009599;9065388;25701403;21971174;27697832;8834792;29635344;18426916;33493431;34532559
+3	dis3	SPBC26H8.10	0	exosome 3'-5' exoribonuclease subunit Dis3			27	31768990;41033841;42231506;8590460;3409871;30321377;29906447;2544298;26193331;1848673;27402898;9846729;1944266;27029730;17380189;23503588;8896453;18025105;9041195;12376568
+2	rpn11	SPAC31G5.13	1	19S proteasome regulatory subunit, ubiquitin-specific protease subunit Rpn11	←ubp15 deubiquitination		14	35501388;9727008;10809753;16149916;33113963;7642144;8948096;7769002;9532803;14758541;8837781;10373564;9374539;18023413
+3	ade7	SPBC409.10	0	phosphoribosylamidoimidazolesuccinocarboxamide synthase, SAICAR synthetase, Ade7			14	7254221;3861929;6094975;39527208;600263;6094974;24190059;15704224;7992501;15545638;10467004;9017391;2832071;672902
+3	lys2	SPAC343.16	0	homoaconitate hydratase Lys2			10	9790587;16491385;12892891;7651387;3142867;12127488;8350245;15546125;8590485;11717275
+3	mit1	SPBP35G2.10	0	SHREC complex ATP-dependent chromatin remodeller Mit1			10	24662054;17289569;20118936;37988290;30808655;42146539;40163528;38427716;39945308;30110338
+3	och1	SPAC1006.05c	0	Golgi alpha-1,6-mannosyltransferase Och1			8	19202278;34738170;11231017;32918581;12784644;19129247;19844703;8840504
+3	pof8	SPAC17G6.17	0	LARP7 family RNA-binding protein Pof8/Lar7			8	29422501;35217638;37403782;35277511;29422664;33131423;29422503;42049898
+2	prp3	SPAC29E6.02	1	U4/U6 x U5 tri-snRNP complex subunit Prp3	←cdc2 phosphorylation		6	2721492;12088152;9003295;9745017;12651004;33180846
+3	apc10	SPBC1A4.01	0	anaphase-promoting complex substrate recognition subunit Apc10			6	22437499;9736616;10526233;10582240;11033806;12653962
+2	mpg1	SPCC1906.01	1	mannose-1-phosphate guanyltransferase Mpg1	←ubp15 deubiquitination		5	22416758;22095476;16049679;9644208;34589096
+2	mus7	SPAC6B12.02c	1	DNA repair protein Mus7/Mms22	←deb1 transcription		5	19819763;17660542;21183410;17307401;20885790
+3	rfc1	SPBC23E6.07c	0	DNA replication factor C complex subunit Rfc1			5	11313455;22918578;9891039;16040599;19664060
+3	spc24	SPBC336.08	0	Ndc80 complex subunit Spc24			5	28502666;21256022;20935472;15728720;11266451
+3	aah3	SPCC63.02c	0	cell and ascus wall (1->3)-alpha-glucan biosynthesis protein Aah3			4	40668835;22848669;16751704;40161848
+3	aco2	SPBP4H10.15	0	mitochondrial ribosomal protein subunit L21/aconitate hydratase, fusion protein			4	31255284;25724335;34705258;38916790
+3	rlp1	SPBC1685.11	0	RecA family ATPase Rlp1			4	25414342;14668362;15336631;16710300
+3	rpa12	SPCC1259.03	0	DNA-directed RNA polymerase complex I TFIIS subunit Rpa12			4	27035982;11254133;27222810;8840504
+2	hst2	SPCC132.02	1	histone deacetylase, Sirtuin family, NAD-dependent Hst2	←ubp9 deubiquitination		3	15545655;18292091;17446861
+2	isu1	SPAC227.13c	1	mitochondrial [2Fe-2S] cluster assembly protein Isu1	←php3 transcription		3	11939799;17477863;20085751
+3	gfh1	SPBC211.06	0	gamma tubulin complex GCP4 subunit Gfh1			3	15004232;17021256;27053664
+3	glo2	SPAC824.07	0	glyoxalase II			3	24758716;16141205;33562355
+3	rav1	SPBC1105.10	0	RAVE complex subunit Rav1			3	24059229;26891792;18441123
+3	rhp14	SPBC649.03	0	XP-A family homolog Rhp14			3	12675805;25293972;11408483
+2	tho2	SPAC1D4.14	2	THO complex subunit Tho2	←dsk1 phosphorylation | ←lkh1 phosphorylation		2	10675628;41562396
+2	ubi1	SPAC11G7.04	2	ribosomal-ubiquitin fusion protein Ubi1	←fhl1 transcription | ←sfp1 transcription		2	31514053;24454826
+2	met10	SPCC584.01c	1	sulfite reductase NADPH flavoprotein subunit	←zip1 transcription		2	8686381;29440310
+2	met6	SPBC56F2.11	1	homoserine O-acetyltransferase Met6	←toe2 transcription		2	17622533;24118096
+3	ado1	SPCC338.14	0	adenosine kinase			2	12827445;21169418
+3	alg11	SPCC330.08	0	GDP-Man:Man3GlcNAc2-PP-Dol alpha-1,2-mannosyltransferase Alg11			2	11278778;11015724
+3	def1	SPBC354.10	0	RNAPII degradation factor Def1			2	29187422;18931041
+3	dhm1	SPCP1E11.10	0	dedicated chaperone for Rpl1 during ribosome biogenesis			2	10409438;7885830
+3	idh2	SPBC902.05c	0	isocitrate dehydrogenase (NAD+) subunit 2			2	1996332;7903653
+3	idi1	SPBC106.15	0	isopentenyl-diphosphate delta-isomerase Idi1			2	27783209;7744766
+3	omh1	SPBC19C7.12c	0	Golgi alpha-1,2-mannosyltransferase Omh1			2	26896331;19054127
+3	oxa102	SPBP4H10.03	0	mitochondrial inner membrane insertase Oxa102			2	10712694;16911509
+3	smp3	SPAC4G8.12c	0	pig-Z, dol-P-Man:Man(3)GlcN-acyl-PI alpha-1,2-mannosyltransferase, Smp3			2	11356840;11746600
+3	snx3	SPBC887.06c	0	sorting nexin Snx3			2	20660160;33788833
+2	pah1	SPAC8E11.04c	2	palmitoyl-(protein) hydrolase Pah1	←sst2 deubiquitination | ←ubp4 deubiquitination		1	18304578
+2	pdi2	SPAC17H9.14c	2	ER protein disulfide isomerase Pdi2	←zas1 transcription | ←ams2 transcription		1	20204527
+2	vps5	SPCPJ732.01	2	retromer complex subunit Vps5	←deb1 transcription | ←cdc2 phosphorylation		1	33788833
+2	vtc1	SPBC21B10.04c	2	vacuolar transporter chaperone (VTC) complex, GTPase regulator subunit Vtc1	←prr1 transcription | ←cdc2 phosphorylation		1	10628977
+2	erg2	SPAC20G8.07c	1	C-8 sterol isomerase Erg2	←sre1 transcription		1	8125337
+2	erg25	SPAC630.08c	1	C-4 methylsterol oxidase Erg25	←sre1 transcription		1	17645443
+2	mug174	SPCC1682.03c	1	coilin, Mug174	←ubp9 deubiquitination		1	38828770
+2	nan1	SPAC1B3.13	1	small subunit processome, U3 snoRNP-associated WD repeat protein Nan1/Utp17	←sfp1 transcription		1	15356263
+2	rpl3201	SPBC16C6.11	1	60S ribosomal protein L32	←fhl1 transcription		1	23577148
+2	rpn3	SPBC119.01	1	19S proteasome regulatory subunit Rpn3	←sst2 deubiquitination		1	11921100
+2	zym1	SPAC22H10.13	1	metallothionein Zym1	←sre1 transcription		1	12050156
+3	abh1	SPBC13G1.04c	0	tRNA N1-methyladenine (m1A58) demethylase			1	22365419
+3	bot1	SPBC14C8.16c	0	mitochondrial ribosomal protein subunit S45			1	18245278
+3	bxi1	SPCC576.04	0	ER calcium leak/channel activity, BAX inhibitor family protein Bxi1			1	22876361
+3	dni2	SPBC4.01	0	meiotic tetraspan protein, claudin Dni2			1	29134248
+3	dsh1	SPBC582.04c	0	RNAi protein, Dsh1			1	22895252
+3	gda1	SPAC824.08	0	Golgi nucleoside-diphosphatase Gda1			1	14612233
+3	gdt2	SPAC17G8.08c	0	Golgi Ca(2+)/H(+) antiporter Gdt2			1	42742843
+3	ilv6	SPBC14C8.04	0	acetolactate synthase regulatory subunit Ilv6			1	39410196
+3	img2	SPAC3H8.03	0	mitochondrial ribosomal protein subunit L49			1	25724335
+3	mnh1	SPBC3B9.08c	0	exon junction complex subunit, Mago-nashi homolog Mnh1			1	27365210
+3	mok11	SPAC1527.01	0	cell wall alpha-1,3-glucan synthase Mok11			1	16420355
+3	ola1	SPAC27E2.03c	0	Obg-like ATPase, human OLA1 ortholog, Ola1			1	40543417
+3	omh6	SPAC959.04c	0	alpha-1,2-mannosyltransferase Omh6			1	19054127
+3	ppx1	SPAC2F3.11	0	exopolyphosphatase, prune Ppx1			1	1668885
+3	pre3	SPBC4C3.10c	0	20S proteasome complex subunit beta 1 Pre3			1	27783209
+3	rrp12	SPAPB8E5.07c	0	rRNA processing protein Rrp12			1	23828040
+3	rrp14	SPAC8C9.10c	0	ribosome biogenesis protein Rrp14			1	34974803
+3	snr1	SPBC2D10.09	0	mitochondrial ribosomal protein subunit S47/3-hydroxyisobutyryl-CoA hydrolase fusion protein Snr1			1	23695164
+3	snt2	SPAC3H1.12c	0	Lid2 complex PHD finger subunit Snt2			1	21535351
+3	tvp15	SPAC6F12.04	0	Golgi membrane protein implicated in vesicle-mediated transport			1	35172472
+3	ubp10	SPBC577.07	0	ubiquitin C-terminal hydrolase Ubp10			1	29464330
+3	xan1	SPCC576.01c	0	alpha-ketoglutarate-dependent xanthine dioxygenase Xan1			1	24177583
+3	xap5	SPCC1020.12c	0	splicing factor, xap-5-like protein			1	24957674

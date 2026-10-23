@@ -1,0 +1,72 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組	paper_count	paper_pmids
+2	bdp1	SPCC1919.14c	1	transcription factor TFIIIB complex subunit Bdp1	←cdc2 phosphorylation		198	31182187;25501816;9531532;7859557;12815070;23669133;25690009;23874188;26024503;40791452;34747981;18262494;23222840;22042620;25103238;35164835;18397994;18256284;19942852;37714149
+2	rpt2	SPBC4.07c	1	19S proteasome base subcomplex ATPase subunit Rpt2	←ubp15 deubiquitination		19	23732911;20614012;28765280;9391101;7721833;8918598;9325304;9819443;9752725;8247131;26147350;15533439;21324894;10373564;9106659;12006658;9727008;7958849;7518718
+2	rad25	SPAC17A2.13c	1	14-3-3 protein Rad25	→pho7 inhibition		18	11732635;9659898;38048463;8001176;11531413;11754483;16498703;7836841;12242289;24451546;38913087;22496451;19584544;10090724;8036497;15585577;23090706;9832516
+3	tyr1	SPCC1494.04c	0	prephenate dehydrogenase Tyr1			12	41413211;14701811;30355770;33579781;16396110;30341288;29220656;23071310;15704224;24591591;11918671;11387325
+3	apn2	SPBC3D6.10	0	AP-endonuclease Apn2			11	16857169;24559510;14599746;14704348;33386486;21193357;22084197;15722486;16076563;22748672;15452279
+3	sct1	SPBC1718.04	0	glycerol-3-phosphate O-acyltransferase Sct1/Gpt1			9	1522142;7739540;8223442;7916653;9201719;9034336;9201720;8313888;7926774
+3	spa1	SPBC577.14c	0	ornithine decarboxylase antizyme with +1 programmed ribosomal frameshift Spa1			9	28679701;31048178;24055643;8543037;12478591;38287949;11921100;30141044;35944835
+3	dim1	SPCC16A11.05c	0	U4/U6 x U5 tri-snRNP complex subunit Dim1			7	9182666;41924654;17177886;10082519;11054566;37637271;11536333
+3	etp1	SPAC22E12.10c	0	mitochondrial [2Fe-2S] cluster assembly ferredoxin Etp1/ heme O monooxygenase Cox15, fusion protein			7	9228094;21536008;22202177;15219990;11248251;11841224;23793341
+3	pnu1	SPAC17C9.08	0	mitochondrial endodeoxyribonuclease Pnu1			6	32347926;18047809;40901732;17192844;11872168;6090122
+3	prp31	SPBC119.13c	0	U4/U6 x U5 tri-snRNP complex subunit Prp31			6	16133344;10871341;11921100;27058959;21385873;37637271
+3	dpm1	SPAC31G5.16c	0	dolichyl-phosphate beta-D-mannosyltransferase catalytic subunit Dpm1			5	9644208;10835346;18355438;11030744;9223280
+3	eri1	SPBC30B4.08	0	double-strand siRNA ribonuclease Eri1			5	16920610;16751098;16797182;18438418;18438419
+2	eaf1	SPCC1223.10c	1	RNA polymerase II transcription elongation factor Eaf1	←deb1 transcription		4	30102332;37550452;34807377;17150956
+2	gln1	SPAC23H4.06	1	glutamate-ammonia ligase Gln1	←php3 transcription		4	7961415;7773104;20435771;28982178
+3	gpt1	SPBPJ4664.06	0	UDP-glucose-glycoprotein glucosyltransferase Gpt1			4	11921100;22682253;8631292;9813085
+3	hub1	SPBC31E1.03	0	ubiquitin-like protein modifier Hub1			4	15620657;29299619;15569151;36480405
+3	vps45	SPAC2G11.03c	0	vacuolar sorting protein Vps45			4	17287531;20106903;20623139;32682352
+3	ypa1	SPAC4F10.04	0	serine/threonine protein phosphatase PP2A regulatory subunit, PTPA family Ypa1			4	29343513;27481777;22267499;29319508
+3	ash2	SPBC13G1.08c	0	Set1C complex and Lid2 complex subunit Ash2-trithorax family			3	25252312;29852001;12488447
+3	atf31	SPAC22F3.02	0	DNA-binding transcription factor Atf31			3	25023750;17927811;10102365
+3	mal1	SPBC1683.07	0	maltase alpha-glucosidase Mal1			3	18727152;16967902;30013016
+3	mat3-Mi	SPBC1711.01c	0	mating type M-specific polypeptide Mi at silenced MAT3 locus			3	25587012;29463658;10923028
+3	sxa1	SPAC26A3.01	0	aspartic protease, unknown pathway Sxa1			3	1549128;9191273;8879046
+3	thr1	SPBC4C3.03	0	homoserine kinase Thr1			3	26275777;25883047;24939935
+2	elo2	SPAC1B2.03c	1	fatty acid elongase Elo2	←cdc2 phosphorylation		2	30975915;36799444
+2	erd2	SPBP8B7.22	1	HDEL receptor	←zas1 transcription		2	41848300;38360270
+2	rfc3	SPAC27E2.10c	1	DNA replication factor C complex subunit Rfc3	←mmi1 binding		2	10794172;10588638
+2	rhp42	SPCC4G3.10c	1	DNA repair protein Rhp42	←mmi1 binding		2	12531030;12807767
+3	big1	SPCC306.06c	0	ER membrane protein, chaperone for V-type ATPase, BIG1 family			2	40777362;15470097
+3	cao2	SPBC1289.16c	0	copper amine oxidase-like protein Cao2			2	16946276;18723604
+3	eif21	SPBC4B4.04	0	translation initiation factor eIF2A			2	26493332;42706721
+3	fan1	SPBC146.06c	0	DNA repair protein Fan1			2	25779053;24192486
+3	mod21	SPAC806.08c	0	gamma tubulin complex GCP5 subunit Mod21			2	27053664;17021256
+3	mpd1	SPAC13F5.05	0	ER thioredoxin family protein Mpd1			2	11284010;10924454
+3	ptl2	SPAC1786.01c	0	triacylglycerol lipase ptl2			2	25109267;39892319
+3	pts1	SPAC4A8.13c	0	20S proteasome complex subunit beta 5			2	22173095;20348383
+3	tho5	SPBC577.04	0	THO complex subunit Tho5			2	36095128;41562396
+3	tlh1	SPAC212.11	0	RecQ type DNA helicase, partial, C-terminal truncated compared to other tlh genes			2	33504776;19360408
+2	rpl801	SPAC1F7.13c	2	60S ribosomal protein L8/L2	←fhl1 transcription | ←sfp1 transcription		1	25410910
+2	rpl902	SPCC613.06	2	60S ribosomal protein L9	←fhl1 transcription | ←sfp1 transcription		1	23355005
+2	btf3	SPAC4F10.14c	1	nascent polypeptide-associated complex beta subunit	←fhl1 transcription		1	8809106
+2	cct1	SPBC12D12.03	1	chaperonin-containing T-complex alpha subunit Cct1	←ubp5 deubiquitination		1	8771707
+2	ilv3	SPAC17G8.06c	1	dihydroxy-acid dehydratase Ilv3	←php3 transcription		1	39410196
+2	kap104	SPAC2F3.06c	1	karyopherin/importin beta family nuclear import signal receptor Kap104	←sst2 deubiquitination		1	23279110
+2	ppk30	SPBC6B1.02	1	Ark1/Prk1 family protein kinase Ppk30	←cdc2 phosphorylation		1	21445296
+2	ppr5	SPAC1093.01	1	mitochondrial PPR repeat protein Ppr5	←sre1 transcription		1	21727087
+2	tht2	SPAC23C4.07	1	karyogamy protein Tht2	←mmi1 binding		1	16303567
+2	tif1	SPAC1006.07	1	translation initiation factor eIF4A tif1	←fhl1 transcription		1	8955119
+3	apm4	SPAC31A2.09c	0	AP-2 adaptor complex mu subunit Apm4			1	14655046
+3	aps3	SPAC30D11.05	0	AP-3 adaptor complex subunit Aps3			1	27466272
+3	cta5	SPAC29A4.19c	0	P-type ATPase P5 type Cta5			1	19168988
+3	ctl1	SPCC1682.11c	0	choline transporter-like, implicated in autophagy Ctl1			1	23950735
+3	erp5	SPBC16E9.09c	0	COPII p24 cargo receptor complex subunit Erp5/Erp6/Erp1			1	24727291
+3	ess1	SPBC2D10.03c	0	DUF866 family protein, human C1orf123 ortholog			1	11707530
+3	gpp74	SPAC5D6.13	0	Golgi phosphoprotein 3 family Vps74			1	32918581
+3	grs1	SPAC3F10.03	0	mitochondrial and cytoplasmic glycine-tRNA ligase Grs1			1	10874035
+3	lsm6	SPAC2F3.17c	0	Lsm2-8 complex subunit Lsm6			1	22615807
+3	lsm7	SPCC285.12	0	Lsm2-8 complex subunit Lsm7			1	22615807
+3	mtl16	SPAC27D7.08c	0	23S rRNA/U6 snRNA (adenine-N(6))-methyltransferase Mtl16			1	37637271
+3	mug165	SPAC5D6.02c	0	Clr6 histone deacetylase complex subunit Mug165			1	25002536
+3	pfd5	SPBC215.02	0	prefoldin subunit Pfd5			1	11683500
+3	pfl6	SPAC977.07c	0	cell surface glycoprotein, flocculin Pfl6			1	25704380
+3	rbm10	SPAC57A7.13	0	RNA-binding protein Rbm10			1	33468217
+3	rev3	SPAC688.10	0	mitochondrial DNA polymerase, zeta catalytic subunit Rev3			1	26147350
+3	sec65	SPCC126.15c	0	signal recognition particle subunit Sec65			1	23173672
+3	sec71	SPAC4D7.01c	0	ArfGEF			1	35474054
+3	tfa1	SPAC458.07	0	transcription factor TFIIE alpha subunit, TFIIEA, Tfa1			1	11041002
+3	tfb2	SPBC13G1.13	0	transcription factor TFIIH complex subunit Tfb2			1	17409062
+3	vps1301	SPBC21C3.01c	0	sporulation specific intermembrane lipid transfer protein, chorein family Vps13a			1	42882422
+3	vps1302	SPBC16C6.02c	0	intermembrane lipid transfer protein, chorein family Vps1302			1	42882422

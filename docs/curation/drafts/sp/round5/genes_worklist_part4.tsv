@@ -1,0 +1,72 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組	paper_count	paper_pmids
+3	cap1	SPCC306.09c	0	adenylyl cyclase-associated protein Cap1			85	38884719;25747261;27694842;14744765;30420521;14614509;11870081;1863602;29101277;11737862;16767084;25483043;14968130;18280239;31777937;16341225;32374864;16132818;22500803;21030440
+3	uve1	SPBC19C7.09c	0	endonuclease Uve1			22	29335541;9023111;10652237;24039606;21493688;9708997;19152795;10480889;10801329;14599746;10200169;10669867;11800554;10454605;11408483;9092661;16857169;10325412;12531030;14704348
+2	pol1	SPAC3H5.06c	3	DNA polymerase alpha catalytic subunit	←fhl1 transcription | ←cdc10 transcription | ←res1 transcription		17	39094566;1729129;7956060;7500954;8423854;15509785;23071723;21314938;2034212;2020547;8246900;9309167;15579205;34344846;11511538;18493607;8537450
+2	mcm6	SPBC211.04c	1	MCM complex subunit Mcm6	←ubp15 deubiquitination		12	10490657;9658174;7865880;9914167;12185500;17304213;21971174;9366552;8921380;9286856;8917078;11095689
+3	nth1	SPAC30D11.07	0	DNA endonuclease III			11	16857169;22084197;12675805;28032397;9890904;18270439;17641464;15452279;15722486;16076563;22748672
+3	pho4	SPBC428.03c	0	extracellular thiamine-repressible acid phosphatase Pho4			9	1868574;3536917;1551569;7961415;9037102;37728314;4092931;41990136;2249257
+2	trz2	SPBC3D6.03c	2	mitochondrial 3'-tRNA processing endonuclease tRNAse Z, Trz2	←fhl1 transcription | ←deb1 transcription		8	19555350;29954949;21208191;33823662;23928301;30393157;27902423;34428580
+3	ade2	SPAC144.03	0	adenylosuccinate synthetase Ade2			7	2253890;8553700;1934119;9200816;9017391;9111347;8109174
+3	rpb9	SPAPYUG7.04c	0	DNA-directed RNA polymerase II complex TFIIS subunit Rpb9			7	35618649;33775921;9852944;42353765;21450810;11168594;11041002
+3	mzt1	SPAC9G1.15c	0	mitotic spindle organizing protein Mzt1			6	32610137;31287970;27053664;23885124;24006493;31740532
+3	rhp23	SPBC2D10.12	0	proteasome-associated ubiquitin receptor, S. cerevisiae Rad23 homolog, Rhp23			6	12560082;12615927;10652237;29635344;23038266;11788722
+3	cut20	SPAC19G12.01c	0	anaphase-promoting complex platform subcomplex scaffold WD repeat subunit Apc4/Cut20			5	10082519;12653962;10526233;15755920;24948786
+3	grx2	SPAC15E1.09	0	glutaredoxin Grx2			5	15358115;27590019;15796926;40216096;15865206
+2	cwh43	SPAC589.12	1	glycosylceramide biosynthesis protein Cwh43	←sre1 transcription		4	11427965;30072439;31201205;36799444
+2	kms2	SPBC947.12	1	mitotic and meiotic spindle pole body KASH domain protein Kms2	←cdc2 phosphorylation		4	18692466;24963130;14655046;30141044
+3	eng2	SPAC23D3.10c	0	cell wall and ascospore endo-1,3-beta-glucanase Eng2			4	34504165;25040903;19542306;17933563
+3	mug27	SPCC417.06c	0	meiosis specific Sid2-related serine/threonine protein kinase (NDR family) Mug27/Slk1			4	20980623;18411246;18397994;18562696
+3	ura2	SPAC16.03c	0	dihydroorotase Ura2			4	3861929;23555823;8590465;1934132
+2	shp2	SPBC530.15c	2	spermidine family transmembrane transporter Shp2	←SPAC11D3.17 transcription | ←toe2 transcription		3	9529614;39662831;9498808
+3	alp11	SPAC13D6.05	0	tubulin specific chaperone cofactor B			3	10473641;10905343;10978278
+3	cho1	SPBC337.16	0	phosphatidyl-N-dimethylethanolamine N-methyltransferase			3	9755189;1655700;1324908
+3	lid2	SPBP19A11.06	0	histone demethylase (H3-trimethyl-K4 specific), Lid2 complex subunit Lid2			3	18957202;29395921;21725325
+3	med14	SPBC1A4.10c	0	mediator complex subunit Med14			3	28241144;41110510;41087100
+3	srb11	SPBC12D12.06	0	mediator complex cyclin subunit Srb11			3	10628841;12738880;41790804
+3	uvi31	SPBC16E9.06c	0	mitochondrial [4Fe-4S] cluster transfer protein Uvi31			3	9258332;12521307;8048925
+2	coq3	SPCC162.05	1	decaprenyldihydroxybenzoate methyltransferase Coq3	←sre1 transcription		2	24911838;18808426
+2	fmd2	SPBC1198.01	1	glutathione-dependent formaldehyde dehydrogenase Fmd2	←fep1 transcription		2	26645666;38778742
+2	pus4	SPBC11C11.10	1	tRNA pseudouridine(55) synthase Pus4	←fhl1 transcription		2	25353621;16581807
+2	sec72	SPAC30.01c	1	ArfGEF Sec72	←dsk1 phosphorylation		2	39813093;35172472
+3	avt5	SPBC1685.07c	0	vacuolar amino acid transmembrane transporter Avt5			2	20388511;20699567
+3	cdb4	SPAC23H4.09	0	peptidase superfamily, implicated in transcription , RNA processing, or RNA export			2	17188431;32049412
+3	duo1	SPBC32F12.08c	0	DASH complex subunit Duo1			2	21901484;16079915
+3	fsc1	SPAC22H12.05c	0	fasciclin domain protein Fsc1			2	23950735;41879517
+3	met9	SPAC56F8.10	0	methylenetetrahydrofolate reductase Met9			2	29294138;12112238
+3	mss1	SPAC222.05c	0	mitochondrial tRNA wobble uridine modification GTPase Mss1			2	8056332;8918598
+3	prp18	SPCC126.14	0	U5 snRNP-associated protein Prp18			2	27875300;12651004
+3	pvg5	SPAC22F8.02c	0	Golgi 4,6-pyruvylated galactose (PvGal) residue biosynthesis protein Pvg5			2	37002018;15173185
+3	tda1	SPBC1677.03c	0	threonine ammonia-lyase Tda1			2	37910512;36505930
+3	trm141	SPBC3H7.11	0	tRNA(Ser) residue 32 (cytosine-3-)-methyltransferase Trm141			2	28655767;27354703
+2	rpl1702	SPCC364.03	2	60S ribosomal protein L17	←fhl1 transcription | ←toe1 transcription		1	27783209
+2	rrp1402	SPBC947.07	2	ribosome biogenesis protein Rrp14	←SPAC11D3.17 transcription | ←fep1 transcription		1	34974803
+2	azr1	SPAC1556.03	1	mitochondrial protein phosphatase Azr1	←toe3 transcription		1	9153756
+2	cwf4	SPBC31F10.11c	1	Prp19 complex subunit Cwf4	←toe1 transcription		1	34209806
+2	hsp3104	SPAC11D3.13	1	ThiJ domain protein, glyoxylase III	←SPAC11D3.17 transcription		1	26624998
+2	mdm31	SPAC3H1.04c	1	mitochondrial inner membrane protein Mdm31, mitochondrion inheritance factor, interacts with ERMES	←mmi1 binding		1	25483891
+2	pfl7	SPBC359.04c	1	cell surface glycoprotein, flocculin Pfl7, DIPSY family	←php3 transcription		1	25704380
+2	ptl3	SPAC1A6.05c	1	triacylglycerol lipase ptl3	←sre1 transcription		1	25109267
+2	ssl1	SPCC1682.07	1	transcription factor TFIIH complex subunit Ssl1	←lkh1 phosphorylation		1	10077189
+2	trs1	SPBC25H2.02	1	cytoplasmic threonine-tRNA ligase Trs1	←deb1 transcription		1	1769544
+3	apc2	SPBP23A10.04	0	anaphase-promoting complex cullin family subunit Apc2			1	23786411
+3	arg5	SPBC56F2.09c	0	arginine specific carbamoyl-phosphate synthase subunit Arg5			1	1313366
+3	crd1	SPAC22A12.08c	0	cardiolipin synthase/ hydrolase fusion protein Crd1 OR mitochondrial hydrolase, N-terminal portion of Crd1 fusion protein			1	29958934
+3	cwf10	SPBC215.12	0	U5 snRNP GTPase subunit Cwf10			1	24014766
+3	erg26	SPBC3F6.02c	0	3 beta-hydroxysteroid dehydrogenase/delta 5-->4-isomerase Erg26			1	11160377
+3	exo5	SPBC685.02	0	nuclear single stranded DNA specific 5'-3' exodeoxyribonuclease Exo5.1 OR mitochondrial single stranded DNA specific 5'-3' exodeoxyribonuclease Exo5.2			1	31563844
+3	gpi15	SPBC685.05	0	pig-H			1	11746600
+3	gyp10	SPBC651.03c	0	RabGAP for Ypt1, Gyp10			1	24350606
+3	lsm3	SPBC9B6.05c	0	Lsm2-8 complex subunit Lsm3			1	22615807
+3	mam3	SPAP11E10.02c	0	cell surface adhesion protein for conjugation Mam3			1	25704380
+3	msa1	SPAC13G7.13c	0	RNA-binding protein Msa1			1	15166138
+3	mug33	SPCC1739.10	0	plasma membrane anchored protein, claudin family, predicted membrane sensor, Tea1-interacting protein implicated in exocytosis			1	21652630
+3	pex12	SPAPB17E12.03	0	peroxisomal ubiquitin-protein ligase E3 Pex12			1	38785548
+3	pgs1	SPBP18G5.02	0	CDP-diacylglycerol-glycerol-3-phosphate3-phosphatidyltransferase Pgs1			1	10494627
+3	pvg3	SPBC1921.06c	0	Golgi galactosylxylosylprotein 3-beta-galactosyltransferase Pvg3			1	37002018
+3	rim1	SPAC2F3.04c	0	mitochondrial single-stranded DNA binding protein Rim1			1	17312948
+3	sdu1	SPAPYUG7.06	0	PPPDE peptidase family deubiquitinase/desumoylase Sdu1			1	24313451
+3	sfc3	SPBC336.07	0	transcription factor TFIIIC complex B box binding subunit Sfc3			1	19910488
+3	taf51	SPBC15D4.14	0	transcription factor TFIID complex subunit Taf5-like			1	11279037
+3	tfx1	SPCC736.09c	0	TRAX			1	27183912
+3	vhc1	SPBC18H10.16	0	vacuolar membrane cation-chloride cotransporter Vhc1			1	35639710
+3	vps29	SPAC15E1.06	0	retromer complex subunit Vps29			1	16622069

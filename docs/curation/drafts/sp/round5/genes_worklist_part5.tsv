@@ -1,0 +1,72 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組	paper_count	paper_pmids
+3	pot1	SPAC26H5.06	0	shelterin complex ssDNA binding subunit Pot1			80	25053838;29149597;24925530;37953281;17429064;25131669;20601686;27245259;29410177;12781132;19232358;12391173;26041456;26251183;11349150;34255844;21815629;42470513;19214192;17158862
+3	pcs2	SPAC3H1.10	0	phytochelatin synthetase			22	29281059;16473766;17675418;11432729;29016913;17408619;16669006;10368185;22319073;12711313;16964952;15840570;24236847;19001374;10369673;1448066;25926993;19074629;20221439;15809863
+2	rad15	SPAC1D4.12	1	transcription factor TFIIH complex DNA helicase (human ERCC2) subunit Rad15	←SPAC3H8.08c transcription		17	11747819;35716431;8290359;7934850;1534406;21362066;8052270;10882129;1319571;24875629;34157114;8960127;19185548;26652183;20453833;7851887;17385316
+2	isp3	SPAC1F8.05	1	spore wall structural constituent Isp3	←atf1 transcription		12	7954893;24623719;40668054;36650056;33375328;38534780;33202882;40452482;12756555;10581266;11298745;12207226
+3	ppn1	SPCC74.02c	0	mRNA cleavage and polyadenylation specificity factor complex associated protein (PNUTS)			11	32546512;33711009;21169418;30355770;24945319;33579781;32282918;40163528;40908147;31276588;41974504
+3	end4	SPAC688.11	0	actin filament endocytic membrane adaptor End4			9	39276354;26345368;15300681;35024575;15827087;39911909;37767365;25040903;25422470
+2	apm1	SPBP16F5.07	1	AP-1 adaptor complex mu subunit Apm1	←toe1 transcription		8	17287531;15047861;23840894;21304827;19624755;14655046;23028933;18199682
+3	abo1	SPAC31G5.19	0	histone H3-H4 chaperone (ATP-dependent) Abo1			7	35343949;34580178;31848341;32269268;33658433;39676666;26582768
+3	spo3	SPAC607.10	0	sporulation protein Spo3			7	18550796;11739793;12759375;19202289;25146394;1417417;3442824
+3	moe1	SPAC637.07	0	translation initiation factor eIF3d			6	20016281;9892665;11705997;11268035;11121040;11102508
+3	rhp26	SPCP25A2.02c	0	SNF2 family DNA-dependent ATPase (human ERCC6) Rhp26			6	29168508;10480889;25512493;30867290;21670547;12807767
+3	csn2	SPAPB17E12.04c	0	COP9/signalosome complex subunit Csn2			5	32047038;15805471;11854407;25274039;14701809
+3	his4	SPBC418.01c	0	imidazoleglycerol-phosphate synthase His4			5	6818425;8444805;11102356;1850709;3311876
+2	atp2	SPAC222.12c	1	F1-FO ATP synthase beta subunit (central stalk) Atp2	←atp11 other		4	6228552;22094427;6230353;1831760
+2	lag1	SPAC1A6.09c	1	sphingosine N-acyltransferase Lag1	←dsk1 phosphorylation		4	35008733;37078207;38482739;18441123
+3	elf1	SPAC3C7.08c	0	AAA family ATPase Elf1			4	30907886;38968330;29844133;12110682
+3	nht1	SPAC10F6.08c	0	Ino80 complex HMG box subunit Nht1			4	20630870;25701403;21610214;9290251
+3	ufd2	SPAC20H4.10	0	ubiquitin-protein ligase E4 Ufd2			4	35320724;23640764;21247416;29352077
+2	sum1	SPAC4D7.05	2	translation initiation factor eIF3i	←ubp4 deubiquitination | ←ubp15 deubiquitination		3	12006658;9560390;22106412
+3	alm1	SPAC1486.04c	0	nucleoporin Alm1			3	29234671;28974540;10660053
+3	cid13	SPAC821.04c	0	cytoplasmic poly(A) polymerase Cid13			3	12218190;17651922;12062100
+3	kcs1	SPCC970.08	0	inositol polyphosphate kinase Kcs1			3	38133430;34436165;40237466
+3	mmc1	SPAC1610.04	0	mitochondrial MICOS interactor required for cristae morphology Mmc1			3	38889682;37873150;38692277
+3	snu66	SPAC167.03c	0	U4/U6 x U5 tri-snRNP complex subunit Snu66			3	36480405;15620657;15569151
+3	vps4	SPAC2G11.06	0	AAA family ATPase Vps4			3	32109380;28242692;34382912
+2	ccr1	SPBC29A10.01	1	NADPH-cytochrome p450 reductase	←php3 transcription		2	32571823;23737303
+2	gea1	SPBC211.03c	1	ArfGEF	←dsk1 phosphorylation		2	37249218;23457617
+2	ptp4	SPBC3D6.05	1	phosphatidate cytidylyltransferase Ptp4/Dgk1	←toe1 transcription		2	11955632;36695178
+2	sqs1	SPBC30B4.02c	1	R3H and G-patch domain protein Sqs1	←ubp9 deubiquitination		2	18236008;9363754
+3	avt3	SPAC3H1.09c	0	vacuolar amino acid transmembrane transporter Avt3			2	26083598;27555098
+3	cki2	SPBP35G2.05c	0	serine/threonine protein kinase (CK1 family) Cki2			2	8163505;9651503
+3	duf89	SPCC1393.13	0	cobalt/nickel-dependent phosphatase Duf89			2	35314193;36882296
+3	gas4	SPBC342.03	0	spore wall 1,3-beta-glucanosyltransferase Gas4			2	18410286;21124977
+3	met11	SPAC343.10	0	methylenetetrahydrofolate reductase Met11			2	33440639;12112238
+3	mta3	SPAC9.06c	0	5'-methylthioribulose-1-phosphate dehydratase, adducin Mta3			2	32090388;34086083
+3	pre1	SPAC31A2.04c	0	20S proteasome complex subunit beta 4 Pre1			2	27736907;12435275
+3	qcr8	SPAC1782.07	0	ubiquinol-cytochrome-c reductase complex subunit 7			2	9395324;7748888
+3	tam41	SPBC1A4.06c	0	mitochondrial phosphatidate cytidylyltransferase Tam41			2	38896689;31178220
+3	tsf1	SPBC800.07c	0	mitochondrial translation elongation factor EF-Ts Tsf1			2	41090244;39461006
+2	rpl1701	SPBC2F12.04	2	60S ribosomal protein L17	←dsk1 phosphorylation | ←fhl1 transcription		1	27783209
+2	sdr1	SPCC417.09c	2	DNA-binding transcription factor, sulfur depletion response, Sdr1	→SPCC417.12 transcription | →SPCC417.11c transcription		1	39105351
+2	atp18	SPAC23C4.11	1	F1-FO ATP synthase F(o) subunit J, Atp18	←mmi1 binding		1	9867807
+2	cys2	SPBC106.17c	1	serine O-acetyltransferase/serine O-succinyltransferase Cys2	←zip1 transcription		1	17622533
+2	gwt1	SPAC144.10c	1	pig-W	←toe2 transcription		1	12714589
+2	med10	SPBC31F10.09c	1	mediator complex subunit Med10	←dsk1 phosphorylation		1	10625684
+2	pdf1	SPBC530.12c	1	palmitoyl protein thioesterase/ dolichol pyrophosphate phosphatase fusion protein Pdf1	←fep1 transcription		1	15075260
+2	ptr8	SPAC17A5.06	1	transcription factor TFIIH complex DNA helicase (human ERCC3) subunit Ptr8	←dsk1 phosphorylation		1	17212653
+2	smf1	SPBC3E7.14	1	Sm snRNP core protein Smf1	←mmi1 binding		1	19210716
+2	tsp0	SPBC725.10	1	mitochondrial outer membrane protein, TspO	←fkh2 transcription		1	30003614
+3	apc13	SPBC28E12.01c	0	anaphase-promoting complex TPR lobe accessory factor Apc13			1	15060174
+3	arg82	SPAC607.04	0	inositol polyphosphate IP3/IP4 kinase Arg82			1	9418887
+3	cox5	SPCC338.10c	0	cytochrome c oxidase subunit V			1	37939086
+3	cwf12	SPBC32F12.05c	0	Prp19 complex subunit Cwf12			1	38833506
+3	erd1	SPAC227.01c	0	retrograde transport protein, Golgi to ER, Erd1/Gmn2			1	33536395
+3	fap2	SPAC139.04c	0	L-saccharopine oxidase, implicated in amino acid catabolism, or nitrogen assimilation			1	16233628
+3	gpi13	SPBC27B12.06	0	pig-O			1	11356840
+3	hhy1	SPAC1F8.04c	0	iron-regulated cytoplasmic hemoprotein, involved in heme homeostasis Hhy1			1	41797432
+3	lsg1	SPCC4B3.08	0	Lsk1 complex gamma subunit Lsg1			1	26219431
+3	mcp4	SPBC16E9.08	0	prospore membrane protein Mcp4/Mug101			1	17435009
+3	mrz1	SPBC16G5.03	0	ubiquitin-protein ligase E3/SUMO transferase, Topors, possibly associated with DNA damage			1	36088506
+3	mug5	SPAC14C4.08	0	dynactin complex subunit Mug5			1	25736293
+3	pep3	SPCC790.02	0	HOPS/CORVET complex ubiquitin-protein ligase E3 subunit Pep3/Vps18			1	11810240
+3	pha2	SPBC30D10.16	0	phrenate dehydratase			1	17622533
+3	pvg2	SPAC27E2.07	0	Golgi 4,6-pyruvylated galactose (PvGal) residue biosynthesis protein Pvg2			1	37002018
+3	rit1	SPAC3F10.06c	0	initiator methionine tRNA 2'-O-ribosyl phosphate transferase			1	37503115
+3	sdg1	SPAC12B10.02c	0	ER resident protein acetylase Sdg1, implicated in secretion, reticulophagy or detoxification of mercapto acids			1	36301993
+3	sfc4	SPCC16C4.14c	0	transcription factor TFIIIC complex subunit Sfc4			1	23921640
+3	syj1	SPBC2G2.02	0	inositol-polyphosphate 5-phosphatase, synaptojanin homolog 1			1	24434583
+3	thp1	SPCC965.05c	0	uracil DNA N-glycosylase Thp1			1	30355493
+3	vas2	SPAP27G11.06c	0	AP-1 adaptor complex sigma subunit Aps1			1	20623139
+3	vps32	SPAC1142.07c	0	ESCRT III complex subunit Vps32			1	20551180

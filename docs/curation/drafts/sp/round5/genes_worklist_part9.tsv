@@ -1,0 +1,73 @@
+区分	gene	standard_name	関係の数	説明	候補	文献で済んだ組	paper_count	paper_pmids
+3	sod2	SPAC1486.01	0	mitochondrial superoxide dismutase Sod2			33	12804783;9094438;16091782;7746853;36174923;14674689;10712506;36309474;9655186;32347926;26992907;15870269;26507459;14630955;10091581;8643524;9428701;23836910;18629612;19135146
+2	arp3	SPAC630.03	1	ARP2/3 actin-organizing complex actin-related protein subunit Arp3	←toe3 transcription		22	40954370;38448439;36442092;7929556;9765059;8978671;1729722;8274139;25428798;14513310;16736254;21676862;10388810;30150414;23148219;12214236;14757065;11231572;8840501;15720653
+3	hos2	SPAC3G9.07c	0	histone deacetylase (class I) Hos2			16	9748434;16506099;34496258;9628926;20876559;12466527;11193425;9781677;17352737;11884604;16079916;22559741;27223649;26510788;27538348;18845847
+3	myh1	SPAC26A3.02	0	DNA adenine glycosylase Myh1			13	15876866;24559510;16879101;18675827;16793363;23677513;21110984;34083046;24209961;11805113;20816984;15533944;9737967
+2	gma12	SPCC736.04c	1	Golgi alpha-1,2-galactosyltransferase Gma12	←deb1 transcription		10	37590586;12626410;10207183;11284009;8567719;10207182;9949191;7522655;9839953;21098516
+2	scp1	SPBC3B9.15c	1	Sre1 cleavage activating protein, Scap Scp1	←toe3 transcription		9	22310068;27811944;17595166;25771684;15797383;18503029;20959444;19041767;19520858
+2	urg1	SPAC1002.19	1	GTP cyclohydrolase II Urg1	←toe1 transcription [23695302]		8	20086243;19430462;24376751;20659020;18197241;21664261;22968950;18729046
+2	mam1	SPBC25B2.02c	1	M-factor transmembrane transporter Mam1	←ste11 transcription		7	12689592;7900424;8001176;16990132;9236781;16288715;27020743
+2	rpl3202	SPAC3H5.10	2	60S ribosomal protein L32	←fhl1 transcription | ←esc1 transcription		6	8181745;16516201;23577148;23355005;19682301;25704380
+3	git1	SPBC21C3.20c	0	C2 domain protein Git1			6	16489217;16143612;8001792;15667320;12456004;41750377
+3	tnr3	SPAC6F12.05c	0	thiamine diphosphokinase Tnr3/ Nudix hydrolase fusion protein			6	23834287;8675019;1551569;7961415;1644306;7499352
+3	cho2	SPBC26H8.03	0	phosphatidylethanolamine N-methyltransferase Cho2			5	9755189;1655700;1324908;36799444;10799484
+3	mex67	SPBC1921.03c	0	mRNA export receptor, Tap, nucleoporin Mex67			5	11073978;14963046;17846589;12110682;28142187
+1	mis13	SPBC409.09c	1	MIS12/MIND complex Mis13/Dsn1	←ark1 phosphorylation [29180432]	ark1→mis13 phosphorylation（flag）	4	20723757;31037469;40837229;18362178
+2	nat1	SPBC418.02	1	NatA N-acetyltransferase complex regulatory subunit Nat1	←lkh1 phosphorylation		4	35281898;11505221;12088197;8840504
+3	cta4	SPACUNK4.07c	0	P-type ATPase family V, transmembrane protein dislocase Cta4			4	12058018;30865631;22132152;16394583
+3	pho2	SPBC15D4.15	0	4-phosphoerythronate phosphatase/2-phosphoglycolate phophatase, involved in detoxification of glycolytic by-products			4	1318242;10669867;12056916;1645660
+3	spt4	SPBC21C3.16c	0	DSIF transcription elongation factor complex subunit Spt4			4	19460865;11893740;12475973;27197211
+2	apt1	SPAC23A1.03	1	adenine phosphoribosyltransferase (APRT) Apt1	←ubp4 deubiquitination		3	40193710;12073089;18808426
+2	rpt6	SPBC23G7.12c	1	19S proteasome base subcomplex ATPase subunit Rpt6	←ubp4 deubiquitination		3	21247416;8056332;10923028
+3	cmc1	SPCC4B3.20	0	copper-binding protein involved in cytochrome c oxidase assembly, Cmc1			3	22207359;23267073;17114925
+3	hut1	SPBC839.11c	0	ER uridine diphosphate-glucose transmembrane transporter Hut1			3	27587357;11284010;11284009
+3	pet1	SPAC22F8.04	0	Golgi phosphoenolpyruvate transmembrane transporter Pet1			3	27587357;25195688;138078
+3	siw14	SPBC17A3.03c	0	inositol pyrophosphatase Siw14			3	37772819;38940614;40237466
+3	ypa2	SPAC1782.05	0	serine/threonine protein phosphatase PP2A regulatory subunit, PTPA family Ypa2			3	22403715;22267499;24634168
+2	aru1	SPAC3H1.07	1	arginase Aru1	←toe3 transcription		2	26075619;20435771
+2	hrs1	SPBC2G2.12	1	mitochondrial and cytoplasmic histidine-tRNA ligase Hrs1	←ubp5 deubiquitination		2	17509158;22425159
+2	pdt1	SPAC27F1.08	1	plasma membrane Nramp family manganese ion transmembrane transporter	←deb1 transcription		2	35079912;14723709
+2	trm140	SPBC21C3.07c	1	tRNA (cytosine-3) methyltransferase Trm140	←toe3 transcription		2	27354703;28003514
+3	arg11	SPAC4G9.09c	0	N-acetyl-gamma-glutamyl-phosphate reductase/acetylglutamate kinase			2	1313366;7985419
+3	ctu1	SPBC2G5.03	0	cytosolic tRNA-uridine 2-sulfurtransferase subunit Ctu1			2	18391219;23874237
+3	dre2	SPBC337.10c	0	CIA machinery anamorsin Dre2			2	8668127;11073995
+3	gle1	SPBC31E1.05	0	RNA export factor, cytoplasmic nucleoporin Gle1			2	10960485;27630260
+3	liz1	SPBC2G2.01c	0	plasma membrane pantothenate transmembrane transporter Liz1			2	9950674;15075270
+3	noc3	SPBC887.03c	0	Noc2p-Noc3p complex subunit Noc3			2	27783209;18606828
+3	pos5	SPAC323.01c	0	mitochondrial NADH kinase Pos5			2	41926382;42024429
+3	rpe1	SPAC31G5.05c	0	ribulose phosphate 3-epimerase Rpe1			2	22264609;26747605
+3	sws1	SPBC11B10.06	0	Srs2 interacting SWIM domain protein Srs1			2	25414342;16710300
+3	wsc1	SPBC30B4.01c	0	plasma membrane-associated serine-rich cell wall sensor Wsc1			2	34666001;23907979
+2	rhs1	SPBC17D1.05	2	fungal protein, conserved in ascomycetes	←esc1 transcription | ←cdc2 phosphorylation		1	42286093
+2	spt2	SPCC1393.02c	2	histone H3-H4 chaperone Spt2	←fhl1 transcription | ←cdc2 phosphorylation		1	10428959
+2	aps2	SPBC685.04c	1	AP-2 adaptor complex sigma subunit Aps2	←rsv2 transcription		1	35944835
+2	dfr1	SPCC1223.08c	1	dihydrofolate reductase/ lysophospholipase fusion protein Dfr1	←php3 transcription		1	8088538
+2	gga21	SPAC1F3.05	1	Golgi localized Arf binding gamma-adaptin ortholog Gga21	←ubp9 deubiquitination		1	31341193
+2	mgl1	SPCC5E4.05c	1	mitochondrial acylglycerol lipase Mgl1	←ubp4 deubiquitination		1	17069919
+2	nrg1	SPBPB2B2.01	1	plasma membrane amino acid transmembrane transporter Nrg1	←moc3 transcription		1	31150379
+2	qtr1	SPAC1687.19c	1	queuine tRNA-ribosyltransferase Qtrt1	←sak1 transcription		1	24911101
+2	sdh1	SPAC1556.02c	1	succinate dehydrogenase Sdh1	←toe3 transcription		1	25036498
+2	uso1	SPAC29E6.03c	1	ER to Golgi tether Uso1	←fkh2 transcription		1	37249218
+3	alg10	SPAC56F8.06c	0	dolichyl-phosphate-glucose-glycolipid alpha-glucosyltransferase Alg10			1	30389790
+3	atd2	SPAC922.07c	0	aldehyde dehydrogenase			1	27687866
+3	coq12	SPAC1071.11	0	NAD reductase Coq12			1	37156397
+3	dbl1	SPCC2H8.05c	0	double strand break localizing protein Dbl1, implicated in DNA repair			1	23628481
+3	ely5	SPBC29A10.06c	0	nuclear pore protein Ely5			1	22955883
+3	fmd1	SPBC1539.07c	0	glutathione-dependent formaldehyde dehydrogenase			1	32034465
+3	gmh4	SPBC8D2.17	0	Golgi alpha-1,6-galactosyltransferase Gmh4			1	21098516
+3	hsp20	SPCC338.06c	0	heat shock protein Hsp20/Hsp15.8			1	11452028
+3	klp3	SPAC1834.07	0	kinesin-like protein Klp3			1	10641037
+3	med7	SPBC14F5.08	0	mediator complex subunit Med7			1	10625684
+3	mrh5	SPBC25D12.06	0	mitochondrial translation ATP-dependent RNA helicase Mrh5			1	38499152
+3	nop12	SPAC16E8.06c	0	RNA-binding protein Nop12			1	11452019
+3	pcd1	SPAC6G9.05	0	coenzyme A diphosphatase			1	9153756
+3	pmp3	SPBC713.11c	0	plasma membrane proteolipid Pmp3			1	16603158
+3	ptk1	SPBC4B4.01c	0	fumble family pantothenate kinase			1	27002163
+3	rpc31	SPBC839.12	0	DNA-directed RNA polymerase III complex subunit Rpc31			1	16877568
+3	sap61	SPBC36.09	0	U2 snRNP-associated protein sap61			1	42260140
+3	ski2	SPCC550.03c	0	Ski complex RNA helicase Ski2			1	9786894
+3	sus1	SPBC6B1.12c	0	SAGA complex deubiquitinating submodule subunit, TREX complex subunit Sus1			1	24846945
+3	tlh2	SPBCPT2R1.08c	0	RecQ type DNA helicase Tlh1			1	33504776
+3	use1	SPAC17G6.07c	0	ER membrane t-SNARE Use1			1	30099677
+3	vrs2	SPAC4A8.08c	0	mitochondrial valine-tRNA ligase Vrs2/Vas2			1	33823662
+3	yth1	SPAC227.08c	0	mRNA cleavage and polyadenylation specificity factor complex zinc finger subunit Yth1			1	34157021

@@ -99,9 +99,11 @@ GO の用語を分類していない					GO:0030036 actin cytoskeleton organizat
 文献で注記	mgr3	yme1	binding	作用不明	本文: Mgr3 は Yme1 と共に働くアダプター。両欠失は同様に寿命を延ばす（35820914）（PMID: 35820914）
 文献で注記	pka1	mei3	phosphorylation	作用不明	要旨: Mei3 は PKA の試験管内の基質。PKA によるリン酸化は Mei3 の Pat1 制御能を有意には変えない（12664134）（PMID: 12664134）
 文献で注記	cdc2	bir1	phosphorylation	促進	要旨: Cdk1–サイクリン B 依存の Survivin のリン酸化を同定。リン酸化を防ぐと CPC の動原体局在が損なわれ、擬似リン酸化がサイクリン B 変異を抑圧（20739936）（PMID: 20739936）
+文献で注記	cdc2	cnp20	phosphorylation	促進	要旨・本文: CENP-T（Cnp20）の CIM ドメインは CDK1 にリン酸化され、リン酸化で Ccp1 との結合が弱まり、分裂期に Ndc80 複合体が正しく位置する（34810257）（PMID: 34810257）
 文献で注記	aha1	hsp90	activation	作用不明	要旨: コシャペロン Sti1 と Aha1 が Hsp90 に結合して活性を調節する（23664927）（PMID: 23664927）
 文献で注記	pph3	maf1	dephosphorylation	促進	要旨: Maf1 は TOR 依存のリン酸化で抑えられ、PP4・PP2A の脱リン酸化で活性化される（31833215）（PMID: 31833215）
 文献で注記	pph3	rad21	dephosphorylation	抑制	要旨: PP4 は Wpl1・コヒーシンと共沈し、Wpl1 が PP4 依存に Rad21 を脱リン酸化させる。PP4 変異は Eso1 を欠く細胞を生存させる（28438891）（PMID: 28438891）
+文献で注記	cnp20	ccp1	binding	促進	要旨・本文: Ccp1 は CENP-T（Cnp20）に直接結合し、CENP-T は Ccp1 のセントロメア局在に重要（34810257）（PMID: 34810257）
 文献で注記	oca2	cha4	phosphorylation	作用不明	要旨: Oca2 は Cha4 と Ago1 と結合する（20404084）（PMID: 20404084）
 文献で注記	sti1	hsp90	inhibition	作用不明	要旨: 分裂酵母 Hsp90 は二量体で ATP 依存の構造変化を示し、コシャペロン Sti1 と Aha1 が結合して活性を調節する。Sti1 の親和性が高い（23664927）（PMID: 23664927）
 文献の性質の食い違い	atg11	atg1	activation		⚠ 文献で necessity が食い違う（necessary / both）
@@ -109,5 +111,7 @@ GO の用語を分類していない					GO:0030036 actin cytoskeleton organizat
 文献の性質の食い違い	lys7	lys1	activation		⚠ 文献で strength が食い違う（strong / weak）
 文献の性質	nup107	nup120	binding		種類の合う関係が DB にない（性質を入れていない）
 文献の性質	nup107	nup85	binding		種類の合う関係が DB にない（性質を入れていない）
+文献の性質	rad60	hus5	binding		種類の合う関係が DB にない（性質を入れていない）
+文献の性質	pof3	cdc20	proteolysis		種類の合う関係が DB にない（性質を入れていない）
 文献の性質	nda2	gtb1	binding		種類の合う関係が DB にない（性質を入れていない）
 文献の性質	ssa1	hsf1	inhibition		種類の合う関係が DB にない（性質を入れていない）
