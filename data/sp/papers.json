@@ -2537,6 +2537,7 @@
    "year": "2004",
    "authors": "Davidson MK, Shandilya HK, Hirota K, Ohta K, Wahls WP",
    "used": [
+    "literature",
     "expression"
    ]
   },
@@ -12286,6 +12287,18 @@
    ]
   },
   {
+   "pmid": "16914721",
+   "cite": "Rodríguez-Gabriel et al. 2006 Mol Cell Biol",
+   "title": "Upf1, an RNA helicase required for nonsense-mediated mRNA decay, modulates the transcriptional response to oxidative stress in fission yeast",
+   "url": "https://doi.org/10.1128/MCB.00286-06",
+   "first": "Rodríguez-Gabriel",
+   "year": "2006",
+   "authors": "Rodríguez-Gabriel MA, Watt S, Bähler J, Russell P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "21118960",
    "cite": "Rodríguez-Sánchez et al. 2011 J Cell Sci",
    "title": "The fission yeast rDNA-binding protein Reb1 regulates G1 phase under nutritional stress",
@@ -12293,6 +12306,18 @@
    "first": "Rodríguez-Sánchez",
    "year": "2011",
    "authors": "Rodríguez-Sánchez L, Rodríguez-López M, García Z, Tenorio-Gómez M, Schvartzman JB, Krimer DB, Hernández P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "12488447",
+   "cite": "Roguev et al. 2003 J Biol Chem",
+   "title": "High conservation of the Set1/Rad6 axis of histone 3 lysine 4 methylation in budding and fission yeasts",
+   "url": "https://doi.org/10.1074/jbc.M209562200",
+   "first": "Roguev",
+   "year": "2003",
+   "authors": "Roguev A, Schaft D, Shevchenko A, Aasland R, Shevchenko A, Stewart AF",
    "used": [
     "literature"
    ]

@@ -6308,3 +6308,10 @@ ubp2,pub1,UBP2,RSP5,2026-10-23,35770973,要旨の Ubp2 についての記述（H
 vps15,pik3,VPS15,VPS34,2026-10-23,30081750,vps15 AND (vps34 OR pik3) で 1 件。ヒトの ATG101 と PtdIns3K 複合体の論文で、分裂酵母は Atg13 の HORMA ドメインの名前に出るだけ。分裂酵母の Vps15 と Pik3 の関係は書かれていない
 vps5,vps17,VPS5,VPS17,2026-10-23,33788833,vps5 AND vps17 で 1 件。Stx8 の再利用がレトロマーの Vps35 と選別ネキシン Vps5・Vps17・Snx3 に依存すると書くが、Vps5 と Vps17 の結合は書かれていない
 wis2,hsp90,CPR7,HSP82,2026-10-23,11085271,wis2 AND (swo1 OR hsp90) で 1 件。Wis2 と Hsp90 相同体 Swo1 はともに mcs3-12 wee1-50 cdc25-22 の多コピー抑圧因子として得られたと書くだけで、両者の結合は書かれていない
+cdc2,mfr1,CDC28,CDH1,2026-10-23,11493649,cdc2[tiab] AND (mfr1 OR fzr2)、cdc2 AND (fzr1/ste9/srw1) AND meiosis で探した。要旨は mfr1 が APC を活性化し、mfr1 欠失で減数第二分裂の後も cdc13 と cdc2 キナーゼ活性が高いと書く（mfr1 → cdc2 の向き）。Cdc2 による Mfr1 のリン酸化は書かれていない
+mis6,fta3,CTF3,MCM16,2026-10-23,12719471;16079914;16855021;21445296,事前検索 0 件。Mis6 AND Fta3/Sim4 complex、Fta3[tiab] で探した。Fta3 は要旨に名指しされない（Sim4 複合体に Fta タンパク質群が含まれるとだけ書く）。16079914 は PMC に本文がない
+sty1,atf21,HOG1,SKO1,2026-10-23,8824587;10102365,(Sty1 OR Spc1) AND Atf21 で 2 件。atf21 は spc1 の接合欠損・atf1 欠損の Ca2+ 感受性の多コピー抑圧因子として取られただけで、Sty1 によるリン酸化や制御は書かれていない
+pmk1,ste20,SLT2,TSC11,2026-10-23,24928510;27876895,事前検索 0 件。Pmk1 AND (TORC2 OR Ste20 OR Rictor) で探した。24928510 は Pmk1 が TORC2 依存の Gad8 のリン酸化を抑えると書くが、TORC2 の総称で Ste20 を名指しせず、リン酸化も書かない
+rho1,bgs1,RHO1,FKS1,2026-10-23,,確認済み CSV（verified_sp_pairs5.csv）に rho1→bgs1 がすでにあるので書かない
+ssa1,hsf1,SSA1,HSF1,2026-10-23,,確認済み CSV（verified_sp_round3.csv）に ssa1→hsf1 がすでにあるので書かない
+pku80,mre11,YKU80,MRE11,2026-10-23,12861005;21931565,事前検索 0 件。(Ku80 OR Pku80) AND (Mre11 OR Rad32) で 6 件。12861005 は pku70 と Rad50 複合体の競合で、Ku は Rad50-Rad32 がないときに別のヌクレアーゼによる末端処理を抑えると書く（Mre11 の集まりではない）。21931565 は Mre11 のヌクレアーゼ活性と Ctp1 が Ku を DNA 末端から外すと書く（逆向き）。Ku80 が Mre11 を抑えるとは書かれていない

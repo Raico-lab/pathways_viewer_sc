@@ -33,3 +33,5 @@ lanosterol-C14-demethylase,ERG11,ラノステロール 14α 脱メチル化酵�
 ETFalpha,AIM45,ETF の α サブユニット（AIM45 のオルソログの説明）
 ETFbeta,CIR1,ETF の β サブユニット（CIR1）
 SDHB,SDH2,コハク酸脱水素酵素の鉄硫黄サブユニット（ヒトの名前。酵母では SDH2 だけ）
+carboxypeptidase Y,PRC1,液胞のカルボキシペプチダーゼ Y は PRC1 だけ
+proteinase B,PRB1,液胞のプロテイナーゼ B は PRB1 だけ
