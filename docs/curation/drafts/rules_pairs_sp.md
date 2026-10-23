@@ -16,6 +16,14 @@
 - 一次調査で同じ組がすでに `sample_data/sp/literature/verified_sp_round1.csv`・`verified_sp_round2.csv` にあれば（列 sp_level が A の組は一覧に入っていない）、書かない
 - 列 `stage` は `ortholog`。`verified_on` は `2026-10-21`
 
+## 事前検索の結果を先に見る（2026-10-23 から）
+- `docs/curation/sp/pairs_prescreen.tsv` に、組ごとの PubMed の件数（列 count）と上位 20 本の PMID（列 pmids）、使った検索式（列 query）がある
+  （`tools/prescreen_pairs.py`。両方の遺伝子の名前・別名と分裂酵母の絞り込みで 1 回ずつ検索したもの）
+- 件数 0 の組は担当の一覧に入れていない。一覧の組は件数が 1 以上なので、まず列 pmids の要旨をまとめて読む（`pm.py abs PMID ...`）。
+  そこで決まらないときだけ、別の名前で検索し直す
+- 検証（2026-10-23）: 担当が確かめた 209 組のうち 89% は事前検索で 1 件以上、見つからなかった組の 92% は 0 件。
+  落ちるのは本文にだけ書かれた関係と、要旨がヒストン H3 などの総称で書く組
+
 ## 触ってよいファイル
 - 書く: スクラッチパッドの担当フォルダ `p1_partK/` の中の `pairs_partK.csv`（関係の下書き。列は一次調査と同じ 22 列）・
   `pairs_not_found_partK.csv`（列: `sp_source,sp_target,sc_source,sc_target,searched_on,read_pmids,note`）・照合の結果 `pairs_partK.verify.tsv`・作業用の一時ファイル
