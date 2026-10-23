@@ -160,6 +160,9 @@ def main():
     from pathways_app import species
     SPECIES = args.species
     PROTEIN_NAMES = ROOT.joinpath("data", *species.select(args.species).data_subdir, "protein_names.csv")
+    # 複合体の名前（data/complex_groups.csv）も種の置き場所から読み直す（読み込み時は既定の出芽酵母を見ているため）
+    complex_groups.PATH = ROOT.joinpath("data", *species.SPECIES[args.species].data_subdir, "complex_groups.csv")
+    complex_groups.groups.cache_clear()
     names = aliases()
     rows = []
     for f in args.files:
