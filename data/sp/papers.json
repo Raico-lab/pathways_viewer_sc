@@ -14,6 +14,18 @@
    ]
   },
   {
+   "pmid": "18239448",
+   "cite": "Adachi et al. 2008 Cell Cycle",
+   "title": "Cut1/separase-dependent roles of multiple phosphorylation of fission yeast cohesion subunit Rad21 in post-replicative damage repair and mitosis",
+   "url": "https://doi.org/10.4161/cc.7.6.5530",
+   "first": "Adachi",
+   "year": "2008",
+   "authors": "Adachi Y, Kokubu A, Ebe M, Nagao K, Yanagida M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "28674280",
    "cite": "Adachi et al. 2018 Genes Genet Syst",
    "title": "Interplay between chromatin modulators and histone acetylation regulates the formation of accessible chromatin in the upstream regulatory region of fission yeast fbp1",
@@ -23,6 +35,18 @@
    "authors": "Adachi A, Senmatsu S, Asada R, Abe T, Hoffman CS, Ohta K, Hirota K",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "32541066",
+   "cite": "Ahamad et al. 2020 Mol Cell Biol",
+   "title": "RecQ DNA Helicase Rqh1 Promotes Rad3(ATR) Kinase Signaling in the DNA Replication Checkpoint Pathway of Fission Yeast",
+   "url": "https://doi.org/10.1128/MCB.00145-20",
+   "first": "Ahamad",
+   "year": "2020",
+   "authors": "Ahamad N, Khan S, Xu YJ",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -73,6 +97,18 @@
    "authors": "Aiba H, Yamada H, Ohmiya R, Mizuno T",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "17304215",
+   "cite": "Akamatsu et al. 2007 EMBO J",
+   "title": "Fission yeast Swi5/Sfr1 and Rhp55/Rhp57 differentially regulate Rhp51-dependent recombination outcomes",
+   "url": "https://doi.org/10.1038/sj.emboj.7601582",
+   "first": "Akamatsu",
+   "year": "2007",
+   "authors": "Akamatsu Y, Tsutsui Y, Morishita T, Siddique MS, Kurokawa Y, Ikeguchi M, Yamao F, Arcangioli B, Iwasaki H",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -811,6 +847,18 @@
    ]
   },
   {
+   "pmid": "22955883",
+   "cite": "Bilokapic et al. 2012 Proc Natl Acad Sci U S A",
+   "title": "Molecular basis for Nup37 and ELY5/ELYS recruitment to the nuclear pore complex",
+   "url": "https://doi.org/10.1073/pnas.1205151109",
+   "first": "Bilokapic",
+   "year": "2012",
+   "authors": "Bilokapic S, Schwartz TU",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "7706319",
    "cite": "Birkenbihl et al. 1995 J Biol Chem",
    "title": "The rad21 gene product of Schizosaccharomyces pombe is a nuclear, cell cycle-regulated phosphoprotein",
@@ -944,6 +992,18 @@
    ]
   },
   {
+   "pmid": "21429938",
+   "cite": "Bonfils et al. 2011 J Cell Sci",
+   "title": "Functional interactions of Rec24, the fission yeast ortholog of mouse Mei4, with the meiotic recombination-initiation complex",
+   "url": "https://doi.org/10.1242/jcs.079194",
+   "first": "Bonfils",
+   "year": "2011",
+   "authors": "Bonfils S, Rozalén AE, Smith GR, Moreno S, Martín-Castellanos C",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "28640807",
    "cite": "Boronat et al. 2017 PLoS Genet",
    "title": "Lack of a peroxiredoxin suppresses the lethality of cells devoid of electron donors by channelling electrons to oxidized ribonucleotide reductase",
@@ -968,6 +1028,18 @@
    ]
   },
   {
+   "pmid": "16133344",
+   "cite": "Bottner et al. 2005 Curr Genet",
+   "title": "Multiple genetic and biochemical interactions of Brr2, Prp8, Prp31, Prp1 and Prp4 kinase suggest a function in the control of the activation of spliceosomes in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1007/s00294-005-0013-6",
+   "first": "Bottner",
+   "year": "2005",
+   "authors": "Bottner CA, Schmidt H, Vogel S, Michele M, Käufer NF",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "25736294",
    "cite": "Bouhlel et al. 2015 J Cell Sci",
    "title": "Cell cycle control of spindle pole body duplication and splitting by Sfi1 and Cdc31 in fission yeast",
@@ -987,6 +1059,18 @@
    "first": "Bozonet",
    "year": "2005",
    "authors": "Bozonet SM, Findlay VJ, Day AM, Cameron J, Veal EA, Morgan BA",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "27466270",
+   "cite": "Brault et al. 2016 G3 (Bethesda)",
+   "title": "Php4 Is a Key Player for Iron Economy in Meiotic and Sporulating Cells",
+   "url": "https://doi.org/10.1534/g3.116.031898",
+   "first": "Brault",
+   "year": "2016",
+   "authors": "Brault A, Rallis C, Normant V, Garant JM, Bähler J, Labbé S",
    "used": [
     "literature"
    ]
@@ -1391,6 +1475,18 @@
    ]
   },
   {
+   "pmid": "10648611",
+   "cite": "Caspari et al. 2000 Mol Cell Biol",
+   "title": "Characterization of Schizosaccharomyces pombe Hus1: a PCNA-related protein that associates with Rad1 and Rad9",
+   "url": "https://doi.org/10.1128/MCB.20.4.1254-1262.2000",
+   "first": "Caspari",
+   "year": "2000",
+   "authors": "Caspari T, Dahlen M, Kanter-Smoler G, Lindsay HD, Hofmann K, Papadimitriou K, Sunnerhagen P, Carr AM",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "26131711",
    "cite": "Caspari et al. 2015 PLoS One",
    "title": "Two Distinct Cdc2 Pools Regulate Cell Cycle Progression and the DNA Damage Response in the Fission Yeast S.pombe",
@@ -1482,6 +1578,18 @@
    "first": "Chatfield-Reed",
    "year": "2016",
    "authors": "Chatfield-Reed K, Vachon L, Kwon EJ, Chua G",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "35924983",
+   "cite": "Chatfield-Reed et al. 2022 G3 (Bethesda)",
+   "title": "Genetic-interaction screens uncover novel biological roles and regulators of transcription factors in fission yeast",
+   "url": "https://doi.org/10.1093/g3journal/jkac194",
+   "first": "Chatfield-Reed",
+   "year": "2022",
+   "authors": "Chatfield-Reed K, Marno Jones K, Shah F, Chua G",
    "used": [
     "literature"
    ]
@@ -1693,6 +1801,18 @@
    ]
   },
   {
+   "pmid": "17085965",
+   "cite": "Choi et al. 2006 Mol Cells",
+   "title": "Function of rax2p in the polarized growth of fission yeast",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17085965/",
+   "first": "Choi",
+   "year": "2006",
+   "authors": "Choi E, Lee K, Song K",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "19523829",
    "cite": "Choi et al. 2009 Curr Biol",
    "title": "Phosphorylation state defines discrete roles for monopolin in chromosome attachment and spindle elongation",
@@ -1712,6 +1832,18 @@
    "first": "Choi",
    "year": "2018",
    "authors": "Choi S, Hu YM, Corkins ME, Palmer AE, Bird AJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "23729666",
+   "cite": "Chong et al. 2013 J Biol Chem",
+   "title": "Structural requirements for sterol regulatory element-binding protein (SREBP) cleavage in fission yeast",
+   "url": "https://doi.org/10.1074/jbc.M113.482224",
+   "first": "Chong",
+   "year": "2013",
+   "authors": "Chong R, Espenshade PJ",
    "used": [
     "literature"
    ]
@@ -1814,6 +1946,18 @@
    ]
   },
   {
+   "pmid": "23462181",
+   "cite": "Cipak et al. 2013 Cell Cycle",
+   "title": "Crosstalk between casein kinase II and Ste20-related kinase Nak1",
+   "url": "https://doi.org/10.4161/cc.24095",
+   "first": "Cipak",
+   "year": "2013",
+   "authors": "Cipak L, Gupta S, Rajovic I, Jin QW, Anrather D, Ammerer G, McCollum D, Gregan J",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "42260140",
    "cite": "Cipakova et al. 2026 Sci Rep",
    "title": "GPATCH11 ortholog Sap34 regulates pre-mRNA splicing by interacting with early spliceosomal complexes in Schizosaccharomyces pombe",
@@ -1870,6 +2014,18 @@
    "first": "Codlin",
    "year": "2009",
    "authors": "Codlin S, Mole SE",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "24928510",
+   "cite": "Cohen et al. 2014 J Biol Chem",
+   "title": "Glucose activates TORC2-Gad8 protein via positive regulation of the cAMP/cAMP-dependent protein kinase A (PKA) pathway and negative regulation of the Pmk1 protein-mitogen-activated protein kinase pathway",
+   "url": "https://doi.org/10.1074/jbc.M114.573824",
+   "first": "Cohen",
+   "year": "2014",
+   "authors": "Cohen A, Kupiec M, Weisman R",
    "used": [
     "literature"
    ]
@@ -1945,6 +2101,7 @@
    "year": "2017",
    "authors": "Corkins ME, Wilson S, Cocuron JC, Alonso AP, Bird AJ",
    "used": [
+    "literature",
     "expression"
    ]
   },
@@ -1992,6 +2149,18 @@
    "first": "Coulon",
    "year": "2010",
    "authors": "Coulon S, Ramasubramanyan S, Alies C, Philippin G, Lehmann A, Fuchs RP",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "23907979",
+   "cite": "Cruz et al. 2013 Microbiologyopen",
+   "title": "The fission yeast cell wall stress sensor-like proteins Mtl2 and Wsc1 act by turning on the GTPase Rho1p but act independently of the cell wall integrity pathway",
+   "url": "https://doi.org/10.1002/mbo3.113",
+   "first": "Cruz",
+   "year": "2013",
+   "authors": "Cruz S, Muñoz S, Manjón E, García P, Sanchez Y",
    "used": [
     "literature"
    ]
@@ -2190,6 +2359,30 @@
    ]
   },
   {
+   "pmid": "23977061",
+   "cite": "de et al. 2013 PLoS One",
+   "title": "Regulation of cell wall synthesis by the clathrin light chain is essential for viability in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1371/journal.pone.0071510",
+   "first": "de",
+   "year": "2013",
+   "authors": "de León N, Sharifmoghadam MR, Hoya M, Curto MÁ, Doncel C, Valdivieso MH",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "40216096",
+   "cite": "de et al. 2025 Free Radic Biol Med",
+   "title": "The glutathione system maintains the thiol redox balance in the mitochondria of fission yeast",
+   "url": "https://doi.org/10.1016/j.freeradbiomed.2025.04.012",
+   "first": "de",
+   "year": "2025",
+   "authors": "de Cubas L, Boronat S, Vega M, Domènech A, Gómez-Armengol F, Artemov A, Lyublinskaya O, Ayté J, Hidalgo E",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "8649397",
    "cite": "Degols et al. 1996 Mol Cell Biol",
    "title": "Activation and regulation of the Spc1 stress-activated protein kinase in Schizosaccharomyces pombe",
@@ -2294,6 +2487,18 @@
    "first": "Deng",
    "year": "2021",
    "authors": "Deng S, Gottlieb L, Pan B, Supplee J, Wei X, Petersson EJ, Marmorstein R",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "24493214",
+   "cite": "Deshpande et al. 2014 EMBO J",
+   "title": "ATP-driven Rad50 conformations regulate DNA tethering, end resection, and ATM checkpoint signaling",
+   "url": "https://doi.org/10.1002/embj.201386100",
+   "first": "Deshpande",
+   "year": "2014",
+   "authors": "Deshpande RA, Williams GJ, Limbo O, Williams RS, Kuhnlein J, Lee JH, Classen S, Guenther G, Russell P, Tainer JA, Paull TT",
    "used": [
     "literature"
    ]
@@ -2524,6 +2729,18 @@
    "first": "Edamatsu",
    "year": "2003",
    "authors": "Edamatsu M, Toyoshima YY",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "21714024",
+   "cite": "Ehara et al. 2011 Protein Sci",
+   "title": "Crystal structure of the C17/25 subcomplex from Schizosaccharomyces pombe RNA polymerase III",
+   "url": "https://doi.org/10.1002/pro.682",
+   "first": "Ehara",
+   "year": "2011",
+   "authors": "Ehara H, Sekine S, Yokoyama S",
    "used": [
     "literature"
    ]
@@ -3288,6 +3505,30 @@
    ]
   },
   {
+   "pmid": "17981703",
+   "cite": "Gobeil et al. 2008 Front Biosci",
+   "title": "Involvement of Dcr1 in post-transcriptional regulation of gene expression in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.2741/2835",
+   "first": "Gobeil",
+   "year": "2008",
+   "authors": "Gobeil LA, Plante P, Rohani M, Ouellette M, Provost P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "40519184",
+   "cite": "Gold et al. 2025 Biochemistry",
+   "title": "N-Terminus of Cid14 Activates RNA Unwinding by Mtr4 in the Schizosaccharomyces pombe TRAMP Complex",
+   "url": "https://doi.org/10.1021/acs.biochem.5c00159",
+   "first": "Gold",
+   "year": "2025",
+   "authors": "Gold MD, Staten MD, Morgan KE, Armah ENA, Johnson SJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "16273369",
    "cite": "Goldar et al. 2005 Curr Genet",
    "title": "Moc3, a novel Zn finger type protein involved in sexual development, ascus formation, and stress response of Schizosaccharomyces pombe",
@@ -3445,6 +3686,18 @@
    ]
   },
   {
+   "pmid": "16428807",
+   "cite": "Greenall et al. 2006 J Biol Chem",
+   "title": "Hip3 interacts with the HIRA proteins Hip1 and Slm9 and is required for transcriptional silencing and accurate chromosome segregation",
+   "url": "https://doi.org/10.1074/jbc.M512170200",
+   "first": "Greenall",
+   "year": "2006",
+   "authors": "Greenall A, Williams ES, Martin KA, Palmer JM, Gray J, Liu C, Whitehall SK",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24081329",
    "cite": "Grenier et al. 2013 Mol Cell Biol",
    "title": "Poly(A) tail-mediated gene regulation by opposing roles of Nab2 and Pab2 nuclear poly(A)-binding proteins in pre-mRNA decay",
@@ -3598,6 +3851,18 @@
    "authors": "Gómez-Gil E, Martín-García R, Vicente-Soler J, Franco A, Vázquez-Marín B, Prieto-Ruiz F, Soto T, Pérez P, Madrid M, Cansado J",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "11350031",
+   "cite": "Habara et al. 2001 RNA",
+   "title": "Mutation in the prp12+ gene encoding a homolog of SAP130/SF3b130 causes differential inhibition of pre-mRNA splicing and arrest of cell-cycle progression in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1017/s1355838201001200",
+   "first": "Habara",
+   "year": "2001",
+   "authors": "Habara Y, Urushiyama S, Shibuya T, Ohshima Y, Tani T",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -4265,6 +4530,18 @@
    ]
   },
   {
+   "pmid": "12456722",
+   "cite": "Hou et al. 2003 J Cell Sci",
+   "title": "Mob2p interacts with the protein kinase Orb6p to promote coordination of cell polarity with cell cycle progression",
+   "url": "https://doi.org/10.1242/jcs.00206",
+   "first": "Hou",
+   "year": "2003",
+   "authors": "Hou MC, Wiley DJ, Verde F, McCollum D",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "15060149",
    "cite": "Hou et al. 2004 Mol Cell Biol",
    "title": "Initiation of cytokinesis is controlled through multiple modes of regulation of the Sid2p-Mob1p kinase complex",
@@ -4344,6 +4621,18 @@
    "first": "Huang",
    "year": "2002",
    "authors": "Huang T, Vilardell J, Query CC",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "12682361",
+   "cite": "Huang et al. 2003 Nucleic Acids Res",
+   "title": "The fission yeast TFIIB-related factor limits RNA polymerase III to a TATA-dependent pathway of TBP recruitment",
+   "url": "https://doi.org/10.1093/nar/gkg301",
+   "first": "Huang",
+   "year": "2003",
+   "authors": "Huang Y, McGillicuddy E, Weindel M, Dong S, Maraia RJ",
    "used": [
     "literature"
    ]
@@ -4518,6 +4807,30 @@
    ]
   },
   {
+   "pmid": "10628857",
+   "cite": "Imazawa et al. 1999 Mol Gen Genet",
+   "title": "Isolation and characterization of the fission yeast gene rpa42+, which encodes a subunit shared by RNA polymerases I and III",
+   "url": "https://doi.org/10.1007/pl00013818",
+   "first": "Imazawa",
+   "year": "1999",
+   "authors": "Imazawa Y, Imai K, Fukushima A, Hisatake K, Muramatsu M, Nogi Y",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "15647272",
+   "cite": "Imazawa et al. 2005 J Biol Chem",
+   "title": "The fission yeast protein Ker1p is an ortholog of RNA polymerase I subunit A14 in Saccharomyces cerevisiae and is required for stable association of Rrn3p and RPA21 in RNA polymerase I",
+   "url": "https://doi.org/10.1074/jbc.M411150200",
+   "first": "Imazawa",
+   "year": "2005",
+   "authors": "Imazawa Y, Hisatake K, Mitsuzawa H, Matsumoto M, Tsukui T, Nakagawa K, Nakadai T, Shimada M, Ishihama A, Nogi Y",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "34086083",
    "cite": "Inamura et al. 2021 Curr Genet",
    "title": "Expression of Mug14 is regulated by the transcription factor Rst2 through the cAMP-dependent protein kinase pathway in Schizosaccharomyces pombe",
@@ -4574,6 +4887,18 @@
    "first": "Ishida",
    "year": "2013",
    "authors": "Ishida M, Tomomari T, Kanzaki T, Abe T, Oka T, Yohda M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "9642054",
+   "cite": "Ishiguro et al. 1998 J Mol Biol",
+   "title": "Two large subunits of the fission yeast RNA polymerase II provide platforms for the assembly of small subunits",
+   "url": "https://doi.org/10.1006/jmbi.1998.1823",
+   "first": "Ishiguro",
+   "year": "1998",
+   "authors": "Ishiguro A, Kimura M, Yasui K, Iwata A, Ueda S, Ishihama A",
    "used": [
     "literature"
    ]
@@ -4820,6 +5145,18 @@
    ]
   },
   {
+   "pmid": "27325741",
+   "cite": "Jensen et al. 2016 Nucleic Acids Res",
+   "title": "Ctp1-dependent clipping and resection of DNA double-strand breaks by Mre11 endonuclease complex are not genetically separable",
+   "url": "https://doi.org/10.1093/nar/gkw557",
+   "first": "Jensen",
+   "year": "2016",
+   "authors": "Jensen KL, Russell P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "11350071",
    "cite": "Jeong et al. 2001 Biochem Biophys Res Commun",
    "title": "Characterization of the manganese-containing superoxide dismutase and its gene regulation in stress response of Schizosaccharomyces pombe",
@@ -5000,6 +5337,18 @@
    ]
   },
   {
+   "pmid": "11313455",
+   "cite": "Kai et al. 2001 Mol Cell Biol",
+   "title": "Fission yeast Rad17 associates with chromatin in response to aberrant genomic structures",
+   "url": "https://doi.org/10.1128/MCB.21.10.3289-3301.2001",
+   "first": "Kai",
+   "year": "2001",
+   "authors": "Kai M, Tanaka H, Wang TS",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "12514100",
    "cite": "Kai et al. 2003 Genes Dev",
    "title": "Checkpoint activation regulates mutagenic translesion synthesis",
@@ -5009,6 +5358,18 @@
    "authors": "Kai M, Wang TS",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "14643429",
+   "cite": "Kai et al. 2003 Mutat Res",
+   "title": "Checkpoint responses to replication stalling: inducing tolerance and preventing mutagenesis",
+   "url": "https://doi.org/10.1016/j.mrfmmm.2003.08.010",
+   "first": "Kai",
+   "year": "2003",
+   "authors": "Kai M, Wang TS",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -5067,6 +5428,18 @@
    "first": "Kanai",
    "year": "2005",
    "authors": "Kanai M, Kume K, Miyahara K, Sakai K, Nakamura K, Leonhard K, Wiley DJ, Verde F, Toda T, Hirata D",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "10880469",
+   "cite": "Kang et al. 2000 Genetics",
+   "title": "Genetic analyses of Schizosaccharomyces pombe dna2(+) reveal that dna2 plays an essential role in Okazaki fragment metabolism",
+   "url": "https://doi.org/10.1093/genetics/155.3.1055",
+   "first": "Kang",
+   "year": "2000",
+   "authors": "Kang HY, Choi E, Bae SH, Lee KH, Gim BS, Kim HD, Park C, MacNeill SA, Seo YS",
    "used": [
     "literature"
    ]
@@ -5376,6 +5749,18 @@
    ]
   },
   {
+   "pmid": "26670050",
+   "cite": "Kilchert et al. 2015 Cell Rep",
+   "title": "Regulation of mRNA Levels by Decay-Promoting Introns that Recruit the Exosome Specificity Factor Mmi1",
+   "url": "https://doi.org/10.1016/j.celrep.2015.11.026",
+   "first": "Kilchert",
+   "year": "2015",
+   "authors": "Kilchert C, Wittmann S, Passoni M, Shah S, Granneman S, Vasiljeva L",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "11389855",
    "cite": "Kim et al. 2001 Mol Cell",
    "title": "Genetic and molecular characterization of Skb15, a highly conserved inhibitor of the fission yeast PAK, Shk1",
@@ -5618,6 +6003,18 @@
    ]
   },
   {
+   "pmid": "31472097",
+   "cite": "Kim et al. 2020 FEBS J",
+   "title": "The role of Rsv1 in the transcriptional regulation of genes involved in sugar metabolism for long-term survival",
+   "url": "https://doi.org/10.1111/febs.15052",
+   "first": "Kim",
+   "year": "2020",
+   "authors": "Kim EJ, Cho YJ, Chung WH, Roe JH",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "31719112",
    "cite": "Kim et al. 2020 G3 (Bethesda)",
    "title": "Checkpoint Regulation of Nuclear Tos4 Defines S Phase Arrest in Fission Yeast",
@@ -5652,6 +6049,30 @@
    "used": [
     "literature",
     "expression"
+   ]
+  },
+  {
+   "pmid": "9325316",
+   "cite": "Kimura et al. 1997 J Biol Chem",
+   "title": "RNA polymerase II subunits 2, 3, and 11 form a core subassembly with DNA binding activity",
+   "url": "https://doi.org/10.1074/jbc.272.41.25851",
+   "first": "Kimura",
+   "year": "1997",
+   "authors": "Kimura M, Ishiguro A, Ishihama A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "10648788",
+   "cite": "Kimura et al. 2000 Nucleic Acids Res",
+   "title": "Involvement of multiple subunit-subunit contacts in the assembly of RNA polymerase II",
+   "url": "https://doi.org/10.1093/nar/28.4.952",
+   "first": "Kimura",
+   "year": "2000",
+   "authors": "Kimura M, Ishihama A",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -5710,6 +6131,18 @@
    "first": "Kitagawa",
    "year": "2014",
    "authors": "Kitagawa T, Ishii K, Takeda K, Matsumoto T",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "12750522",
+   "cite": "Kitajima et al. 2003 Science",
+   "title": "Distinct cohesin complexes organize meiotic chromosome domains",
+   "url": "https://doi.org/10.1126/science.1083634",
+   "first": "Kitajima",
+   "year": "2003",
+   "authors": "Kitajima TS, Yokobayashi S, Yamamoto M, Watanabe Y",
    "used": [
     "literature"
    ]
@@ -6127,6 +6560,18 @@
    ]
   },
   {
+   "pmid": "21727087",
+   "cite": "Kühl et al. 2011 Nucleic Acids Res",
+   "title": "A genome wide study in fission yeast reveals nine PPR proteins that regulate mitochondrial gene expression",
+   "url": "https://doi.org/10.1093/nar/gkr511",
+   "first": "Kühl",
+   "year": "2011",
+   "authors": "Kühl I, Dujeancourt L, Gaisne M, Herbert CJ, Bonnefoy N",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "10593913",
    "cite": "Labbé et al. 1999 J Biol Chem",
    "title": "A copper-sensing transcription factor regulates iron uptake genes in Schizosaccharomyces pombe",
@@ -6454,6 +6899,18 @@
    ]
   },
   {
+   "pmid": "33223513",
+   "cite": "Lee et al. 2021 Biomol Ther (Seoul)",
+   "title": "Systematic Target Screening Revealed That Tif302 Could Be an Off-Target of the Antifungal Terbinafine in Fission Yeast",
+   "url": "https://doi.org/10.4062/biomolther.2020.166",
+   "first": "Lee",
+   "year": "2021",
+   "authors": "Lee S, Nam M, Lee AR, Lee J, Woo J, Kang NS, Balupuri A, Lee M, Kim SY, Ro H, Choi YW, Kim DU, Hoe KL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "37395447",
    "cite": "Lee et al. 2023 Nucleic Acids Res",
    "title": "Hop2-Mnd1 and Swi5-Sfr1 stimulate Dmc1 filament assembly using distinct mechanisms",
@@ -6658,6 +7115,18 @@
    ]
   },
   {
+   "pmid": "22761595",
+   "cite": "Lin et al. 2012 PLoS Genet",
+   "title": "The Rad4(TopBP1) ATR-activation domain functions in G1/S phase in a chromatin-dependent manner",
+   "url": "https://doi.org/10.1371/journal.pgen.1002801",
+   "first": "Lin",
+   "year": "2012",
+   "authors": "Lin SJ, Wardlaw CP, Morishita T, Miyabe I, Chahwan C, Caspari T, Schmidt U, Carr AM, Garcia V",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "23912279",
    "cite": "Liszczak et al. 2013 Nat Struct Mol Biol",
    "title": "Molecular basis for N-terminal acetylation by the heterodimeric NatA complex",
@@ -6689,6 +7158,18 @@
    "first": "Liu",
    "year": "2015",
    "authors": "Liu XM, Sun LL, Hu W, Ding YH, Dong MQ, Du LL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "27902423",
+   "cite": "Liu et al. 2017 Microbiology (Reading)",
+   "title": "Characterization of cis-elements in the promoter of trz2 encoding Schizosaccharomyces pombe mitochondrial tRNA 3'-end processing enzyme",
+   "url": "https://doi.org/10.1099/mic.0.000398",
+   "first": "Liu",
+   "year": "2017",
+   "authors": "Liu J, Huang L, Wang Y, Huang Y",
    "used": [
     "literature"
    ]
@@ -6874,6 +7355,30 @@
    ]
   },
   {
+   "pmid": "25414342",
+   "cite": "Lorenz et al. 2014 Nucleic Acids Res",
+   "title": "Rad51/Dmc1 paralogs and mediators oppose DNA helicases to limit hybrid DNA formation and promote crossovers during meiotic recombination",
+   "url": "https://doi.org/10.1093/nar/gku1219",
+   "first": "Lorenz",
+   "year": "2014",
+   "authors": "Lorenz A, Mehats A, Osman F, Whitby MC",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "25398909",
+   "cite": "Lorenzi et al. 2015 EMBO J",
+   "title": "Fission yeast Cactin restricts telomere transcription and elongation by controlling Rap1 levels",
+   "url": "https://doi.org/10.15252/embj.201489559",
+   "first": "Lorenzi",
+   "year": "2015",
+   "authors": "Lorenzi LE, Bah A, Wischnewski H, Shchepachev V, Soneson C, Santagostino M, Azzalin CM",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "22665807",
    "cite": "Lu et al. 2012 Proc Natl Acad Sci U S A",
    "title": "Multisite phosphoregulation of Cdc25 activity refines the mitotic entrance and exit switches",
@@ -7026,6 +7531,18 @@
    "first": "Ma",
    "year": "2010",
    "authors": "Ma Y, Sugiura R, Zhang L, Zhou X, Takeuchi M, He Y, Kuno T",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "21811607",
+   "cite": "Ma et al. 2011 PLoS One",
+   "title": "Transient receptor potential (TRP) and Cch1-Yam8 channels play key roles in the regulation of cytoplasmic Ca2+ in fission yeast",
+   "url": "https://doi.org/10.1371/journal.pone.0022421",
+   "first": "Ma",
+   "year": "2011",
+   "authors": "Ma Y, Sugiura R, Koike A, Ebina H, Sio SO, Kuno T",
    "used": [
     "literature"
    ]
@@ -7214,6 +7731,18 @@
    ]
   },
   {
+   "pmid": "18334479",
+   "cite": "Malay et al. 2008 J Biol Chem",
+   "title": "Crystal structures of fission yeast histone chaperone Asf1 complexed with the Hip1 B-domain or the Cac2 C terminus",
+   "url": "https://doi.org/10.1074/jbc.M800594200",
+   "first": "Malay",
+   "year": "2008",
+   "authors": "Malay AD, Umehara T, Matsubara-Malay K, Padmanabhan B, Yokoyama S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "37298423",
    "cite": "Maldonado et al. 2023 Int J Mol Sci",
    "title": "The Product of the Fission Yeast fhl1 Gene Binds to the HomolE Box and Activates In Vitro Transcription of Ribosomal Protein Genes",
@@ -7235,6 +7764,18 @@
    "authors": "Malecki M, Kamrad S, Ralser M, Bähler J",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "16997270",
+   "cite": "Mamnun et al. 2006 Biochem Biophys Res Commun",
+   "title": "Fission yeast Mcl1 interacts with SCF(Pof3) and is required for centromere formation",
+   "url": "https://doi.org/10.1016/j.bbrc.2006.09.024",
+   "first": "Mamnun",
+   "year": "2006",
+   "authors": "Mamnun YM, Katayama S, Toda T",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -7310,6 +7851,18 @@
    ]
   },
   {
+   "pmid": "31514053",
+   "cite": "Marte et al. 2020 Redox Biol",
+   "title": "Identification of ubiquitin-proteasome system components affecting the degradation of the transcription factor Pap1",
+   "url": "https://doi.org/10.1016/j.redox.2019.101305",
+   "first": "Marte",
+   "year": "2020",
+   "authors": "Marte L, Boronat S, García-Santamarina S, Ayté J, Kitamura K, Hidalgo E",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "12713814",
    "cite": "Marti et al. 2003 DNA Repair (Amst)",
    "title": "Different frameshift mutation spectra in non-repetitive DNA of MutSalpha- and MutLalpha-deficient fission yeast cells",
@@ -7317,6 +7870,18 @@
    "first": "Marti",
    "year": "2003",
    "authors": "Marti TM, Mansour AA, Lehmann E, Fleck O",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "14752051",
+   "cite": "Martin et al. 2004 Nucleic Acids Res",
+   "title": "Functional analysis of subcellular localization and protein-protein interaction sequences in the essential DNA ligase I protein of fission yeast",
+   "url": "https://doi.org/10.1093/nar/gkh199",
+   "first": "Martin",
+   "year": "2004",
+   "authors": "Martin IV, MacNeill SA",
    "used": [
     "literature"
    ]
@@ -7367,6 +7932,30 @@
    "authors": "Martín V, Ribas JC, Carnero E, Durán A, Sánchez Y",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "16407405",
+   "cite": "Martín et al. 2006 Mol Biol Cell",
+   "title": "Cip1 and Cip2 are novel RNA-recognition-motif proteins that counteract Csx1 function during oxidative stress",
+   "url": "https://doi.org/10.1091/mbc.e05-09-0847",
+   "first": "Martín",
+   "year": "2006",
+   "authors": "Martín V, Rodríguez-Gabriel MA, McDonald WH, Watt S, Yates JR 3rd, Bähler J, Russell P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "16710300",
+   "cite": "Martín et al. 2006 EMBO J",
+   "title": "Sws1 is a conserved regulator of homologous recombination in eukaryotic cells",
+   "url": "https://doi.org/10.1038/sj.emboj.7601141",
+   "first": "Martín",
+   "year": "2006",
+   "authors": "Martín V, Chahwan C, Gao H, Blais V, Wohlschlegel J, Yates JR 3rd, McGowan CH, Russell P",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -7449,6 +8038,18 @@
    "first": "Matia-González",
    "year": "2013",
    "authors": "Matia-González AM, Hasan A, Moe GH, Mata J, Rodríguez-Gabriel MA",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "22042869",
+   "cite": "Matsuda et al. 2011 Proc Natl Acad Sci U S A",
+   "title": "A homolog of male sex-determining factor SRY cooperates with a transposon-derived CENP-B protein to control sex-specific directed recombination",
+   "url": "https://doi.org/10.1073/pnas.1109988108",
+   "first": "Matsuda",
+   "year": "2011",
+   "authors": "Matsuda E, Sugioka-Sugiyama R, Mizuguchi T, Mehta S, Cui B, Grewal SI",
    "used": [
     "literature"
    ]
@@ -7647,6 +8248,30 @@
    ]
   },
   {
+   "pmid": "39328910",
+   "cite": "Mbuya et al. 2024 Front Microbiol",
+   "title": "The Schizosaccharomyces pombe ornithine-N(5)-oxygenase Sib2 interacts with the N(5)-transacetylase Sib3 in the ferrichrome biosynthetic pathway",
+   "url": "https://doi.org/10.3389/fmicb.2024.1467397",
+   "first": "Mbuya",
+   "year": "2024",
+   "authors": "Mbuya B, Plante S, Ammar F, Brault A, Labbé S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "10409726",
+   "cite": "McDonald et al. 1999 Mol Cell Biol",
+   "title": "Myb-related fission yeast cdc5p is a component of a 40S snRNP-containing complex and is essential for pre-mRNA splicing",
+   "url": "https://doi.org/10.1128/MCB.19.8.5352",
+   "first": "McDonald",
+   "year": "1999",
+   "authors": "McDonald WH, Ohi R, Smelkova N, Frendewey D, Gould KL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "25303777",
    "cite": "McDonald et al. 2014 DNA Repair (Amst)",
    "title": "The Pif1 family helicase Pfh1 facilitates telomere replication and has an RPA-dependent role during telomere lengthening",
@@ -7719,6 +8344,18 @@
    ]
   },
   {
+   "pmid": "12930957",
+   "cite": "Meister et al. 2003 Nucleic Acids Res",
+   "title": "Nuclear factories for signalling and repairing DNA double strand breaks in living fission yeast",
+   "url": "https://doi.org/10.1093/nar/gkg719",
+   "first": "Meister",
+   "year": "2003",
+   "authors": "Meister P, Poidevin M, Francesconi S, Tratner I, Zarzov P, Baldacci G",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "34718729",
    "cite": "Meldal et al. 2022 Nucleic Acids Res",
    "title": "Complex Portal 2022: new curation frontiers",
@@ -7778,6 +8415,18 @@
    "used": [
     "literature",
     "expression"
+   ]
+  },
+  {
+   "pmid": "14655046",
+   "cite": "Miki et al. 2004 Mol Genet Genomics",
+   "title": "Two-hybrid search for proteins that interact with Sad1 and Kms1, two membrane-bound components of the spindle pole body in fission yeast",
+   "url": "https://doi.org/10.1007/s00438-003-0938-8",
+   "first": "Miki",
+   "year": "2004",
+   "authors": "Miki F, Kurabayashi A, Tange Y, Okazaki K, Shimanuki M, Niwa O",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -7841,6 +8490,18 @@
    ]
   },
   {
+   "pmid": "15483052",
+   "cite": "Minoda et al. 2005 Mol Biol Cell",
+   "title": "BAF53/Arp4 homolog Alp5 in fission yeast is required for histone H4 acetylation, kinetochore-spindle attachment, and gene silencing at centromere",
+   "url": "https://doi.org/10.1091/mbc.e04-06-0519",
+   "first": "Minoda",
+   "year": "2005",
+   "authors": "Minoda A, Saitoh S, Takahashi K, Toda T",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "9099890",
    "cite": "Mita et al. 1997 Gene",
    "title": "Comprehensive cloning of Schizosaccharomyces pombe genes encoding translation elongation factors",
@@ -7850,6 +8511,30 @@
    "authors": "Mita K, Morimyo M, Ito K, Sugaya K, Ebihara K, Hongo E, Higashi T, Hirayama Y, Nakamura Y",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "12907709",
+   "cite": "Mitsuzawa et al. 2003 Nucleic Acids Res",
+   "title": "Rpb7 subunit of RNA polymerase II interacts with an RNA-binding protein involved in processing of transcripts",
+   "url": "https://doi.org/10.1093/nar/gkg688",
+   "first": "Mitsuzawa",
+   "year": "2003",
+   "authors": "Mitsuzawa H, Kanda E, Ishihama A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "15620689",
+   "cite": "Mitsuzawa et al. 2005 FEBS Lett",
+   "title": "Glyceraldehyde-3-phosphate dehydrogenase and actin associate with RNA polymerase II and interact with its Rpb7 subunit",
+   "url": "https://doi.org/10.1016/j.febslet.2004.11.045",
+   "first": "Mitsuzawa",
+   "year": "2005",
+   "authors": "Mitsuzawa H, Kimura M, Kanda E, Ishihama A",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -7896,6 +8581,30 @@
    "first": "Miyoshi",
    "year": "2012",
    "authors": "Miyoshi T, Ito M, Kugou K, Yamada S, Furuichi M, Oda A, Yamada T, Hirota K, Masai H, Ohta K",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "14739927",
+   "cite": "Mochida et al. 2004 EMBO J",
+   "title": "Regulation of checkpoint kinases through dynamic interaction with Crb2",
+   "url": "https://doi.org/10.1038/sj.emboj.7600018",
+   "first": "Mochida",
+   "year": "2004",
+   "authors": "Mochida S, Esashi F, Aono N, Tamai K, O'Connell MJ, Yanagida M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "36797353",
+   "cite": "Moe et al. 2023 Commun Chem",
+   "title": "Cryo-EM structure and function of S. pombe complex IV with bound respiratory supercomplex factor",
+   "url": "https://doi.org/10.1038/s42004-023-00827-3",
+   "first": "Moe",
+   "year": "2023",
+   "authors": "Moe A, Ädelroth P, Brzezinski P, Näsvik Öjemyr L",
    "used": [
     "literature"
    ]
@@ -8348,6 +9057,18 @@
    ]
   },
   {
+   "pmid": "12130537",
+   "cite": "Nakagawa et al. 2002 Genes Dev",
+   "title": "Fission yeast CENP-B homologs nucleate centromeric heterochromatin by promoting heterochromatin-specific histone tail modifications",
+   "url": "https://doi.org/10.1101/gad.997702",
+   "first": "Nakagawa",
+   "year": "2002",
+   "authors": "Nakagawa H, Lee JK, Hurwitz J, Allshire RC, Nakayama J, Grewal SI, Tanaka K, Murakami Y",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "11739793",
    "cite": "Nakamura et al. 2001 Mol Biol Cell",
    "title": "The Schizosaccharomyces pombe spo3+ gene is required for assembly of the forespore membrane and genetically interacts with psy1(+)-encoding syntaxin-like protein",
@@ -8543,6 +9264,18 @@
    ]
   },
   {
+   "pmid": "42212438",
+   "cite": "Nakase et al. 2026 J Cell Sci",
+   "title": "Multiple ammonium transporters in fission yeast are coordinated by transcriptional and localization regulation in response to nitrogen starvation",
+   "url": "https://doi.org/10.1242/jcs.264532",
+   "first": "Nakase",
+   "year": "2026",
+   "authors": "Nakase Y, Ng SL, Tan ACW, Shibatani A, Yomogita T, Morozumi Y, Watanabe D, Takagi H, Shiozaki K",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "7588609",
    "cite": "Nakashima et al. 1995 EMBO J",
    "title": "Fission yeast Rep2 is a putative transcriptional activator subunit for the cell cycle 'start' function of Res2-Cdc10",
@@ -8586,6 +9319,18 @@
    "first": "Nakashima",
    "year": "2014",
    "authors": "Nakashima A, Kamada S, Tamanoi F, Kikkawa U",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "12773392",
+   "cite": "Nakayama et al. 2003 EMBO J",
+   "title": "Alp13, an MRG family protein, is a component of fission yeast Clr6 histone deacetylase required for genomic integrity",
+   "url": "https://doi.org/10.1093/emboj/cdg248",
+   "first": "Nakayama",
+   "year": "2003",
+   "authors": "Nakayama J, Xiao G, Noma K, Malikzay A, Bjerling P, Ekwall K, Kobayashi R, Grewal SI",
    "used": [
     "literature"
    ]
@@ -8687,6 +9432,18 @@
    ]
   },
   {
+   "pmid": "17264129",
+   "cite": "Newo et al. 2007 Nucleic Acids Res",
+   "title": "Proteomic analysis of the U1 snRNP of Schizosaccharomyces pombe reveals three essential organism-specific proteins",
+   "url": "https://doi.org/10.1093/nar/gkl1144",
+   "first": "Newo",
+   "year": "2007",
+   "authors": "Newo AN, Lützelberger M, Bottner CA, Wehland J, Wissing J, Jänsch L, Käufer NF",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "10398679",
    "cite": "Nguyen et al. 1999 Genes Dev",
    "title": "Heat-shock-induced activation of stress MAP kinase is regulated by threonine- and tyrosine-specific phosphatases",
@@ -8694,6 +9451,18 @@
    "first": "Nguyen",
    "year": "1999",
    "authors": "Nguyen AN, Shiozaki K",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "17450151",
+   "cite": "Nicolas et al. 2007 Nat Struct Mol Biol",
+   "title": "Distinct roles of HDAC complexes in promoter silencing, antisense suppression and DNA damage protection",
+   "url": "https://doi.org/10.1038/nsmb1239",
+   "first": "Nicolas",
+   "year": "2007",
+   "authors": "Nicolas E, Yamada T, Cam HP, Fitzgerald PC, Kobayashi R, Grewal SI",
    "used": [
     "literature"
    ]
@@ -8719,6 +9488,7 @@
    "year": "1996",
    "authors": "Niederberger C, Fankhauser H, Edenharter E, Schweingruber ME",
    "used": [
+    "literature",
     "expression"
    ]
   },
@@ -8826,6 +9596,18 @@
    "first": "Noguchi",
    "year": "2019",
    "authors": "Noguchi C, Singh T, Ziegler MA, Peake JD, Khair L, Aza A, Nakamura TM, Noguchi E",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "11780129",
+   "cite": "Nonaka et al. 2002 Nat Cell Biol",
+   "title": "Recruitment of cohesin to heterochromatic regions by Swi6/HP1 in fission yeast",
+   "url": "https://doi.org/10.1038/ncb739",
+   "first": "Nonaka",
+   "year": "2002",
+   "authors": "Nonaka N, Kitajima T, Yokobayashi S, Xiao G, Yamamoto M, Grewal SI, Watanabe Y",
    "used": [
     "literature"
    ]
@@ -8960,6 +9742,18 @@
    "authors": "Ogata T, Senoo T, Kawano S, Ikeda S",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "12088152",
+   "cite": "Ohi et al. 2002 RNA",
+   "title": "Characterization of interactions among the Cef1p-Prp19p-associated splicing complex",
+   "url": "https://doi.org/10.1017/s1355838202025050",
+   "first": "Ohi",
+   "year": "2002",
+   "authors": "Ohi MD, Gould KL",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -9339,6 +10133,18 @@
    ]
   },
   {
+   "pmid": "38376141",
+   "cite": "Ouasti et al. 2024 Elife",
+   "title": "Disordered regions and folded modules in CAF-1 promote histone deposition in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.7554/eLife.91461",
+   "first": "Ouasti",
+   "year": "2024",
+   "authors": "Ouasti F, Audin M, Fréon K, Quivy JP, Tachekort M, Cesard E, Thureau A, Ropars V, Fernández Varela P, Moal G, Soumana Adamou I, Uryga A, Legrand P, Andreani J, Guerois R, Almouzni G, Lambert S, Ochsenbein F",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "33070389",
    "cite": "Oughtred et al. 2021 Protein Sci",
    "title": "The BioGRID database: A comprehensive biomedical resource of curated protein, genetic, and chemical interactions",
@@ -9375,6 +10181,18 @@
    ]
   },
   {
+   "pmid": "19109429",
+   "cite": "Pai et al. 2009 Mol Biol Cell",
+   "title": "GINS inactivation phenotypes reveal two pathways for chromatin association of replicative alpha and epsilon DNA polymerases in fission yeast",
+   "url": "https://doi.org/10.1091/mbc.e08-04-0429",
+   "first": "Pai",
+   "year": "2009",
+   "authors": "Pai CC, García I, Wang SW, Cotterill S, Macneill SA, Kearsey SE",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24909977",
    "cite": "Pai et al. 2014 Nat Commun",
    "title": "A histone H3K36 chromatin switch coordinates DNA double-strand break repair pathway choice",
@@ -9406,6 +10224,18 @@
    "first": "Pan",
    "year": "2021",
    "authors": "Pan ZQ, Du LL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "42049898",
+   "cite": "Pan et al. 2026 EMBO Rep",
+   "title": "RNase P/MRP subunits chaperone telomerase holoenzyme assembly in fission yeast",
+   "url": "https://doi.org/10.1038/s44319-026-00782-9",
+   "first": "Pan",
+   "year": "2026",
+   "authors": "Pan L, Patterson V, Möckel MM, Helston RM, Wellinger RJ, Zappulla DC, Baumann P",
    "used": [
     "literature"
    ]
@@ -9884,6 +10714,18 @@
    ]
   },
   {
+   "pmid": "38778742",
+   "cite": "Ping et al. 2024 Mol Microbiol",
+   "title": "The flavohemoglobin Yhb1 is a new interacting partner of the heme transporter Str3",
+   "url": "https://doi.org/10.1111/mmi.15281",
+   "first": "Ping",
+   "year": "2024",
+   "authors": "Ping FLY, Vahsen T, Brault A, Néré R, Labbé S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24569997",
    "cite": "Plante et al. 2014 J Biol Chem",
    "title": "Characterization of Schizosaccharomyces pombe copper transporter proteins in meiotic and sporulating cells",
@@ -10223,6 +11065,18 @@
    ]
   },
   {
+   "pmid": "42291817",
+   "cite": "Rasheed et al. 2026 Biotechnol Rep (Amst)",
+   "title": "Nanobody-based analysis of RhoGTPase stress response in Schizosaccharomyces pombe: Role of mtl2",
+   "url": "https://doi.org/10.1016/j.btre.2026.e00963",
+   "first": "Rasheed",
+   "year": "2026",
+   "authors": "Rasheed N, Ali X, Ali T, Muhammad F, Rasheed MA",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "10617667",
    "cite": "Rasmussen 2000 J Biol Chem",
    "title": "Cloning of a calmodulin kinase I homologue from Schizosaccharomyces pombe",
@@ -10415,6 +11269,18 @@
    ]
   },
   {
+   "pmid": "20661445",
+   "cite": "Rozenzhak et al. 2010 PLoS Genet",
+   "title": "Rad3 decorates critical chromosomal domains with gammaH2A to protect genome integrity during S-Phase in fission yeast",
+   "url": "https://doi.org/10.1371/journal.pgen.1001032",
+   "first": "Rozenzhak",
+   "year": "2010",
+   "authors": "Rozenzhak S, Mejía-Ramírez E, Williams JS, Schaffer L, Hammond JA, Head SR, Russell P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "33313903",
    "cite": "Rubio et al. 2021 Nucleic Acids Res",
    "title": "Ribosome profiling reveals ribosome stalling on tryptophan codons and ribosome queuing upon oxidative stress in fission yeast",
@@ -10494,6 +11360,18 @@
    "first": "Sadeghi",
    "year": "2015",
    "authors": "Sadeghi L, Prasad P, Ekwall K, Cohen A, Svensson JP",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "14519123",
+   "cite": "Saiki et al. 2003 Eur J Biochem",
+   "title": "Fission yeast decaprenyl diphosphate synthase consists of Dps1 and the newly characterized Dlp1 protein in a novel heterotetrameric structure",
+   "url": "https://doi.org/10.1046/j.1432-1033.2003.03804.x",
+   "first": "Saiki",
+   "year": "2003",
+   "authors": "Saiki R, Nagata A, Uchida N, Kainou T, Matsuda H, Kawamukai M",
    "used": [
     "literature"
    ]
@@ -10693,6 +11571,18 @@
    ]
   },
   {
+   "pmid": "31276588",
+   "cite": "Sanchez et al. 2019 Nucleic Acids Res",
+   "title": "Inositol pyrophosphates impact phosphate homeostasis via modulation of RNA 3' processing and transcription termination",
+   "url": "https://doi.org/10.1093/nar/gkz567",
+   "first": "Sanchez",
+   "year": "2019",
+   "authors": "Sanchez AM, Garg A, Shuman S, Schwer B",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "16079915",
    "cite": "Sanchez-Perez et al. 2005 EMBO J",
    "title": "The DASH complex and Klp5/Klp6 kinesin coordinate bipolar chromosome attachment in fission yeast",
@@ -10846,6 +11736,7 @@
    "year": "1997",
    "authors": "Schmidt S, Hofmann K, Simanis V",
    "used": [
+    "literature",
     "expression"
    ]
   },
@@ -10954,6 +11845,18 @@
    "first": "Seino",
    "year": "2003",
    "authors": "Seino H, Kishi T, Nishitani H, Yamao F",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "36361590",
+   "cite": "Selicky et al. 2022 Int J Mol Sci",
+   "title": "Defining the Functional Interactome of Spliceosome-Associated G-Patch Protein Gpl1 in the Fission Yeast Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.3390/ijms232112800",
+   "first": "Selicky",
+   "year": "2022",
+   "authors": "Selicky T, Jurcik M, Mikolaskova B, Pitelova A, Mayerova N, Kretova M, Osadska M, Jurcik J, Holic R, Kohutova L, Bellova J, Benko Z, Gregan J, Bagelova Polakova S, Barath P, Cipak L, Cipakova I",
    "used": [
     "literature"
    ]
@@ -11189,6 +12092,18 @@
    ]
   },
   {
+   "pmid": "7859738",
+   "cite": "Shiozaki et al. 1995 EMBO J",
+   "title": "Counteractive roles of protein phosphatase 2C (PP2C) and a MAP kinase kinase homolog in the osmoregulation of fission yeast",
+   "url": "https://doi.org/10.1002/j.1460-2075.1995.tb07025.x",
+   "first": "Shiozaki",
+   "year": "1995",
+   "authors": "Shiozaki K, Russell P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "8824587",
    "cite": "Shiozaki et al. 1996 Genes Dev",
    "title": "Conjugation, meiosis, and the osmotic stress response are regulated by Spc1 kinase through Atf1 transcription factor in fission yeast",
@@ -11198,6 +12113,18 @@
    "authors": "Shiozaki K, Russell P",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "32491985",
+   "cite": "Shipkovenska et al. 2020 Elife",
+   "title": "A conserved RNA degradation complex required for spreading and epigenetic inheritance of heterochromatin",
+   "url": "https://doi.org/10.7554/eLife.54341",
+   "first": "Shipkovenska",
+   "year": "2020",
+   "authors": "Shipkovenska G, Durango A, Kalocsay M, Gygi SP, Moazed D",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -11394,6 +12321,18 @@
    ]
   },
   {
+   "pmid": "16950927",
+   "cite": "Song et al. 2006 Eukaryot Cell",
+   "title": "Glutathione reductase and a mitochondrial thioredoxin play overlapping roles in maintaining iron-sulfur enzymes in fission yeast",
+   "url": "https://doi.org/10.1128/EC.00244-06",
+   "first": "Song",
+   "year": "2006",
+   "authors": "Song JY, Cha J, Lee J, Roe JH",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "18758731",
    "cite": "Song et al. 2008 J Microbiol",
    "title": "The role and regulation of Trxl, a cytosolic thioredoxin in Schizosaccharomyces pombe",
@@ -11428,6 +12367,18 @@
    "authors": "Song SH, Kim BM, Lim CJ, Song YS, Park EH",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "28567704",
+   "cite": "Sonkar et al. 2017 Mol Genet Genomics",
+   "title": "Fission yeast Ctf1, a cleavage and polyadenylation factor subunit is required for the maintenance of genomic integrity",
+   "url": "https://doi.org/10.1007/s00438-017-1329-x",
+   "first": "Sonkar",
+   "year": "2017",
+   "authors": "Sonkar A, Gaurav S, Ahmed S",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -11551,6 +12502,18 @@
    ]
   },
   {
+   "pmid": "20364342",
+   "cite": "Steiner et al. 2010 Curr Genet",
+   "title": "Functional interactions among members of the meiotic initiation complex in fission yeast",
+   "url": "https://doi.org/10.1007/s00294-010-0296-0",
+   "first": "Steiner",
+   "year": "2010",
+   "authors": "Steiner S, Kohli J, Ludin K",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "9034336",
    "cite": "Stern et al. 1997 EMBO J",
    "title": "Fission yeast pheromone blocks S-phase by inhibiting the G1 cyclin B-p34cdc2 kinase",
@@ -11624,6 +12587,18 @@
    ]
   },
   {
+   "pmid": "15701794",
+   "cite": "Stolz et al. 2005 Eukaryot Cell",
+   "title": "Amiloride uptake and toxicity in fission yeast are caused by the pyridoxine transporter encoded by bsu1+ (car1+)",
+   "url": "https://doi.org/10.1128/EC.4.2.319-326.2005",
+   "first": "Stolz",
+   "year": "2005",
+   "authors": "Stolz J, Wöhrmann HJ, Vogl C",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "15533439",
    "cite": "Stone et al. 2004 J Mol Biol",
    "title": "Uch2/Uch37 is the major deubiquitinating enzyme associated with the 26S proteasome in fission yeast",
@@ -11680,6 +12655,7 @@
    "year": "2015",
    "authors": "Su Y, Chen C, Huang L, Yan J, Huang Y",
    "used": [
+    "literature",
     "expression"
    ]
   },
@@ -11912,6 +12888,18 @@
    ]
   },
   {
+   "pmid": "24943839",
+   "cite": "Swartz et al. 2014 Mol Biol Cell",
+   "title": "A role for nuclear envelope-bridging complexes in homology-directed repair",
+   "url": "https://doi.org/10.1091/mbc.E13-10-0569",
+   "first": "Swartz",
+   "year": "2014",
+   "authors": "Swartz RK, Rodriguez EC, King MC",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "22451489",
    "cite": "Szilagyi et al. 2012 Mol Cell Biol",
    "title": "Cyclin-dependent kinase 8 regulates mitotic commitment in fission yeast",
@@ -12089,6 +13077,7 @@
    "year": "2007",
    "authors": "Takayama Y, Takahashi K",
    "used": [
+    "literature",
     "expression"
    ]
   },
@@ -12127,6 +13116,18 @@
    "used": [
     "literature",
     "expression"
+   ]
+  },
+  {
+   "pmid": "16096059",
+   "cite": "Takeda et al. 2005 Cell",
+   "title": "Regulation of nuclear proteasome by Rhp6/Ubc2 through ubiquitination and destruction of the sensor and anchor Cut8",
+   "url": "https://doi.org/10.1016/j.cell.2005.05.023",
+   "first": "Takeda",
+   "year": "2005",
+   "authors": "Takeda K, Yanagida M",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -12209,6 +13210,18 @@
    "first": "Tanaka",
    "year": "1993",
    "authors": "Tanaka K, Davey J, Imai Y, Yamamoto M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "10982385",
+   "cite": "Tanaka et al. 2000 Mol Biol Cell",
+   "title": "A pcl-like cyclin activates the Res2p-Cdc10p cell cycle \"start\" transcriptional factor complex in fission yeast",
+   "url": "https://doi.org/10.1091/mbc.11.9.2845",
+   "first": "Tanaka",
+   "year": "2000",
+   "authors": "Tanaka K, Okayama H",
    "used": [
     "literature"
    ]
@@ -12527,6 +13540,18 @@
    ]
   },
   {
+   "pmid": "12861005",
+   "cite": "Tomita et al. 2003 Mol Cell Biol",
+   "title": "Competition between the Rad50 complex and the Ku heterodimer reveals a role for Exo1 in processing double-strand breaks but not telomeres",
+   "url": "https://doi.org/10.1128/MCB.23.15.5186-5197.2003",
+   "first": "Tomita",
+   "year": "2003",
+   "authors": "Tomita K, Matsuura A, Caspari T, Carr AM, Akamatsu Y, Iwasaki H, Mizuno K, Ohta K, Uritani M, Ushimaru T, Yoshinaga K, Ueno M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "11069892",
    "cite": "Tomonaga et al. 2000 Genes Dev",
    "title": "Characterization of fission yeast cohesin: essential anaphase proteolysis of Rad21 phosphorylated in the S phase",
@@ -12710,6 +13735,18 @@
    ]
   },
   {
+   "pmid": "26147350",
+   "cite": "Uchiyama et al. 2015 PLoS One",
+   "title": "The Protein Level of Rev1, a TLS Polymerase in Fission Yeast, Is Strictly Regulated during the Cell Cycle and after DNA Damage",
+   "url": "https://doi.org/10.1371/journal.pone.0130000",
+   "first": "Uchiyama",
+   "year": "2015",
+   "authors": "Uchiyama M, Terunuma J, Hanaoka F",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "26804377",
    "cite": "Ukleja et al. 2016 Nat Commun",
    "title": "The architecture of the Schizosaccharomyces pombe CCR4-NOT complex",
@@ -12855,6 +13892,18 @@
    ]
   },
   {
+   "pmid": "9873063",
+   "cite": "Vancurova et al. 1999 J Biol Chem",
+   "title": "Regulation of phosphatidylinositol 4-phosphate 5-kinase from Schizosaccharomyces pombe by casein kinase I",
+   "url": "https://doi.org/10.1074/jbc.274.2.1147",
+   "first": "Vancurova",
+   "year": "1999",
+   "authors": "Vancurova I, Choi JH, Lin H, Kuret J, Vancura A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "10224084",
    "cite": "Vande et al. 1999 J Biol Chem",
    "title": "A fission yeast gene for mitochondrial sulfide oxidation",
@@ -12952,6 +14001,18 @@
    ]
   },
   {
+   "pmid": "42687857",
+   "cite": "Vickers et al. 2026 J Cell Sci",
+   "title": "Memory of growth promotes early Ras GTPase activation to establish dominance of inherited cell ends in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1242/jcs.264600",
+   "first": "Vickers",
+   "year": "2026",
+   "authors": "Vickers WH, Das ME",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "19328067",
    "cite": "Viladevall et al. 2009 Mol Cell",
    "title": "TFIIH and P-TEFb coordinate transcription with capping enzyme recruitment at specific genes in fission yeast",
@@ -13031,6 +14092,18 @@
    "first": "Wang",
    "year": "1998",
    "authors": "Wang W, Li P, Schettino A, Peng Z, McLeod M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "12930742",
+   "cite": "Wang et al. 2003 Genetics",
+   "title": "Rho3p regulates cell separation by modulating exocyst function in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1093/genetics/164.4.1323",
+   "first": "Wang",
+   "year": "2003",
+   "authors": "Wang H, Tang X, Balasubramanian MK",
    "used": [
     "literature"
    ]
@@ -13385,6 +14458,18 @@
    ]
   },
   {
+   "pmid": "8657565",
+   "cite": "Wentz-Hunter et al. 1996 Nucleic Acids Res",
+   "title": "The small subunit of the splicing factor U2AF is conserved in fission yeast",
+   "url": "https://doi.org/10.1093/nar/24.10.1849",
+   "first": "Wentz-Hunter",
+   "year": "1996",
+   "authors": "Wentz-Hunter K, Potashkin J",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24147005",
    "cite": "Weston et al. 2013 PLoS One",
    "title": "The coordination of cell growth during fission yeast mating requires Ras1-GTP hydrolysis",
@@ -13732,6 +14817,18 @@
    "authors": "Xu YJ, Davenport M, Kelly TJ",
    "used": [
     "expression"
+   ]
+  },
+  {
+   "pmid": "29735656",
+   "cite": "Xu et al. 2018 Proc Natl Acad Sci U S A",
+   "title": "Suppressor mutation analysis combined with 3D modeling explains cohesin's capacity to hold and release DNA",
+   "url": "https://doi.org/10.1073/pnas.1803564115",
+   "first": "Xu",
+   "year": "2018",
+   "authors": "Xu X, Kanai R, Nakazawa N, Wang L, Toyoshima C, Yanagida M",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -14143,6 +15240,18 @@
    ]
   },
   {
+   "pmid": "9548938",
+   "cite": "Yasui et al. 1998 Biochemistry",
+   "title": "Location of subunit-subunit contact sites on RNA polymerase II subunit 3 from the fission yeast Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1021/bi972939b",
+   "first": "Yasui",
+   "year": "1998",
+   "authors": "Yasui K, Ishiguro A, Ishihama A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "3142867",
    "cite": "Ye et al. 1988 J Bacteriol",
    "title": "Lysine biosynthesis pathway and biochemical blocks of lysine auxotrophs of Schizosaccharomyces pombe",
@@ -14343,6 +15452,18 @@
    "first": "Yue",
    "year": "2014",
    "authors": "Yue M, Zeng L, Singh A, Xu Y",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "25987607",
+   "cite": "Yukawa et al. 2015 J Cell Biol",
+   "title": "The Msd1-Wdr8-Pkl1 complex anchors microtubule minus ends to fission yeast spindle pole bodies",
+   "url": "https://doi.org/10.1083/jcb.201412111",
+   "first": "Yukawa",
+   "year": "2015",
+   "authors": "Yukawa M, Ikebe C, Toda T",
    "used": [
     "literature"
    ]
@@ -14572,6 +15693,18 @@
    "first": "Zhao",
    "year": "2003",
    "authors": "Zhao H, Tanaka K, Nogochi E, Nogochi C, Russell P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "27737912",
+   "cite": "Zhao et al. 2016 J Cell Sci",
+   "title": "Atg20- and Atg24-family proteins promote organelle autophagy in fission yeast",
+   "url": "https://doi.org/10.1242/jcs.194373",
+   "first": "Zhao",
+   "year": "2016",
+   "authors": "Zhao D, Liu XM, Yu ZQ, Sun LL, Xiong X, Dong MQ, Du LL",
    "used": [
     "literature"
    ]

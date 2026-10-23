@@ -1,4 +1,6 @@
 区分	上流	下流	種類	採用した作用	内容
+文献の遺伝子名	Dsc complex	sre2	activation		SGD で特定できない名前 Dsc complex（標準名に直す）: verified_sp_round4.csv
+文献の遺伝子名	mis13	condensin	localization		SGD で特定できない名前 condensin（標準名に直す）: verified_sp_round4.csv
 文献で誤りと確認	ATF1	STY1	転写制御以外	取り込まない	要旨: 低温ショックで Atf1 が Sty1 依存にリン酸化され、gpd1・ctt1・tps1・ntp1 の発現上昇を担う。Sty1 の活性化は Mcs4 と Wis1 に依存（12383265）（PMID: 12383265）
 文献で誤りと確認	MRC1	RAD3	転写制御以外	取り込まない	要旨: Rad3 と Tel1 が Mrc1 をリン酸化する。逆向きの記録は根拠なし（14585996）（PMID: 14585996）
 文献で誤りと確認	MRC1	TEL1	転写制御以外	取り込まない	要旨: Rad3 と Tel1 が Mrc1 をリン酸化する。逆向きの記録は根拠なし（14585996）（PMID: 14585996）
