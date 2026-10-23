@@ -55,21 +55,17 @@ def pombase_aliases() -> dict[str, set[str]]:
     """PomBase の遺伝子一覧（gene_IDs_names_products.tsv）: 遺伝子名・系統名・別名。"""
     raw = pd.read_csv(POMBASE, sep="\t", dtype=str, keep_default_na=False)
     out = {}
-    # ほかの遺伝子の正式名と同じ別名（bit2 の別名 bit61、bgs4 の別名 pbr1 など）は、その遺伝子の言及と取り違えるので使わない
-    official = {g.upper() for g in raw["gene_name"] if g}
     for r in raw[raw["gene_type"] == "protein coding gene"].itertuples(index=False):
-        names = {r.gene_name, r.gene_systematic_id} | {a.strip() for a in r.synonyms.split(",")
-                                                      if a.strip() and (a.strip().upper() not in official or a.strip().upper() == r.gene_name.upper())}
+        # 照合では、ほかの遺伝子の正式名と重なる別名も使う（Sty1 の旧名 Spc1 など。要旨を読んで確かめるので取り違えの害は小さい）。
+        # 事前検索（tools/prescreen_pairs.py）では使わない
+        names = {r.gene_name, r.gene_systematic_id} | {a.strip() for a in r.synonyms.split(",") if a.strip()}
         out[(r.gene_name or r.gene_systematic_id).upper()] = {n for n in names if len(n) >= 3}
     for key, g in complex_groups.groups().items():
         out[key] = set(g["aliases"]) | {g["label"]}
     if PROTEIN_NAMES.exists():   # 手で足した名前（PCNA → pcn1 など）と PomBase の別名（正式名と重なるものは除く）
         with open(PROTEIN_NAMES, encoding="utf-8") as f:
             for r in csv.DictReader(f):
-                n = r["name"].strip()
-                if n.upper() in official and n.upper() != r["gene"].strip().upper():
-                    continue
-                out.setdefault(r["gene"].strip().upper(), set()).add(n)
+                out.setdefault(r["gene"].strip().upper(), set()).add(r["name"].strip())
     return out
 
 
