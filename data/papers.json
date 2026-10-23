@@ -1669,6 +1669,18 @@
    ]
   },
   {
+   "pmid": "25512334",
+   "cite": "Arlt et al. 2015 J Cell Sci",
+   "title": "Retromer and the dynamin Vps1 cooperate in the retrieval of transmembrane proteins from vacuoles",
+   "url": "https://doi.org/10.1242/jcs.132720",
+   "first": "Arlt",
+   "year": "2015",
+   "authors": "Arlt H, Reggiori F, Ungermann C",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "23166640",
    "cite": "Armstrong et al. 2012 PLoS One",
    "title": "The co-chaperone Hch1 regulates Hsp90 function differently than its homologue Aha1 and confers sensitivity to yeast to the Hsp90 inhibitor NVP-AUY922",
@@ -1700,6 +1712,18 @@
    "first": "Arnone",
    "year": "2014",
    "authors": "Arnone JT, Arace JR, Soorneedi AR, Citino TT, Kamitaki TL, McAlear MA",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "14992724",
+   "cite": "Arora et al. 2004 Mol Cell",
+   "title": "Antiviral protein Ski8 is a direct partner of Spo11 in meiotic DNA break formation, independent of its cytoplasmic role in RNA metabolism",
+   "url": "https://doi.org/10.1016/s1097-2765(04)00063-2",
+   "first": "Arora",
+   "year": "2004",
+   "authors": "Arora C, Kee K, Maleki S, Keeney S",
    "used": [
     "literature"
    ]
@@ -1820,6 +1844,18 @@
    "first": "Aström",
    "year": "1999",
    "authors": "Aström SU, Nordlund ME, Erickson FL, Hannig EM, Byström AS",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "16369485",
+   "cite": "Asturias et al. 2006 Nat Struct Mol Biol",
+   "title": "Structure of Saccharomyces cerevisiae DNA polymerase epsilon by cryo-electron microscopy",
+   "url": "https://doi.org/10.1038/nsmb1040",
+   "first": "Asturias",
+   "year": "2006",
+   "authors": "Asturias FJ, Cheung IK, Sabouri N, Chilkova O, Wepplo D, Johansson E",
    "used": [
     "literature"
    ]
@@ -2576,6 +2612,18 @@
    "first": "Bar",
    "year": "2003",
    "authors": "Bar EE, Ellicott AT, Stone DE",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "18949821",
+   "cite": "Baranes-Bachar et al. 2008 Yeast",
+   "title": "New interacting partners of the F-box protein Ufo1 of yeast",
+   "url": "https://doi.org/10.1002/yea.1615",
+   "first": "Baranes-Bachar",
+   "year": "2008",
+   "authors": "Baranes-Bachar K, Khalaila I, Ivantsiv Y, Lavut A, Voloshin O, Raveh D",
    "used": [
     "literature"
    ]
@@ -3536,6 +3584,18 @@
    "first": "Bertazzi",
    "year": "2011",
    "authors": "Bertazzi DT, Kurtulmus B, Pereira G",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "18550837",
+   "cite": "Bertin et al. 2008 Proc Natl Acad Sci U S A",
+   "title": "Saccharomyces cerevisiae septins: supramolecular organization of heterooligomers and the mechanism of filament assembly",
+   "url": "https://doi.org/10.1073/pnas.0803330105",
+   "first": "Bertin",
+   "year": "2008",
+   "authors": "Bertin A, McMurray MA, Grob P, Park SS, Garcia G 3rd, Patanwala I, Ng HL, Alber T, Thorner J, Nogales E",
    "used": [
     "literature"
    ]
@@ -5833,6 +5893,18 @@
    ]
   },
   {
+   "pmid": "21282470",
+   "cite": "Böhm et al. 2011 Mol Cell Biol",
+   "title": "Cellular functions of Ufd2 and Ufd3 in proteasomal protein degradation depend on Cdc48 binding",
+   "url": "https://doi.org/10.1128/MCB.00962-10",
+   "first": "Böhm",
+   "year": "2011",
+   "authors": "Böhm S, Lamberti G, Fernández-Sáiz V, Stapf C, Buchberger A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "23418575",
    "cite": "Böhm et al. 2013 PLoS One",
    "title": "The budding yeast Cdc48(Shp1) complex promotes cell cycle progression by positive regulation of protein phosphatase 1 (Glc7)",
@@ -7292,6 +7364,18 @@
    "first": "Chee",
    "year": "2010",
    "authors": "Chee MK, Haase SB",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "11149931",
+   "cite": "Cheeseman et al. 2001 J Cell Biol",
+   "title": "Mitotic spindle integrity and kinetochore function linked by the Duo1p/Dam1p complex",
+   "url": "https://doi.org/10.1083/jcb.152.1.197",
+   "first": "Cheeseman",
+   "year": "2001",
+   "authors": "Cheeseman IM, Enquist-Newman M, Müller-Reichert T, Drubin DG, Barnes G",
    "used": [
     "literature"
    ]
@@ -9145,6 +9229,18 @@
    ]
   },
   {
+   "pmid": "39209885",
+   "cite": "Cooney et al. 2024 Nat Commun",
+   "title": "Visualization of the Cdc48 AAA+ ATPase protein unfolding pathway",
+   "url": "https://doi.org/10.1038/s41467-024-51835-3",
+   "first": "Cooney",
+   "year": "2024",
+   "authors": "Cooney I, Schubert HL, Cedeno K, Fisher ON, Carson R, Price JC, Hill CP, Shen PS",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "1469044",
    "cite": "Cooper et al. 1992 J Cell Biol",
    "title": "Yeast Kex1p is a Golgi-associated membrane protein: deletions in a cytoplasmic targeting domain result in mislocalization to the vacuolar membrane",
@@ -10357,6 +10453,18 @@
    ]
   },
   {
+   "pmid": "19111661",
+   "cite": "Debler et al. 2008 Mol Cell",
+   "title": "A fence-like coat for the nuclear pore membrane",
+   "url": "https://doi.org/10.1016/j.molcel.2008.12.001",
+   "first": "Debler",
+   "year": "2008",
+   "authors": "Debler EW, Ma Y, Seo HS, Hsia KC, Noriega TR, Blobel G, Hoelz A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "20655618",
    "cite": "Deckers et al. 2010 Eur J Cell Biol",
    "title": "Targeting of Pex8p to the peroxisomal importomer",
@@ -11053,6 +11161,18 @@
    ]
   },
   {
+   "pmid": "28912563",
+   "cite": "di et al. 2017 Sci Rep",
+   "title": "A cell cycle-independent mode of the Rad9-Dpb11 interaction is induced by DNA damage",
+   "url": "https://doi.org/10.1038/s41598-017-11937-z",
+   "first": "di",
+   "year": "2017",
+   "authors": "di Cicco G, Bantele SCS, Reusswig KU, Pfander B",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "37110165",
    "cite": "Di et al. 2023 Metabolites",
    "title": "H3 Lysine 4 Methylation Is Required for Full Activation of Genes Involved in α-Ketoglutarate Availability in the Nucleus of Yeast Cells after Diauxic Shift",
@@ -11569,6 +11689,18 @@
    ]
   },
   {
+   "pmid": "26719337",
+   "cite": "Douglas et al. 2016 J Biol Chem",
+   "title": "Recruitment of Mcm10 to Sites of Replication Initiation Requires Direct Binding to the Minichromosome Maintenance (MCM) Complex",
+   "url": "https://doi.org/10.1074/jbc.M115.707802",
+   "first": "Douglas",
+   "year": "2016",
+   "authors": "Douglas ME, Diffley JFX",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "9832519",
    "cite": "Dowell et al. 1998 Genetics",
    "title": "Mapping of a yeast G protein betagamma signaling interaction",
@@ -12020,6 +12152,18 @@
    "first": "DuPrie",
    "year": "2022",
    "authors": "DuPrie ML, Palacio T, Calil FA, Kolodner RD, Putnam CD",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "25441028",
+   "cite": "Durand et al. 2014 Structure",
+   "title": "Mapping the deubiquitination module within the SAGA complex",
+   "url": "https://doi.org/10.1016/j.str.2014.07.017",
+   "first": "Durand",
+   "year": "2014",
+   "authors": "Durand A, Bonnet J, Fournier M, Chavant V, Schultz P",
    "used": [
     "literature"
    ]
@@ -12548,6 +12692,18 @@
    "first": "Elsasser",
    "year": "1999",
    "authors": "Elsasser S, Chi Y, Yang P, Campbell JL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "15117949",
+   "cite": "Elsasser et al. 2004 J Biol Chem",
+   "title": "Rad23 and Rpn10 serve as alternative ubiquitin receptors for the proteasome",
+   "url": "https://doi.org/10.1074/jbc.M404020200",
+   "first": "Elsasser",
+   "year": "2004",
+   "authors": "Elsasser S, Chandler-Militello D, Müller B, Hanna J, Finley D",
    "used": [
     "literature"
    ]
@@ -13321,6 +13477,18 @@
    ]
   },
   {
+   "pmid": "2158860",
+   "cite": "Fedor-Chaiken et al. 1990 Cell",
+   "title": "SRV2, a gene required for RAS activation of adenylate cyclase in yeast",
+   "url": "https://doi.org/10.1016/0092-8674(90)90813-t",
+   "first": "Fedor-Chaiken",
+   "year": "1990",
+   "authors": "Fedor-Chaiken M, Deschenes RJ, Broach JR",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "16107558",
    "cite": "Fehrenbacher et al. 2005 Mol Biol Cell",
    "title": "A role for Jsn1p in recruiting the Arp2/3 complex to mitochondria in budding yeast",
@@ -13801,6 +13969,18 @@
    ]
   },
   {
+   "pmid": "16648643",
+   "cite": "Fish et al. 2006 Genetics",
+   "title": "Genetic interactions between TFIIF and TFIIS",
+   "url": "https://doi.org/10.1534/genetics.106.058834",
+   "first": "Fish",
+   "year": "2006",
+   "authors": "Fish RN, Ammerman ML, Davie JK, Lu BF, Pham C, Howe L, Ponticelli AS, Kane CM",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "40445107",
    "cite": "Fita-Torró et al. 2025 Elife",
    "title": "Inhibition of mitochondrial protein import and proteostasis by a pro-apoptotic lipid",
@@ -14084,6 +14264,18 @@
    "first": "Forsha",
    "year": "2001",
    "authors": "Forsha D, Church C, Wazny P, Poyton RO",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "22940250",
+   "cite": "Foster et al. 2012 Mol Cell",
+   "title": "The APC/C subunit Mnd2/Apc15 promotes Cdc20 autoubiquitination and spindle assembly checkpoint inactivation",
+   "url": "https://doi.org/10.1016/j.molcel.2012.07.031",
+   "first": "Foster",
+   "year": "2012",
+   "authors": "Foster SA, Morgan DO",
    "used": [
     "literature"
    ]
@@ -14912,6 +15104,18 @@
    "first": "Gandhi",
    "year": "2006",
    "authors": "Gandhi M, Goode BL, Chan CS",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "20362448",
+   "cite": "Gandhi et al. 2010 Curr Biol",
+   "title": "GMF is a cofilin homolog that binds Arp2/3 complex to stimulate filament debranching and inhibit actin nucleation",
+   "url": "https://doi.org/10.1016/j.cub.2010.03.026",
+   "first": "Gandhi",
+   "year": "2010",
+   "authors": "Gandhi M, Smith BA, Bovellan M, Paavilainen V, Daugherty-Clarke K, Gelles J, Lappalainen P, Goode BL",
    "used": [
     "literature"
    ]
@@ -16081,6 +16285,18 @@
    ]
   },
   {
+   "pmid": "12551906",
+   "cite": "Girrbach et al. 2003 J Biol Chem",
+   "title": "Members of the evolutionarily conserved PMT family of protein O-mannosyltransferases form distinct protein complexes among themselves",
+   "url": "https://doi.org/10.1074/jbc.M212582200",
+   "first": "Girrbach",
+   "year": "2003",
+   "authors": "Girrbach V, Strahl S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "10677350",
    "cite": "Gitan et al. 2000 Biochem J",
    "title": "Zinc-regulated ubiquitin conjugation signals endocytosis of the yeast ZRT1 zinc transporter",
@@ -16669,6 +16885,18 @@
    ]
   },
   {
+   "pmid": "18493054",
+   "cite": "Gradolatto et al. 2008 Genetics",
+   "title": "Saccharomyces cerevisiae Yta7 regulates histone gene expression",
+   "url": "https://doi.org/10.1534/genetics.107.086520",
+   "first": "Gradolatto",
+   "year": "2008",
+   "authors": "Gradolatto A, Rogers RS, Lavender H, Taverna SD, Allis CD, Aitchison JD, Tackett AJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "9660861",
    "cite": "Graham et al. 1998 J Cell Biol",
    "title": "Assembly of the yeast vacuolar H+-ATPase occurs in the endoplasmic reticulum and requires a Vma12p/Vma22p assembly complex",
@@ -16777,6 +17005,18 @@
    ]
   },
   {
+   "pmid": "9042864",
+   "cite": "Grandin et al. 1997 Genes Dev",
+   "title": "Stn1, a new Saccharomyces cerevisiae protein, is implicated in telomere size regulation in association with Cdc13",
+   "url": "https://doi.org/10.1101/gad.11.4.512",
+   "first": "Grandin",
+   "year": "1997",
+   "authors": "Grandin N, Reed SI, Charbonneau M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "11230140",
    "cite": "Grandin et al. 2001 EMBO J",
    "title": "Ten1 functions in telomere end protection and length regulation in association with Stn1 and Cdc13",
@@ -16784,6 +17024,18 @@
    "first": "Grandin",
    "year": "2001",
    "authors": "Grandin N, Damon C, Charbonneau M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "22291956",
+   "cite": "Grandin et al. 2012 PLoS One",
+   "title": "Genetic and physical interactions between Tel2 and the Med15 Mediator subunit in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1371/journal.pone.0030451",
+   "first": "Grandin",
+   "year": "2012",
+   "authors": "Grandin N, Corset L, Charbonneau M",
    "used": [
     "literature"
    ]
@@ -16856,6 +17108,18 @@
    "first": "Grbavac",
    "year": "2017",
    "authors": "Grbavac A, Čanak I, Stuparević I, Teparić R, Mrša V",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "10660302",
+   "cite": "Green et al. 2000 Curr Biol",
+   "title": "A novel Rad24 checkpoint protein complex closely related to replication factor C",
+   "url": "https://doi.org/10.1016/s0960-9822(99)00263-8",
+   "first": "Green",
+   "year": "2000",
+   "authors": "Green CM, Erdjument-Bromage H, Tempst P, Lowndes NF",
    "used": [
     "literature"
    ]
@@ -17341,6 +17605,18 @@
    ]
   },
   {
+   "pmid": "12032096",
+   "cite": "Guillet et al. 2002 EMBO J",
+   "title": "Endogenous DNA abasic sites cause cell death in the absence of Apn1, Apn2 and Rad1/Rad10 in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1093/emboj/21.11.2833",
+   "first": "Guillet",
+   "year": "2002",
+   "authors": "Guillet M, Boiteux S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "25518934",
    "cite": "Guiney et al. 2015 Mol Biol Cell",
    "title": "Calcineurin regulates the yeast synaptojanin Inp53/Sjl3 during membrane stress",
@@ -17432,6 +17708,18 @@
    "first": "Guo",
    "year": "2006",
    "authors": "Guo J, Polymenis M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "19000817",
+   "cite": "Guo et al. 2008 Structure",
+   "title": "Core structure of the yeast spt4-spt5 complex: a conserved module for regulation of transcription elongation",
+   "url": "https://doi.org/10.1016/j.str.2008.08.013",
+   "first": "Guo",
+   "year": "2008",
+   "authors": "Guo M, Xu F, Yamada J, Egelhofer T, Gao Y, Hartzog GA, Teng M, Niu L",
    "used": [
     "literature"
    ]
@@ -18241,6 +18529,18 @@
    ]
   },
   {
+   "pmid": "14697759",
+   "cite": "Hanna et al. 2004 DNA Repair (Amst)",
+   "title": "Involvement of two endonuclease III homologs in the base excision repair pathway for the processing of DNA alkylation damage in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1016/j.dnarep.2003.09.005",
+   "first": "Hanna",
+   "year": "2004",
+   "authors": "Hanna M, Chow BL, Morey NJ, Jinks-Robertson S, Doetsch PW, Xiao W",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24297164",
    "cite": "Hanna et al. 2014 J Biol Chem",
    "title": "Cuz1/Ynl155w, a zinc-dependent ubiquitin-binding protein, protects cells from metalloid-induced proteotoxicity",
@@ -18385,6 +18685,18 @@
    ]
   },
   {
+   "pmid": "2178921",
+   "cite": "Hardwick et al. 1990 EMBO J",
+   "title": "ERD1, a yeast gene required for the retention of luminal endoplasmic reticulum proteins, affects glycoprotein processing in the Golgi apparatus",
+   "url": "https://doi.org/10.1002/j.1460-2075.1990.tb08154.x",
+   "first": "Hardwick",
+   "year": "1990",
+   "authors": "Hardwick KG, Lewis MJ, Semenza J, Dean N, Pelham HR",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "8688079",
    "cite": "Hardwick et al. 1996 Science",
    "title": "Activation of the budding yeast spindle assembly checkpoint without mitotic spindle disruption",
@@ -18464,6 +18776,18 @@
    "first": "Harreman",
    "year": "2009",
    "authors": "Harreman M, Taschner M, Sigurdsson S, Anindya R, Reid J, Somesh B, Kong SE, Banks CA, Conaway RC, Conaway JW, Svejstrup JQ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "17636021",
+   "cite": "Harrington et al. 2007 Mol Cell Biol",
+   "title": "Saccharomyces cerevisiae Msh2-Msh3 acts in repair of base-base mispairs",
+   "url": "https://doi.org/10.1128/MCB.00855-07",
+   "first": "Harrington",
+   "year": "2007",
+   "authors": "Harrington JM, Kolodner RD",
    "used": [
     "literature"
    ]
@@ -19256,6 +19580,18 @@
    "first": "Herrador",
    "year": "2015",
    "authors": "Herrador A, Livas D, Soletto L, Becuwe M, Léon S, Vincent O",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "9670033",
+   "cite": "Herrmann et al. 1998 EMBO J",
+   "title": "Saccharomyces cerevisiae LIF1: a function involved in DNA double-strand break repair related to mammalian XRCC4",
+   "url": "https://doi.org/10.1093/emboj/17.14.4188",
+   "first": "Herrmann",
+   "year": "1998",
+   "authors": "Herrmann G, Lindahl T, Schär P",
    "used": [
     "literature"
    ]
@@ -20150,6 +20486,18 @@
    ]
   },
   {
+   "pmid": "8901577",
+   "cite": "Hopwood et al. 1996 Proc Natl Acad Sci U S A",
+   "title": "Cdc45p assembles into a complex with Cdc46p/Mcm5p, is required for minichromosome maintenance, and is essential for chromosomal DNA replication",
+   "url": "https://doi.org/10.1073/pnas.93.22.12309",
+   "first": "Hopwood",
+   "year": "1996",
+   "authors": "Hopwood B, Dalton S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "11325936",
    "cite": "Horak et al. 2001 J Bacteriol",
    "title": "Glucose-induced monoubiquitination of the Saccharomyces cerevisiae galactose transporter is sufficient to signal its internalization",
@@ -20217,6 +20565,18 @@
    "first": "Horng",
    "year": "2004",
    "authors": "Horng YC, Cobine PA, Maxfield AB, Carr HS, Winge DR",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "21075115",
+   "cite": "Hornung et al. 2011 J Mol Biol",
+   "title": "Molecular architecture and connectivity of the budding yeast Mtw1 kinetochore complex",
+   "url": "https://doi.org/10.1016/j.jmb.2010.11.012",
+   "first": "Hornung",
+   "year": "2011",
+   "authors": "Hornung P, Maier M, Alushin GM, Lander GC, Nogales E, Westermann S",
    "used": [
     "literature"
    ]
@@ -20366,6 +20726,18 @@
    ]
   },
   {
+   "pmid": "8224825",
+   "cite": "Hoyt et al. 1993 Genetics",
+   "title": "Loss of function of Saccharomyces cerevisiae kinesin-related CIN8 and KIP1 is suppressed by KAR3 motor domain mutations",
+   "url": "https://doi.org/10.1093/genetics/135.1.35",
+   "first": "Hoyt",
+   "year": "1993",
+   "authors": "Hoyt MA, He L, Totis L, Saunders WS",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "9215891",
    "cite": "Hoyt et al. 1997 Genetics",
    "title": "Saccharomyces cerevisiae PAC2 functions with CIN1, 2 and 4 in a pathway leading to normal microtubule stability",
@@ -20445,6 +20817,18 @@
    "first": "Hsu",
    "year": "2013",
    "authors": "Hsu JW, Lee FJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "24019977",
+   "cite": "Hsu et al. 2013 PLoS One",
+   "title": "The N-terminus of Vps74p is essential for the retention of glycosyltransferases in the Golgi but not for the modulation of apical polarized growth in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1371/journal.pone.0074715",
+   "first": "Hsu",
+   "year": "2013",
+   "authors": "Hsu JW, Chang LC, Jang LT, Huang CF, Lee FJ",
    "used": [
     "literature"
    ]
@@ -20541,6 +20925,18 @@
    "first": "Hu",
    "year": "2023",
    "authors": "Hu J, Ferlez B, Dau J, Crickard JB",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "41886584",
+   "cite": "Hu et al. 2026 Science",
+   "title": "Cryo-electron microscopy structure of the budding yeast telomerase holoenzyme",
+   "url": "https://doi.org/10.1126/science.adz5344",
+   "first": "Hu",
+   "year": "2026",
+   "authors": "Hu H, Neumann H, Teplitz GM, Franco-Echevarría E, Chartrand P, Wellinger RJ, Nguyen THD",
    "used": [
     "literature"
    ]
@@ -22646,6 +23042,18 @@
    ]
   },
   {
+   "pmid": "14594808",
+   "cite": "Johansson et al. 2004 J Biol Chem",
+   "title": "The Pol32 subunit of DNA polymerase delta contains separable domains for processive replication and proliferating cell nuclear antigen (PCNA) binding",
+   "url": "https://doi.org/10.1074/jbc.M310362200",
+   "first": "Johansson",
+   "year": "2004",
+   "authors": "Johansson E, Garg P, Burgers PM",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "23547030",
    "cite": "John et al. 2013 J Cell Biol",
    "title": "The BLOC-1 complex promotes endosomal maturation by recruiting the Rab5 GTPase-activating protein Msb3",
@@ -23385,6 +23793,18 @@
    "first": "Kamada",
    "year": "2010",
    "authors": "Kamada Y, Yoshino K, Kondo C, Kawamata T, Oshiro N, Yonezawa K, Ohsumi Y",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "23819448",
+   "cite": "Kamata et al. 2013 Genes Cells",
+   "title": "C-terminus of the Sgf73 subunit of SAGA and SLIK is important for retention in the larger complex and for heterochromatin boundary function",
+   "url": "https://doi.org/10.1111/gtc.12075",
+   "first": "Kamata",
+   "year": "2013",
+   "authors": "Kamata K, Hatanaka A, Goswami G, Shinmyozu K, Nakayama J, Urano T, Hatashita M, Uchida H, Oki M",
    "used": [
     "literature"
    ]
@@ -26174,6 +26594,18 @@
    ]
   },
   {
+   "pmid": "24936400",
+   "cite": "Kriangkripipat et al. 2014 FEBS Open Bio",
+   "title": "Aspergillus nidulans Pmts form heterodimers in all pairwise combinations",
+   "url": "https://doi.org/10.1016/j.fob.2014.03.006",
+   "first": "Kriangkripipat",
+   "year": "2014",
+   "authors": "Kriangkripipat T, Momany M",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "27560294",
    "cite": "Krick et al. 2016 Autophagy",
    "title": "Atg8 lipidation is coordinated in a PtdIns3P-dependent manner by the PROPPIN Atg21",
@@ -28102,7 +28534,8 @@
    "year": "2017",
    "authors": "Lee YM, Kim E, An J, Lee Y, Choi E, Choi W, Moon E, Kim W",
    "used": [
-    "data"
+    "data",
+    "literature"
    ]
   },
   {
@@ -28281,6 +28714,18 @@
    "first": "Lei",
    "year": "1997",
    "authors": "Lei M, Kawasaki Y, Young MR, Kihara M, Sugino A, Tye BK",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "12060653",
+   "cite": "Lei et al. 2002 J Biol Chem",
+   "title": "Two mcm3 mutations affect different steps in the initiation of DNA replication",
+   "url": "https://doi.org/10.1074/jbc.M201816200",
+   "first": "Lei",
+   "year": "2002",
+   "authors": "Lei M, Cheng IH, Roberts LA, McAlear MA, Tye BK",
    "used": [
     "literature"
    ]
@@ -31214,6 +31659,18 @@
    ]
   },
   {
+   "pmid": "41160431",
+   "cite": "Machi et al. 2025 Mol Biol Cell",
+   "title": "Yeast cell fusion is mediated by spatially regulated secretion",
+   "url": "https://doi.org/10.1091/mbc.E25-04-0175",
+   "first": "Machi",
+   "year": "2025",
+   "authors": "Machi U, Mazur EE, Sundlof A, Smith JA, Rose MD",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "8754839",
    "cite": "Mack et al. 1996 Mol Cell Biol",
    "title": "Identification of the bud emergence gene BEM4 and its interactions with rho-type GTPases in Saccharomyces cerevisiae",
@@ -32181,6 +32638,18 @@
    "first": "Martin",
    "year": "2004",
    "authors": "Martin DE, Soulard A, Hall MN",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "15657399",
+   "cite": "Martin et al. 2005 J Cell Biol",
+   "title": "Effects of Arp2 and Arp3 nucleotide-binding pocket mutations on Arp2/3 complex function",
+   "url": "https://doi.org/10.1083/jcb.200408177",
+   "first": "Martin",
+   "year": "2005",
+   "authors": "Martin AC, Xu XP, Rouiller I, Kaksonen M, Sun Y, Belmont L, Volkmann N, Hanein D, Welch M, Drubin DG",
    "used": [
     "literature"
    ]
@@ -34070,6 +34539,18 @@
    ]
   },
   {
+   "pmid": "20139071",
+   "cite": "Mimura et al. 2010 J Biol Chem",
+   "title": "Cul8/Rtt101 forms a variety of protein complexes that regulate DNA damage response and transcriptional silencing",
+   "url": "https://doi.org/10.1074/jbc.M109.082107",
+   "first": "Mimura",
+   "year": "2010",
+   "authors": "Mimura S, Yamaguchi T, Ishii S, Noro E, Katsura T, Obuse C, Kamura T",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "23267056",
    "cite": "Minaker et al. 2013 Genetics",
    "title": "Biogenesis of RNA polymerases II and III requires the conserved GPN small GTPases in Saccharomyces cerevisiae",
@@ -34185,6 +34666,18 @@
    "first": "Mirheydari",
    "year": "2020",
    "authors": "Mirheydari M, Dey P, Stukey GJ, Park Y, Han GS, Carman GM",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "21614000",
+   "cite": "Mishra et al. 2011 Nature",
+   "title": "Role of the ubiquitin-like protein Hub1 in splice-site usage and alternative splicing",
+   "url": "https://doi.org/10.1038/nature10143",
+   "first": "Mishra",
+   "year": "2011",
+   "authors": "Mishra SK, Ammon T, Popowicz GM, Krajewski M, Nagel RJ, Ares M Jr, Holak TA, Jentsch S",
    "used": [
     "literature"
    ]
@@ -34797,6 +35290,18 @@
    "first": "Moore",
    "year": "2007",
    "authors": "Moore JK, Miller RK",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "8962109",
+   "cite": "Moqtaderi et al. 1996 Proc Natl Acad Sci U S A",
+   "title": "Yeast homologues of higher eukaryotic TFIID subunits",
+   "url": "https://doi.org/10.1073/pnas.93.25.14654",
+   "first": "Moqtaderi",
+   "year": "1996",
+   "authors": "Moqtaderi Z, Yale JD, Struhl K, Buratowski S",
    "used": [
     "literature"
    ]
@@ -35510,6 +36015,18 @@
    ]
   },
   {
+   "pmid": "11598009",
+   "cite": "Müller et al. 2001 EMBO J",
+   "title": "Cdc42p functions at the docking stage of yeast vacuole membrane fusion",
+   "url": "https://doi.org/10.1093/emboj/20.20.5657",
+   "first": "Müller",
+   "year": "2001",
+   "authors": "Müller O, Johnson DI, Mayer A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24954417",
    "cite": "Na et al. 2014 Cell Metab",
    "title": "The LYR factors SDHAF1 and SDHAF3 mediate maturation of the iron-sulfur subunit of succinate dehydrogenase",
@@ -36002,6 +36519,18 @@
    ]
   },
   {
+   "pmid": "8658138",
+   "cite": "Nelson et al. 1996 Science",
+   "title": "Thymine-thymine dimer bypass by yeast DNA polymerase zeta",
+   "url": "https://doi.org/10.1126/science.272.5268.1646",
+   "first": "Nelson",
+   "year": "1996",
+   "authors": "Nelson JR, Lawrence CW, Hinkle DC",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "12520306",
    "cite": "Nelson et al. 2003 Nature",
    "title": "Srb10/Cdk8 regulates yeast filamentous growth by phosphorylating the transcription factor Ste12",
@@ -36434,6 +36963,18 @@
    ]
   },
   {
+   "pmid": "1849514",
+   "cite": "Nishimura et al. 1991 J Bacteriol",
+   "title": "A constitutive thiamine metabolism mutation, thi80, causing reduced thiamine pyrophosphokinase activity in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1128/jb.173.8.2716-2719.1991",
+   "first": "Nishimura",
+   "year": "1991",
+   "authors": "Nishimura H, Kawasaki Y, Nosaka K, Kaneko Y, Iwashima A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "26787842",
    "cite": "Nishimura et al. 2016 Mol Cell Biol",
    "title": "Scaffold Protein Ahk1, Which Associates with Hkr1, Sho1, Ste11, and Pbs2, Inhibits Cross Talk Signaling from the Hkr1 Osmosensor to the Kss1 Mitogen-Activated Protein Kinase",
@@ -36506,6 +37047,18 @@
    ]
   },
   {
+   "pmid": "19108609",
+   "cite": "Nishizawa et al. 2008 PLoS Biol",
+   "title": "Nutrient-regulated antisense and intragenic RNAs modulate a signal transduction pathway in yeast",
+   "url": "https://doi.org/10.1371/journal.pbio.0060326",
+   "first": "Nishizawa",
+   "year": "2008",
+   "authors": "Nishizawa M, Komai T, Katou Y, Shirahige K, Ito T, Toh-E A",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "20382759",
    "cite": "Nishizawa et al. 2010 Eukaryot Cell",
    "title": "Pho85 kinase, a cyclin-dependent kinase, regulates nuclear accumulation of the Rim101 transcription factor in the stress response of Saccharomyces cerevisiae",
@@ -36566,6 +37119,18 @@
    ]
   },
   {
+   "pmid": "32072453",
+   "cite": "Niu et al. 2020 Biomol NMR Assign",
+   "title": "Backbone (1)H, (13)C and (15)N resonance assignments of the proteasome lid subunit Rpn12 from Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1007/s12104-020-09935-w",
+   "first": "Niu",
+   "year": "2020",
+   "authors": "Niu X, Ma S, Hu Y, Jin C",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "21576266",
    "cite": "Noble et al. 2011 Genes Dev",
    "title": "The Dbp5 cycle at the nuclear pore complex during mRNA export II: nucleotide cycling and mRNP remodeling by Dbp5 are controlled by Nup159 and Gle1",
@@ -36609,6 +37174,18 @@
    "first": "Noda",
    "year": "2014",
    "authors": "Noda Y, Hara T, Ishii M, Yoda K",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "8896453",
+   "cite": "Noguchi et al. 1996 EMBO J",
+   "title": "Dis3, implicated in mitotic control, binds directly to Ran and enhances the GEF activity of RCC1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8896453/",
+   "first": "Noguchi",
+   "year": "1996",
+   "authors": "Noguchi E, Hayashi N, Azuma Y, Seki T, Nakamura M, Nakashima N, Yanagida M, He X, Mueller U, Sazer S, Nishimoto T",
    "used": [
     "literature"
    ]
@@ -37497,6 +38074,18 @@
    "first": "Okazaki",
    "year": "2005",
    "authors": "Okazaki S, Naganuma A, Kuge S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "9860978",
+   "cite": "Oki et al. 1998 Proc Natl Acad Sci U S A",
+   "title": "A protein required for nuclear-protein import, Mog1p, directly interacts with GTP-Gsp1p, the Saccharomyces cerevisiae ran homologue",
+   "url": "https://doi.org/10.1073/pnas.95.26.15388",
+   "first": "Oki",
+   "year": "1998",
+   "authors": "Oki M, Nishimoto T",
    "used": [
     "literature"
    ]
@@ -39026,6 +39615,18 @@
    ]
   },
   {
+   "pmid": "18923079",
+   "cite": "Pascual-García et al. 2008 Genes Dev",
+   "title": "Sus1 is recruited to coding regions and functions during transcription elongation in association with SAGA and TREX2",
+   "url": "https://doi.org/10.1101/gad.483308",
+   "first": "Pascual-García",
+   "year": "2008",
+   "authors": "Pascual-García P, Govind CK, Queralt E, Cuenca-Bono B, Llopis A, Chavez S, Hinnebusch AG, Rodríguez-Navarro S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "7806575",
    "cite": "Pasqualone et al. 1994 J Cell Biol",
    "title": "STU1, a suppressor of a beta-tubulin mutation, encodes a novel and essential component of the yeast mitotic spindle",
@@ -39813,6 +40414,18 @@
    "first": "Peyroche",
    "year": "1996",
    "authors": "Peyroche A, Paris S, Jackson CL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "11032814",
+   "cite": "Peyroche et al. 2000 EMBO J",
+   "title": "The recruitment of RNA polymerase I on rDNA is mediated by the interaction of the A43 subunit with Rrn3",
+   "url": "https://doi.org/10.1093/emboj/19.20.5473",
+   "first": "Peyroche",
+   "year": "2000",
+   "authors": "Peyroche G, Milkereit P, Bischler N, Tschochner H, Schultz P, Sentenac A, Carles C, Riva M",
    "used": [
     "literature"
    ]
@@ -41294,6 +41907,18 @@
    ]
   },
   {
+   "pmid": "31562243",
+   "cite": "Qin et al. 2019 J Biol Chem",
+   "title": "The pseudosubstrate inhibitor Acm1 inhibits the anaphase-promoting complex/cyclosome by combining high-affinity activator binding with disruption of Doc1/Apc10 function",
+   "url": "https://doi.org/10.1074/jbc.RA119.009468",
+   "first": "Qin",
+   "year": "2019",
+   "authors": "Qin L, Mizrak A, Guimarães DSPSF, Tambrin HM, Morgan DO, Hall MC",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "10713174",
    "cite": "Qiu et al. 2000 Mol Cell Biol",
    "title": "Defects in tRNA processing and nuclear export induce GCN4 translation independently of phosphorylation of the alpha subunit of eukaryotic translation initiation factor 2",
@@ -41954,6 +42579,18 @@
    ]
   },
   {
+   "pmid": "11598206",
+   "cite": "Reddy et al. 2001 Mol Biol Cell",
+   "title": "Vps26p, a component of retromer, directs the interactions of Vps35p in endosome-to-Golgi retrieval",
+   "url": "https://doi.org/10.1091/mbc.12.10.3242",
+   "first": "Reddy",
+   "year": "2001",
+   "authors": "Reddy JV, Seaman MN",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "17553781",
    "cite": "Rees et al. 2007 J Biol Chem",
    "title": "Identification of a vacuole-associated metalloreductase and its role in Ctr2-mediated intracellular copper mobilization",
@@ -41961,6 +42598,18 @@
    "first": "Rees",
    "year": "2007",
    "authors": "Rees EM, Thiele DJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "14723849",
+   "cite": "Reggiori et al. 2004 Dev Cell",
+   "title": "The Atg1-Atg13 complex regulates Atg9 and Atg23 retrieval transport from the pre-autophagosomal structure",
+   "url": "https://doi.org/10.1016/s1534-5807(03)00402-7",
+   "first": "Reggiori",
+   "year": "2004",
+   "authors": "Reggiori F, Tucker KA, Stromhaug PE, Klionsky DJ",
    "used": [
     "literature"
    ]
@@ -42117,6 +42766,18 @@
    "first": "Remacle",
    "year": "1992",
    "authors": "Remacle JE, Holmberg S",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "10660069",
+   "cite": "Rempola et al. 2000 Mol Gen Genet",
+   "title": "Functional analysis of RRD1 (YIL153w) and RRD2 (YPL152w), which encode two putative activators of the phosphotyrosyl phosphatase activity of PP2A in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1007/pl00008651",
+   "first": "Rempola",
+   "year": "2000",
+   "authors": "Rempola B, Kaniak A, Migdalski A, Rytka J, Slonimski PP, di Rago JP",
    "used": [
     "literature"
    ]
@@ -42782,6 +43443,18 @@
    ]
   },
   {
+   "pmid": "11950925",
+   "cite": "Rodríguez-Manzaneque et al. 2002 Mol Biol Cell",
+   "title": "Grx5 is a mitochondrial glutaredoxin required for the activity of iron/sulfur enzymes",
+   "url": "https://doi.org/10.1091/mbc.01-10-0517",
+   "first": "Rodríguez-Manzaneque",
+   "year": "2002",
+   "authors": "Rodríguez-Manzaneque MT, Tamarit J, Bellí G, Ros J, Herrero E",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "12221112",
    "cite": "Roelants et al. 2002 Mol Biol Cell",
    "title": "Pkh1 and Pkh2 differentially phosphorylate and activate Ypk1 and Ykr2 and define protein kinase modules required for maintenance of cell wall integrity",
@@ -42957,6 +43630,18 @@
    "first": "Rojas",
    "year": "2023",
    "authors": "Rojas J, Oz T, Jonak K, Lyzak O, Massaad V, Biriuk O, Zachariae W",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "26108620",
+   "cite": "Roloff et al. 2015 Mol Biol Cell",
+   "title": "Mam33 promotes cytochrome c oxidase subunit I translation in Saccharomyces cerevisiae mitochondria",
+   "url": "https://doi.org/10.1091/mbc.E15-04-0222",
+   "first": "Roloff",
+   "year": "2015",
+   "authors": "Roloff GA, Henry MF",
    "used": [
     "literature"
    ]
@@ -44474,6 +45159,18 @@
    ]
   },
   {
+   "pmid": "34821548",
+   "cite": "Sardana et al. 2021 Elife",
+   "title": "Golgi membrane protein Erd1 Is essential for recycling a subset of Golgi glycosyltransferases",
+   "url": "https://doi.org/10.7554/eLife.70774",
+   "first": "Sardana",
+   "year": "2021",
+   "authors": "Sardana R, Highland CM, Straight BE, Chavez CF, Fromme JC, Emr SD",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "15913559",
    "cite": "Sareen et al. 2005 Biochem Biophys Res Commun",
    "title": "Mapping the interaction site of Rpb4 and Rpb7 subunits of RNA polymerase II in Saccharomyces cerevisiae",
@@ -44750,6 +45447,18 @@
    ]
   },
   {
+   "pmid": "9201713",
+   "cite": "Saunders et al. 1997 Mol Biol Cell",
+   "title": "Mitotic spindle function in Saccharomyces cerevisiae requires a balance between different types of kinesin-related motors",
+   "url": "https://doi.org/10.1091/mbc.8.6.1025",
+   "first": "Saunders",
+   "year": "1997",
+   "authors": "Saunders W, Lengyel V, Hoyt MA",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "17308036",
    "cite": "Saveanu et al. 2007 Mol Cell Biol",
    "title": "The p21-activated protein kinase inhibitor Skb15 and its budding yeast homologue are 60S ribosome assembly factors",
@@ -44805,6 +45514,18 @@
    "first": "Say",
    "year": "2011",
    "authors": "Say AF, Ledford LL, Sharma D, Singh AK, Leung WK, Sehorn HA, Tsubouchi H, Sung P, Sehorn MG",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "25564609",
+   "cite": "Scazzari et al. 2015 J Biol Chem",
+   "title": "Quality control of a cytoplasmic protein complex: chaperone motors and the ubiquitin-proteasome system govern the fate of orphan fatty acid synthase subunit Fas2 of yeast",
+   "url": "https://doi.org/10.1074/jbc.M114.596064",
+   "first": "Scazzari",
+   "year": "2015",
+   "authors": "Scazzari M, Amm I, Wolf DH",
    "used": [
     "literature"
    ]
@@ -45242,6 +45963,18 @@
    ]
   },
   {
+   "pmid": "11018011",
+   "cite": "Schroeder et al. 2000 Genes Dev",
+   "title": "Dynamic association of capping enzymes with transcribing RNA polymerase II",
+   "url": "https://doi.org/10.1101/gad.836300",
+   "first": "Schroeder",
+   "year": "2000",
+   "authors": "Schroeder SC, Schwer B, Shuman S, Bentley D",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "37850632",
    "cite": "Schrott et al. 2023 Nucleic Acids Res",
    "title": "Two mitochondrial HMG-box proteins, Cim1 and Abf2, antagonistically regulate mtDNA copy number in Saccharomyces cerevisiae",
@@ -45273,6 +46006,18 @@
    "first": "Schuch",
    "year": "2014",
    "authors": "Schuch B, Feigenbutz M, Makino DL, Falk S, Basquin C, Mitchell P, Conti E",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "33191913",
+   "cite": "Schuller et al. 2020 Elife",
+   "title": "Structural insights into the nucleic acid remodeling mechanisms of the yeast THO-Sub2 complex",
+   "url": "https://doi.org/10.7554/eLife.61467",
+   "first": "Schuller",
+   "year": "2020",
+   "authors": "Schuller SK, Schuller JM, Prabu JR, Baumgärtner M, Bonneau F, Basquin J, Conti E",
    "used": [
     "literature"
    ]
@@ -45321,6 +46066,18 @@
    "first": "Schwank",
    "year": "1995",
    "authors": "Schwank S, Ebbert R, Rautenstrauss K, Schweizer E, Schüller HJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "9398684",
+   "cite": "Schwartz et al. 1997 Mol Biol Cell",
+   "title": "BIM1 encodes a microtubule-binding protein in yeast",
+   "url": "https://doi.org/10.1091/mbc.8.12.2677",
+   "first": "Schwartz",
+   "year": "1997",
+   "authors": "Schwartz K, Richards K, Botstein D",
    "used": [
     "literature"
    ]
@@ -45453,6 +46210,18 @@
    "first": "Schäfer",
    "year": "2006",
    "authors": "Schäfer T, Maco B, Petfalski E, Tollervey D, Böttcher B, Aebi U, Hurt E",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "39528796",
+   "cite": "Schäfer et al. 2025 Nat Struct Mol Biol",
+   "title": "Structure of the yeast ceramide synthase",
+   "url": "https://doi.org/10.1038/s41594-024-01415-2",
+   "first": "Schäfer",
+   "year": "2025",
+   "authors": "Schäfer JH, Clausmeyer L, Körner C, Esch BM, Wolf VN, Sapia J, Ahmed Y, Walter S, Vanni S, Januliene D, Moeller A, Fröhlich F",
    "used": [
     "literature"
    ]
@@ -46094,6 +46863,18 @@
    ]
   },
   {
+   "pmid": "12795693",
+   "cite": "Shaw et al. 2003 Traffic",
+   "title": "PtdIns(3,5)P2 is required for delivery of endocytic cargo into the multivesicular body",
+   "url": "https://doi.org/10.1034/j.1600-0854.2003.t01-1-00106.x",
+   "first": "Shaw",
+   "year": "2003",
+   "authors": "Shaw JD, Hama H, Sohrabi F, DeWald DB, Wendland B",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "15466864",
    "cite": "Shcherbik et al. 2004 J Biol Chem",
    "title": "A single PXY motif located within the carboxyl terminus of Spt23p and Mga2p mediates a physical and functional interaction with ubiquitin ligase Rsp5p",
@@ -46125,6 +46906,18 @@
    "first": "She",
    "year": "2006",
    "authors": "She M, Decker CJ, Chen N, Tumati S, Parker R, Song H",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "37230389",
+   "cite": "Shekhar et al. 2023 J Biol Chem",
+   "title": "Mutational and biophysical analyses reveal a TFIIIC binding region in the TFIIF-related Rpc53 subunit of RNA polymerase III",
+   "url": "https://doi.org/10.1016/j.jbc.2023.104859",
+   "first": "Shekhar",
+   "year": "2023",
+   "authors": "Shekhar AC, Wu WJ, Chen HT",
    "used": [
     "literature"
    ]
@@ -47414,6 +48207,18 @@
    ]
   },
   {
+   "pmid": "18208507",
+   "cite": "Smaczynska-de et al. 2008 Traffic",
+   "title": "Yeast Arf3p modulates plasma membrane PtdIns(4,5)P2 levels to facilitate endocytosis",
+   "url": "https://doi.org/10.1111/j.1600-0854.2008.00708.x",
+   "first": "Smaczynska-de",
+   "year": "2008",
+   "authors": "Smaczynska-de Rooij II, Costa R, Ayscough KR",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "26711254",
    "cite": "Smaczynska-de et al. 2015 Mol Cell Biol",
    "title": "Phosphorylation Regulates the Endocytic Function of the Yeast Dynamin-Related Protein Vps1",
@@ -47541,6 +48346,18 @@
    "first": "Smith",
    "year": "2016",
    "authors": "Smith N, Adle DJ, Zhao M, Qin X, Kim H, Lee J",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "29357286",
+   "cite": "Smith et al. 2018 J Mol Biol",
+   "title": "Reconstitution of RNA Polymerase I Upstream Activating Factor and the Roles of Histones H3 and H4 in Complex Assembly",
+   "url": "https://doi.org/10.1016/j.jmb.2018.01.003",
+   "first": "Smith",
+   "year": "2018",
+   "authors": "Smith ML, Cui W, Jackobel AJ, Walker-Kopp N, Knutson BA",
    "used": [
     "literature"
    ]
@@ -48614,6 +49431,18 @@
    ]
   },
   {
+   "pmid": "19929865",
+   "cite": "Straube et al. 2010 Traffic",
+   "title": "Nap1 and Chz1 have separate Htz1 nuclear import and assembly functions",
+   "url": "https://doi.org/10.1111/j.1600-0854.2009.01010.x",
+   "first": "Straube",
+   "year": "2010",
+   "authors": "Straube K, Blackwell JS Jr, Pemberton LF",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "12719426",
    "cite": "Stray et al. 2003 J Biol Chem",
    "title": "Biochemical analysis of the yeast condensin Smc2/4 complex: an ATPase that promotes knotting of circular DNA",
@@ -48921,6 +49750,18 @@
    "first": "Su",
    "year": "2021",
    "authors": "Su XB, Wang M, Schaffner C, Nerusheva OO, Clift D, Spanos C, Kelly DA, Tatham M, Wallek A, Wu Y, Rappsilber J, Jeyaprakash AA, Storchova Z, Hay RT, Marston AL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "15047864",
+   "cite": "Subramanian et al. 2004 Mol Biol Cell",
+   "title": "The Sec1/Munc18 protein, Vps33p, functions at the endosome and the vacuole of Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1091/mbc.e03-10-0767",
+   "first": "Subramanian",
+   "year": "2004",
+   "authors": "Subramanian S, Woolford CA, Jones EW",
    "used": [
     "literature"
    ]
@@ -49250,6 +50091,18 @@
    ]
   },
   {
+   "pmid": "15238513",
+   "cite": "Suter et al. 2004 Genetics",
+   "title": "The origin recognition complex links replication, sister chromatid cohesion and transcriptional silencing in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1534/genetics.103.024851",
+   "first": "Suter",
+   "year": "2004",
+   "authors": "Suter B, Tong A, Chang M, Yu L, Brown GW, Boone C, Rine J",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "12906789",
    "cite": "Sutherland et al. 2003 Curr Biol",
    "title": "Elm1p is one of three upstream kinases for the Saccharomyces cerevisiae SNF1 complex",
@@ -49293,6 +50146,18 @@
    "first": "Suzuki",
    "year": "2001",
    "authors": "Suzuki T, Park H, Kwofie MA, Lennarz WJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "11404326",
+   "cite": "Suzuki et al. 2001 Genetics",
+   "title": "The Saccharomyces cerevisiae small GTPase, Gsp1p/Ran, is involved in 3' processing of 7S-to-5.8S rRNA and in degradation of the excised 5'-A0 fragment of 35S pre-rRNA, both of which are carried out by the exosome",
+   "url": "https://doi.org/10.1093/genetics/158.2.613",
+   "first": "Suzuki",
+   "year": "2001",
+   "authors": "Suzuki N, Noguchi E, Nakashima N, Oki M, Ohba T, Tartakoff A, Ohishi M, Nishimoto T",
    "used": [
     "literature"
    ]
@@ -51086,6 +51951,18 @@
    ]
   },
   {
+   "pmid": "8172904",
+   "cite": "Tomkinson et al. 1994 Biochemistry",
+   "title": "Purification of Rad1 protein from Saccharomyces cerevisiae and further characterization of the Rad1/Rad10 endonuclease complex",
+   "url": "https://doi.org/10.1021/bi00183a038",
+   "first": "Tomkinson",
+   "year": "1994",
+   "authors": "Tomkinson AE, Bardwell AJ, Tappe N, Ramos W, Friedberg EC",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24412063",
    "cite": "Tomko et al. 2014 Mol Cell",
    "title": "The intrinsically disordered Sem1 protein functions as a molecular tether during proteasome lid biogenesis",
@@ -51261,6 +52138,18 @@
    "first": "Tower",
    "year": "2011",
    "authors": "Tower RJ, Fagarasanu A, Aitchison JD, Rachubinski RA",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "7929564",
+   "cite": "Townsley et al. 1994 J Cell Biol",
+   "title": "Retrieval of HDEL proteins is required for growth of yeast cells",
+   "url": "https://doi.org/10.1083/jcb.127.1.21",
+   "first": "Townsley",
+   "year": "1994",
+   "authors": "Townsley FM, Frigerio G, Pelham HR",
    "used": [
     "literature"
    ]
@@ -51671,6 +52560,18 @@
    "first": "Tseng",
    "year": "2025",
    "authors": "Tseng CH, Hsieh WL, Chiang WT, Hu NJ, Lin CL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "10947841",
+   "cite": "Tsujii et al. 2000 Genes Cells",
+   "title": "Ebp2p, yeast homologue of a human protein that interacts with Epstein-Barr virus nuclear antigen 1, is required for pre-rRNA processing and ribosomal subunit assembly",
+   "url": "https://doi.org/10.1046/j.1365-2443.2000.00346.x",
+   "first": "Tsujii",
+   "year": "2000",
+   "authors": "Tsujii R, Miyoshi K, Tsuno A, Matsui Y, Toh-e A, Miyakawa T, Mizuta K",
    "used": [
     "literature"
    ]
@@ -52217,6 +53118,18 @@
    ]
   },
   {
+   "pmid": "23290554",
+   "cite": "Urbanek et al. 2013 Curr Biol",
+   "title": "A novel actin-binding motif in Las17/WASP nucleates actin filaments independently of Arp2/3",
+   "url": "https://doi.org/10.1016/j.cub.2012.12.024",
+   "first": "Urbanek",
+   "year": "2013",
+   "authors": "Urbanek AN, Smith AP, Allwood EG, Booth WI, Ayscough KR",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "10608875",
    "cite": "Urbanowski et al. 1999 J Biol Chem",
    "title": "The iron transporter Fth1p forms a complex with the Fet5 iron oxidase and resides on the vacuolar membrane",
@@ -52649,6 +53562,18 @@
    ]
   },
   {
+   "pmid": "8943325",
+   "cite": "Varanasi et al. 1996 Mol Cell Biol",
+   "title": "The Cyc8 (Ssn6)-Tup1 corepressor complex is composed of one Cyc8 and four Tup1 subunits",
+   "url": "https://doi.org/10.1128/MCB.16.12.6707",
+   "first": "Varanasi",
+   "year": "1996",
+   "authors": "Varanasi US, Klis M, Mikesell PB, Trumbly RJ",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "34853311",
    "cite": "Varejão et al. 2021 Nat Commun",
    "title": "Structural basis for the E3 ligase activity enhancement of yeast Nse2 by SUMO-interacting motifs",
@@ -52973,6 +53898,18 @@
    ]
   },
   {
+   "pmid": "10394905",
+   "cite": "Verna et al. 1999 Mol Gen Genet",
+   "title": "A novel role for the mating type (MAT) locus in the maintenance of cell wall integrity in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1007/s004380050011",
+   "first": "Verna",
+   "year": "1999",
+   "authors": "Verna J, Ballester R",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "26423792",
    "cite": "Vernekar et al. 2015 Biochim Biophys Acta",
    "title": "Yeast Bud27 modulates the biogenesis of Rpc128 and Rpc160 subunits and the assembly of RNA polymerase III",
@@ -53028,6 +53965,18 @@
    "first": "Versele",
    "year": "2004",
    "authors": "Versele M, Thorner J",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "15282341",
+   "cite": "Versele et al. 2004 Mol Biol Cell",
+   "title": "Protein-protein interactions governing septin heteropentamer assembly and septin filament organization in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1091/mbc.e04-04-0330",
+   "first": "Versele",
+   "year": "2004",
+   "authors": "Versele M, Gullbrand B, Shulewitz MJ, Cid VJ, Bahmanyar S, Chen RE, Barth P, Alber T, Thorner J",
    "used": [
     "literature"
    ]
@@ -53184,6 +54133,18 @@
    "first": "Vild",
    "year": "2014",
    "authors": "Vild CJ, Xu Z",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "18629168",
+   "cite": "Vilella et al. 2004 Comp Funct Genomics",
+   "title": "Evolution and cellular function of monothiol glutaredoxins: involvement in iron-sulphur cluster assembly",
+   "url": "https://doi.org/10.1002/cfg.406",
+   "first": "Vilella",
+   "year": "2004",
+   "authors": "Vilella F, Alves R, Rodríguez-Manzaneque MT, Bellí G, Swaminathan S, Sunnerhagen P, Herrero E",
    "used": [
     "literature"
    ]
@@ -53573,6 +54534,18 @@
    ]
   },
   {
+   "pmid": "29341399",
+   "cite": "Vázquez-Ibarra et al. 2018 FEBS J",
+   "title": "Activation of the Hog1 MAPK by the Ssk2/Ssk22 MAP3Ks, in the absence of the osmosensors, is not sufficient to trigger osmostress adaptation in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1111/febs.14385",
+   "first": "Vázquez-Ibarra",
+   "year": "2018",
+   "authors": "Vázquez-Ibarra A, Subirana L, Ongay-Larios L, Kawasaki L, Rojas-Ortega E, Rodríguez-González M, de Nadal E, Posas F, Coria R",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "21525245",
    "cite": "Vögtle et al. 2011 Mol Biol Cell",
    "title": "Mitochondrial protein turnover: role of the precursor intermediate peptidase Oct1 in protein stabilization",
@@ -53820,6 +54793,18 @@
    "first": "Wan",
    "year": "2015",
    "authors": "Wan K, Yabuki Y, Mizuta K",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "10075735",
+   "cite": "Wang et al. 1999 J Biol Chem",
+   "title": "The essential role of Saccharomyces cerevisiae CDC6 nucleotide-binding site in cell growth, DNA synthesis, and Orc1 association",
+   "url": "https://doi.org/10.1074/jbc.274.12.8291",
+   "first": "Wang",
+   "year": "1999",
+   "authors": "Wang B, Feng L, Hu Y, Huang SH, Reynolds CP, Wu L, Jong AY",
    "used": [
     "literature"
    ]
@@ -54192,6 +55177,18 @@
    "first": "Wang",
    "year": "2020",
    "authors": "Wang C, Guo Z, Zhan X, Yang F, Wu M, Zhang X",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "32673164",
+   "cite": "Wang et al. 2020 Mol Biol Cell",
+   "title": "A novel mechanism for the retention of Golgi membrane proteins mediated by the Bre5p/Ubp3p deubiquitinase complex",
+   "url": "https://doi.org/10.1091/mbc.E20-03-0168",
+   "first": "Wang",
+   "year": "2020",
+   "authors": "Wang P, Ye Z, Banfield DK",
    "used": [
     "literature"
    ]
@@ -54593,6 +55590,30 @@
    ]
   },
   {
+   "pmid": "25358379",
+   "cite": "Webert et al. 2014 Nat Commun",
+   "title": "Functional reconstitution of mitochondrial Fe/S cluster synthesis on Isu1 reveals the involvement of ferredoxin",
+   "url": "https://doi.org/10.1038/ncomms6013",
+   "first": "Webert",
+   "year": "2014",
+   "authors": "Webert H, Freibert SA, Gallo A, Heidenreich T, Linne U, Amlacher S, Hurt E, Mühlenhoff U, Banci L, Lill R",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "25303532",
+   "cite": "Webster et al. 2014 Cell",
+   "title": "Surveillance of nuclear pore complex assembly by ESCRT-III/Vps4",
+   "url": "https://doi.org/10.1016/j.cell.2014.09.012",
+   "first": "Webster",
+   "year": "2014",
+   "authors": "Webster BM, Colombi P, Jäger J, Lusk CP",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "27733427",
    "cite": "Webster et al. 2016 EMBO J",
    "title": "Chm7 and Heh1 collaborate to link nuclear pore complex quality control with nuclear envelope sealing",
@@ -54648,6 +55669,18 @@
    "first": "Wei",
    "year": "2004",
    "authors": "Wei J, Sherman F",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "16765893",
+   "cite": "Wei et al. 2006 Structure",
+   "title": "Structure of a central component of the yeast kinetochore: the Spc24p/Spc25p globular domain",
+   "url": "https://doi.org/10.1016/j.str.2006.04.007",
+   "first": "Wei",
+   "year": "2006",
+   "authors": "Wei RR, Schnell JR, Larsen NA, Sorger PK, Chou JJ, Harrison SC",
    "used": [
     "literature"
    ]
@@ -56304,6 +57337,18 @@
    "first": "Xu",
    "year": "2019",
    "authors": "Xu H, Fang T, Yan H, Jiang L",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "39322276",
+   "cite": "Xu et al. 2024 RNA",
+   "title": "Sod1-deficient cells are impaired in formation of the modified nucleosides mcm(5)s(2)U and yW in tRNA",
+   "url": "https://doi.org/10.1261/rna.080181.124",
+   "first": "Xu",
+   "year": "2024",
+   "authors": "Xu F, Byström AS, Johansson MJO",
    "used": [
     "literature"
    ]
@@ -58205,6 +59250,18 @@
    ]
   },
   {
+   "pmid": "28191894",
+   "cite": "Zhai et al. 2017 Nat Struct Mol Biol",
+   "title": "Open-ringed structure of the Cdt1-Mcm2-7 complex as a precursor of the MCM double hexamer",
+   "url": "https://doi.org/10.1038/nsmb.3374",
+   "first": "Zhai",
+   "year": "2017",
+   "authors": "Zhai Y, Cheng E, Wu H, Li N, Yung PY, Gao N, Tye BK",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "9224718",
    "cite": "Zhan et al. 1997 Genes Dev",
    "title": "Differential regulation of FUS3 MAP kinase by tyrosine-specific phosphatases PTP2/PTP3 and dual-specificity phosphatase MSG5 in Saccharomyces cerevisiae",
@@ -58884,6 +59941,18 @@
    "first": "Zhou",
    "year": "2014",
    "authors": "Zhou L, Hang J, Zhou Y, Wan R, Lu G, Yin P, Yan C, Shi Y",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "24513854",
+   "cite": "Zhou et al. 2014 Cell Res",
+   "title": "Crystal structure and biochemical analysis of the heptameric Lsm1-7 complex",
+   "url": "https://doi.org/10.1038/cr.2014.18",
+   "first": "Zhou",
+   "year": "2014",
+   "authors": "Zhou L, Zhou Y, Hang J, Wan R, Lu G, Yan C, Shi Y",
    "used": [
     "literature"
    ]

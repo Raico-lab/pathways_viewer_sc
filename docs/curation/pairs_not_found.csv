@@ -1810,3 +1810,97 @@ YPQ1,GPA2,stm1,gpa2,2026-10-24,,事前検索で 0 件（tools/prescreen_sc.py、
 YPQ2,GPA2,stm1,gpa2,2026-10-24,,事前検索で 0 件（tools/prescreen_sc.py、両方の名前と出芽酵母の絞り込み）
 YPT6,TOR2,ryh1,tor1,2026-10-24,,事前検索で 0 件（tools/prescreen_sc.py、両方の名前と出芽酵母の絞り込み）
 YSP3,NUC1,isp6,pnu1,2026-10-24,,事前検索で 0 件（tools/prescreen_sc.py、両方の名前と出芽酵母の絞り込み）
+CLB2,CLB3,cig2,rem1,2026-10-24,1427070;20581451;27794027;12972503;1387566;11566880,Clb2 と Clb3 は機能の重なる B 型サイクリン（27794027「functional overlap」、12972503 は冗長性）として並んで出てくるだけで、一方が他方に作用する関係は書かれていない。分裂酵母の記録（Cig2→Rem1 抑制）に当たる記述なし
+CLB1,CLB3,cig2,rem1,2026-10-24,1427070;18423199;8455600;22209902;7672594;8918881,Clb1 と Clb3 は減数分裂 I と II で使い分けられる（18423199）・冗長なサイクリンとして並ぶだけで、互いに作用する関係は書かれていない
+CLB1,CLB4,cig2,rem1,2026-10-24,1427070;1387566;7672594;8566747;12972503;8918881,Clb1〜Clb4 が冗長に働く・同時に発現するという記述だけで、Clb1 と Clb4 の間の作用は書かれていない
+CLB2,CLB4,cig2,rem1,2026-10-24,1427070;20581451;1387566;12972503;22002907;15956196,clb2 と clb3 clb4 の合成致死（20581451）など機能の重なりだけで、Clb2 と Clb4 の間の作用は書かれていない
+PRB1,NUC1,isp6,pnu1,2026-10-24,27980089;39756571;29562720;11706177;15925308;9880512;20057077;12033852;795426,"事前検索の論文はどれも別の話題（スプライソソーム・RNase T1 など）で、Prb1 と Nuc1 の関係は書かれていない。追加検索 (Prb1 OR ""proteinase B"") AND (Nuc1 OR nuclease) AND cerevisiae は 0 件"
+CDC28,GLC7,cdc2,dis2,2026-10-24,22750472;8164671;37090579;8722762;37690059;28265048;39614056,37690059・37090579 は Cdk1 を不活性化した後の分裂期終了に PP1（Glc7）が要ると書くだけで、Cdk1 が Glc7 をリン酸化・抑制する記述はない。25487150 は分裂酵母。追加検索 (Cdc28 OR Cdk1) AND Glc7 AND phosphorylat* でも見つからない
+RPB3,RPB10,rpb3,rpb10,2026-10-24,9325316;9322754;10653691;9642054;9837983;11168400;16621069;7597027,出芽酵母だけの論文が無い。10653691 は分裂酵母の Rpb3 を出芽酵母で発現し、宿主の Rpb10・Rpb11 の増量で増殖が戻るという異種間の実験。他は分裂酵母・古細菌・トリパノソーマ
+TAF5,GCN5,taf5,gcn5,2026-10-24,9742103;31969703;11279037;14726532;9674426;11585915;11857084,31969703 は SAGA の構造で Taf5 と Gcn5 が同じ複合体にあるだけ。11585915 は TAF90（TAF5）変異が SAGA の構造に影響すると書くが Gcn5 との関係は書かれていない。11279037 は分裂酵母
+MCM10,MCM5,cdc23,mcm5,2026-10-24,27751725;12185500;28510759;12808023;10783164;39364137,27751725・28510759 は mcm5-bob1 背景での mcm10 変異の解析で、Mcm10 と Mcm5 の関係は書かれていない。10783164 は Mcm10 と MCM2-7（とくに Mcm7）の結合、39364137 は MCM 全体との結合で、Mcm5 を特定していない。12185500 は分裂酵母、12808023 はショウジョウバエ
+SLT2,PTC1,pmk1,ptc1,2026-10-24,16973600,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（PTC1→SLT2 inhibition（PMID 26546002））なので書かない。今回読んだ要旨でも PTC1→SLT2 inhibition（PMID 16973600）を確かめた
+SLT2,TOR1,pmk1,tor2,2026-10-24,21331237,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（TOR1→SLT2 inhibition（PMID 21331237））なので書かない。今回読んだ要旨でも TOR1→SLT2 inhibition（PMID 21331237）を確かめた
+DBF2,NUD1,sid2,cdc11,2026-10-24,23579499,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（NUD1→DBF2 binding（PMID 23579499））なので書かない。今回読んだ要旨でも NUD1→DBF2 binding（PMID 23579499）を確かめた
+GPX2,YAP1,gpx1,pap1,2026-10-24,15135069,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（YAP1→GPX2 transcription（PMID 15135069））なので書かない。今回読んだ要旨でも YAP1→GPX2 transcription（PMID 15135069）を確かめた
+MIG1,HXT1,scr1,ght5,2026-10-24,28583118,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（HXT1→MIG1 localization（PMID 28583118））なので書かない。今回読んだ要旨でも HXT1→MIG1 localization（PMID 28583118）を確かめた
+SCH9,GPA2,sck1,gpa2,2026-10-24,9524122,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（GPA2→SCH9 activation（PMID 9524122））なので書かない。今回読んだ要旨でも GPA2→SCH9 activation（PMID 9524122）を確かめた
+BNI1,TPM1,cdc12,cdc8,2026-10-24,27866892,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（TPM1→BNI1 activation（PMID 27866892））なので書かない。今回読んだ要旨でも TPM1→BNI1 activation（PMID 27866892）を確かめた
+SEC12,RER1,spo14,rer1,2026-10-24,9152025,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（RER1→SEC12 localization（PMID 9152025））なので書かない。今回読んだ要旨でも RER1→SEC12 localization（PMID 9152025）を確かめた
+SET2,GCN5,set2,gcn5,2026-10-24,37796660,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（GCN5→SET2 acetylation（PMID 37796660））なので書かない。今回読んだ要旨でも GCN5→SET2 acetylation（PMID 37796660）を確かめた
+SLT2,PTP3,pmk1,pyp2,2026-10-24,10523653,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（PTP3→SLT2 dephosphorylation（PMID 10523653））なので書かない。今回読んだ要旨でも PTP3→SLT2 dephosphorylation（PMID 10523653）を確かめた
+SLT2,SDP1,pmk1,pmp1,2026-10-24,11923319,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（SDP1→SLT2 dephosphorylation（PMID 11923319））なので書かない。今回読んだ要旨でも SDP1→SLT2 dephosphorylation（PMID 11923319）を確かめた
+FKH1,HCM1,fkh2,sep1,2026-10-24,16912276,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（HCM1→FKH1 transcription（PMID 16912276））なので書かない。今回読んだ要旨でも HCM1→FKH1 transcription（PMID 16912276）を確かめた
+FKH2,HCM1,fkh2,sep1,2026-10-24,16912276,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（HCM1→FKH2 transcription（PMID 16912276））なので書かない。今回読んだ要旨でも HCM1→FKH2 transcription（PMID 16912276）を確かめた
+PIL1,PKH2,pil1,pdk1,2026-10-24,37387118,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（PKH2→PIL1 phosphorylation（PMID 37387118））なので書かない。今回読んだ要旨でも PKH2→PIL1 phosphorylation（PMID 37387118）を確かめた
+SSA4,HSF1,ssa2,hsf1,2026-10-24,14750950,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（HSF1→SSA4 transcription（PMID 14750950））なので書かない。今回読んだ要旨でも HSF1→SSA4 transcription（PMID 14750950）を確かめた
+SWI4,CLB2,res1,cig2,2026-10-24,8649372,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（CLB2→SWI4 binding（PMID 8649372）; CLB2→SWI4 phosphorylation（PMID 8402888;8649372））なので書かない。今回読んだ要旨でも CLB2→SWI4 binding（PMID 8649372）を確かめた
+YAP1,TRX1,pap1,trx1,2026-10-24,10497208,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（TRX1→YAP1 inhibition（PMID 10497208））なので書かない。今回読んだ要旨でも TRX1→YAP1 inhibition（PMID 10497208）を確かめた
+CDC28,RTS1,cdc2,par1,2026-10-24,26715668,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（RTS1→CDC28 dephosphorylation（PMID 26715668））なので書かない。今回読んだ要旨でも RTS1→CDC28 dephosphorylation（PMID 26715668）を確かめた
+FUS2,CDC42,gef1,cdc42,2026-10-24,41160431,既存: 出芽酵母の論文に関係はあるが、この組は sample_data/literature/verified_sc_from_sp1.csv に確認済み（CDC42→FUS2 activation（PMID 22323294））なので書かない。今回読んだ要旨でも FUS2→CDC42 binding（PMID 41160431）を確かめた
+MSH3,RAD51,msh3,rad51,2026-10-24,12368472;32470850;38315739;32355220,出芽酵母の論文では両方が出てくるだけ。32470850 は msh3 欠失が rad5Δ を抑えず、抑圧が RAD51 に依らないと書くが Msh3 と Rad51 の関係ではない。検索: Msh3[tiab] AND Rad51[tiab] AND yeast（32355220 は分裂酵母）
+CHD1,NAP1,hrp1,nap1,2026-10-24,14585955;15766286,どちらもクロマチン集合系での欠失株のスクリーニングで両方が出てくるだけ（関係の記述なし）。検索: Chd1[tiab] AND Nap1[tiab] AND yeast
+GAT1,PUT4,gaf1,put4,2026-10-24,24415948;8455553;10048020;8416910,GAT1（NIL1）と PUT4 が同じ論文に出てくるだけ。PUT4 の窒素カタボライト抑制と GLN3 依存は書かれるが、Gat1 が PUT4 の発現を制御するとは要旨に書かれていない
+GLR1,GRX1,pgr1,grx2,2026-10-24,19622355;12612609;30419257,19622355 は Glr1・Grx1 を精製したが両者の関係は書かれない。12612609 はグルタレドキシンの酸化還元状態が GSSG/GSH に連動すると書くが Grx1 の名指しは要旨になく本文も PMC で読めない
+HOG1,SOD2,sty1,sod2,2026-10-24,29165856;11403849,29165856 は sod2 欠失と Hog1 のリン酸化を別々に調べただけ。11403849 の SOD2 は Z. rouxii の Na+/H+ 対向輸送体で別の遺伝子。Hog1[tiab] AND (Sod2 OR MnSOD) でも出芽酵母の関係は見つからない
+MCM10,ORC5,cdc23,orc5,2026-10-24,11168584;12808023;12185500;11095689,11168584 は Mcm10 が ORC と遺伝的に相互作用し Orc1 と同じ点に局在すると書くが Orc5 は名指ししない。他はショウジョウバエ・分裂酵母・ヒト
+MDS3,RAS2,ral2,ras1,2026-10-24,9383076;25016004;19087957;21856932;20637622,9383076 は RAS2-Val19 との相互作用とだけ書き、中身は要旨にない（本文は PMC で読めない）。19087957 は MDS3 を Ras/cAMP 経路に関わる遺伝子とするが RAS2 を名指ししない。25016004 は進化実験で両遺伝子に変異が出ただけ
+MEX67,GLE2,mex67,rae1,2026-10-24,11104765,11104765 は Nup116-GLFG の過剰発現で Mex67 は核に溜まるが Gle2 は核膜孔に残ると書くだけで両者の関係はない。検索: Mex67[tiab] AND Gle2[tiab]（1 件）
+MSS4,PLC1,its3,plc1,2026-10-24,9475724;31813476,9475724 は MSS4 と PLC1 がどちらも tor2 変異の多コピー抑圧遺伝子とするだけ。31813476 は Sch A の毒性を変える酵素として並べるだけ
+MYO2,BNR1,myo52,fus1,2026-10-24,21486946;20598539,21486946 は Bni1・Bnr1・Myo2 がアクチンケーブルの動態を制御すると並べるだけ。20598539 は Kar9 の分解に Bnr1 と Myo2 による輸送がそれぞれ要ると書くが両者の関係ではない
+AFG3,MGM1,yta12,msp1,2026-10-24,17615298;23184936,17615298 は m-AAA（Yta10・Yta12）が酵母に入れた哺乳類の OPA1 の加工に要ると書くが、Mgm1 は Pcp1 が切るとする。23184936 は Mgm1 融合タンパク質の仕分けを m-AAA 変異株で見ただけ
+CDC3,DBF2,spn1,sid2,2026-10-24,11564880;10984431,11564880 は Mob1 のくびれへの局在に CDC3 と DBF2 が要ると書くが Cdc3→Dbf2 ではない。10984431 は Dbf2 のくびれへの局在がセプチンに依存すると書くが Cdc3 を名指ししない（本文は PMC にない）
+CDC5,CDC23,plo1,cut23,2026-10-24,10871279,10871279 は Cdc5 が試験管内で Cdc16・Cdc27 をリン酸化すると書くが Cdc23 は Cdc28 のリン酸化部位として出てくるだけ。Cdc5 と Cdc23 の結合は書かれない
+TPM2,BNI1,cdc8,cdc12,2026-10-24,27866892;40924756;38617342,否定: 27866892 で Tpm1 は Bni1 による核形成を強く促すが Tpm2 は Bni1 にも Bnr1 にも作用しない（試験管内）。40924756 は Tpm2 が Bni1・Bnr1 どちらが作ったアクチン繊維にも区別なく結合すると書く（Tpm2 と Bni1 の関係ではない）
+SWI4,CLB1,res1,cig2,2026-10-24,8566747;8402888;8103939,sample_data/literature/verified_sc_from_sp1.csv に同じ組（CLB1→SWI4、8566747）が既にあるので書かない
+CDC5,MCM1,plo1,mbx1,2026-10-24,7565744;19943917,sample_data/literature/verified_sc_from_sp1.csv に同じ組（MCM1→CDC5、7565744）が既にあるので書かない
+HSF1,TRR1,prr1,trr1,2026-10-24,37425817;38381577,sample_data/literature/verified_sc_from_sp1.csv に同じ組（TRR1→HSF1、38381577）が既にあるので書かない
+LSP1,PKH2,pil1,pdk1,2026-10-24,26743850;18296441,sample_data/literature/verified_sc_from_sp1.csv に同じ組（PKH2→LSP1、18296441）が既にあるので書かない
+PIL1,PKH1,pil1,pdk1,2026-10-24,18034155;18296441,sample_data/literature/verified_sc_from_sp1.csv に同じ組（PKH1→PIL1、18296441）が既にあるので書かない
+SGO1,CDC20,sgo1,slp1,2026-10-24,28514186;15797380,sample_data/literature/verified_sc_from_sp1.csv に同じ組（CDC20→SGO1、28514186）が既にあるので書かない
+SSA3,HSF1,ssa2,hsf1,2026-10-24,1644272;14612437,sample_data/literature/verified_sc_from_sp1.csv に同じ組（HSF1→SSA3、14612437）が既にあるので書かない
+TSA2,YAP1,tpx1,pap1,2026-10-24,24074273;19137554,sample_data/literature/verified_sc_from_sp1.csv に同じ組（YAP1→TSA2、23457300）が既にあるので書かない
+BDF2,SIR2,bdf2,sir2,2026-10-24,25572496,sample_data/literature/verified_sc_from_sp1.csv に同じ組（SIR2→BDF2、25572496）が既にあるので書かない
+CDC7,HST3,hsk1,hst4,2026-10-24,37811746,sample_data/literature/verified_sc_from_sp1.csv に同じ組（HST3→CDC7、37811746）が既にあるので書かない
+CDC7,HST4,hsk1,hst4,2026-10-24,37811746,sample_data/literature/verified_sc_from_sp1.csv に同じ組（HST4→CDC7、37811746）が既にあるので書かない
+CKB1,PTC3,ckb1;ckb2,ptc2,2026-10-24,17325030,検索: (Ckb1 OR Ckb2 OR CK2) AND Ptc3 AND cerevisiae は 1 件。要旨は Ckb1・Ckb2 が Ptc2 と Rad53 FHA1 の結合に要り、Ckb1 が Ptc2 に結合し CK2 が Ptc2 T376 をリン酸化すると書くが、Ptc3 との関係は書かれていない（同じ論文に両方出てくるだけ）
+CKB2,PTC3,ckb1;ckb2,ptc2,2026-10-24,17325030,CKB1–PTC3 と同じ。要旨の CK2 の基質は Ptc2 だけで、Ptc3 との関係は書かれていない
+CNM67,CDC5,sid4,plo1,2026-10-24,40601630,要旨: Cdc5 が SPB の Cnm67・Mps3 をリン酸化する（40601630）。この組は 1 回目に CDC5→CNM67 のリン酸化として確認済み（verified_sc_from_sp1.csv）なので書かない。分裂酵母の記録（sid4→plo1、SPB への動員）とは向きが逆。動員の因子として要旨が挙げるのは Nud1・Spc110・Spc72 で Cnm67 ではない
+DED1,CHK1,sum3,chk1,2026-10-24,30377154,検索: Ded1 AND Chk1 AND cerevisiae は 1 件。要旨は Rad53 の基質に Ded1 があると書き、Chk1 はチェックポイントの効果キナーゼとして名前が出るだけ（同じ論文に両方出てくるだけ）
+DED1,CLB1,sum3,cig2,2026-10-24,9566876,検索: Ded1 AND (Clb1 OR Clb2 OR cyclin) AND cerevisiae は 1 件。toa2 変異体で CLB1・CLB2 の転写と DED1 の発現が下がると書くだけで、Ded1 と Clb1 の関係は書かれていない
+DED1,CLB2,sum3,cig2,2026-10-24,9566876,DED1–CLB1 と同じ。toa2 変異で両方の発現が下がるとだけ書き、Ded1 による Clb2 の翻訳の制御は書かれていない
+DIS3,SRM1,dis3,pim1,2026-10-24,8896453,否定: 出芽酵母の Dis3 は Ran と Cnr1（Gsp1）には直接結合するが、RCC1 の相同体 Srm1 には結合しない（ツーハイブリッド・結合実験、8896453）。Dis3–Spi1–Pim1 の複合体は分裂酵母での記録
+DST1,RPO26,tfs1,rpb6,2026-10-24,7597027,検索: Dst1 AND (Rpb6 OR Rpo26)、TFIIS AND Rpb6、Rpo26 AND TFIIS（cerevisiae）はいずれも 0 件。事前検索の 7597027 は古細菌と真核の RNA ポリメラーゼのサブユニットの相同性の論文で、関係は書かれていない
+GCN5,AGP3,gcn5,agp3,2026-10-24,22992726,検索: Gcn5 AND Agp3 AND cerevisiae は 1 件で、分裂酵母の論文（AGP3 は分裂酵母のパーミアーゼの最も近い出芽酵母の相同体として名前が出るだけ）。出芽酵母の論文は無い
+GIN4,HSL7,cdr1,skb1,2026-10-24,10490648;10805747,検索: Hsl7 AND (Gin4 OR Kcc4) は 2 件。Hsl7 が結合するのは Hsl1 の C 末端（Gin4・Kcc4 には対応する配列が無い）と Swe1。10805747 は Gin4 がセプチンの組織化に働くと書くが、Hsl7 との関係は書かれていない
+HOG1,GLO2,sty1,glo2,2026-10-24,21310260,検索: Hog1 AND (Glo2 OR Glo4 OR glyoxalase II)・Hog1 AND glyoxalase。総説の要旨は Hog1・Msn2/4 による発現の制御を GLO1 についてだけ書き、GLO2・GLO4 については書かない
+HOG1,GLO4,sty1,glo2,2026-10-24,21310260,HOG1–GLO2 と同じ。Hog1 による制御は GLO1 だけ
+KCC4,HSL7,cdr1,skb1,2026-10-24,10490648;10805747,GIN4–HSL7 と同じ。10805747 は hsl1・kcc4 の変異はセプチンの組織化に影響しないと書くだけで、Kcc4 と Hsl7 の関係は書かれていない
+MCK1,TOR1,gsk3,tor2,2026-10-24,27923067,要旨: Mck1 は Yak1・Rim15 とともに TOR1 に制御される貯蔵糖の蓄積と経時寿命の延長を仲介する（27923067）。この組は 1 回目に TOR1→MCK1 として確認済み（verified_sc_from_sp1.csv）なので書かない。分裂酵母の記録（gsk3→tor2 の抑制）とは向きが逆
+MDS3,RAS1,ral2,ras1,2026-10-24,25016004,検索: Mds3 AND Ras1・Ras1 AND Mkt1（cerevisiae）は 1 件。実験進化の集団で MDS3/MKT1 と RAS1/RAS2 に適応変異が見つかったとだけ書き、両者の関係は書かれていない
+NRD1,RPO21,seb1,rpb1,2026-10-24,22286094,要旨: Sen1 と Nrd1 は Rpb1 の CTD と直接相互作用する（22286094）。この組は 1 回目に RPO21–NRD1 の結合として確認済み（verified_sc_from_sp1.csv）なので書かない。分裂酵母と同じ形（結合）
+NSI1,RPA12,reb1,rpa12,2026-10-24,27935059,検索: Nsi1 AND Rpa12 AND cerevisiae は 1 件。Rpa12 と Nsi1 がどちらも Pol I の転写終結に関わるとだけ書き、両者の結合・作用は書かれていない（同じ論文に両方出てくるだけ）
+PEP12,VAM7,pep12,vsl1,2026-10-24,19166604,検索: Pep12 AND Vam7（cerevisiae・yeast）は 1 件で、SNARE の系統解析。Pep12 と Vam7 の局在・結合の関係は書かれていない
+PMT1,PMT6,ogm1,ogm2,2026-10-24,10809683;12551906;24519942,10809683 は Candida albicans の論文。出芽酵母の PMT の複合体の論文 12551906 は Pmt1-Pmt2・Pmt1-Pmt3・Pmt5-Pmt3・Pmt5-Pmt2・Pmt4 のホモ複合体を書き、Pmt6 は出てこない。24519942 も Pmt1-Pmt2 だけ
+REB1,RPA12,reb1,rpa12,2026-10-24,34946888,検索: Reb1 AND (Rpa12 OR A12.2) AND cerevisiae は 1 件。rpa12Δ の Pol I が Reb1 の結合部位の上流でたまると書くが、これは DNA 上の部位で、Reb1 タンパク質と Rpa12 の関係は書かれていない
+RFA1,CHL1,ssb1,chl1,2026-10-24,34542280;35017203,34542280 は塩基編集の道具に RFA1 を使っただけ。35017203 は Chl1 の欠失で dNTP が増え RPA に覆われた ssDNA の形成が損なわれると書くが、RPA は複合体の名前だけで RFA1 は出てこず、向きも分裂酵母の記録（ssb1→chl1 の局在）と逆で間接
+RNA14,PRP28,rna14,prp28,2026-10-24,27350684,検索: Rna14 AND Prp28 AND cerevisiae は 1 件で、分裂酵母の論文。出芽酵母の論文は無い
+RPC37,CHL1,rpc37,chl1,2026-10-24,35743069,検索: Rpc37 AND Chl1 AND cerevisiae は 1 件で、分裂酵母の論文。出芽酵母の論文は無い
+RSP5,OPT2,pub1,isp4,2026-10-24,28679684,検索: Rsp5 AND Opt2、Opt2 AND (ubiquitin OR endocytosis)。要旨は Opt2 が窒素源の追加で細胞膜から減ると書くが、Rsp5 依存のエンドサイトーシスを示したのは Put4・Dal5・Ptr2 の 3 つで、Opt2 については書かれていない
+SPT8,ACE2,spt8,ace2,2026-10-24,19473263,検索: Spt8 AND Ace2 AND cerevisiae は 1 件で、分裂酵母の論文（出芽酵母の SPT8 は相同体として名前が出るだけ）
+TIP20,RAD50,drp1,rad50,2026-10-24,40940405,検索: Tip20 AND Rad50 は 1 件で、ヒトの RINT1 の論文（TIP20 は出芽酵母の相同体として名前が出るだけ）。出芽酵母の Tip20 と Rad50 の関係は書かれていない
+TOR1,BAP2,tor2,aat1;cat1;isp5;per1,2026-10-24,16407266;32081726;14757244,16407266 は TOR1 の欠失で炭素カタボライト抑制に伴うアミノ酸の取り込みの増加が消え、取り込みの増加には Bap2・Tat1 が寄与すると書くが、Tor1 が Bap2 を制御するとは書かない。32081726 は Torin2 による TOR の阻害で BAP2・TAT1 の発現が下がると書くが TOR1 と TOR2 を区別しない。14757244 はラパマイシンと Npr1（TOR の区別なし）
+TOR1,MKS1,tor2,mks1,2026-10-24,12165425;11923302;15326168,いずれも Tor1/2・Tor（ラパマイシン）とだけ書き、Tor1 と Tor2 を区別しない（Tor シグナルが Mks1 のリン酸化に集まる、15326168）。TOR1 を名指しした関係は無い
+TOR1,TAT1,tor2,aat1;cat1;isp5;per1,2026-10-24,16407266;32081726,TOR1–BAP2 と同じ。16407266 は Tor1 と Tat1 の直接の関係を書かず、32081726 は TOR を区別しない
+TOR2,GAT1,tor2,gaf1,2026-10-24,22169538;11457832;18245087;28976047,"22169538 は TORC1（Tor1 か Tor2）→ Gln3/Gat1/Ure2 と書き、Tor2 を名指ししない。11457832・18245087 は TOR・Tor1,2（ラパマイシン）。28976047 は tor2 の温度感受性変異を使うが Gln3 の核移行だけで Gat1 は書かれていない"
+TOR2,GCN2,tor2,gcn2,2026-10-24,23108671;24280780,検索: Tor2 AND Gcn2 AND cerevisiae は分裂酵母の論文だけ（23108671・24280780）。出芽酵母で Tor2 を名指しした Gcn2 の論文は無い
+TPK2,ADR1,pka1,rst2,2026-10-24,15126304;1917932;19398770,15126304 は rho0 細胞で PKA3・PKA2・ADR1 の発現が変わるとだけ書く。1917932 は TPK1 の PKA が ADR1 のペプチドをリン酸化（TPK1–ADR1 は 1 回目に確認済み）。19398770 は PKA が Ser230 を試験管内でリン酸化するが細胞内では PKA は Ser230 のリン酸化に大きな役割を持たないと書く（PKA を区別しない。TPK2 を名指ししない）
+TPK3,MAE1,pka1,mae2,2026-10-24,39175057,検索: Tpk3 AND Mae1 は 1 件。フルフラール耐性株の解析で GAL7・MAE1・TPK3 などが関連部位として並ぶだけで、両者の関係は書かれていない
+VPS15,RIC1,vps15,ric1,2026-10-24,20623139,検索: Vps15 AND Ric1 AND cerevisiae は 1 件で、分裂酵母の論文。出芽酵母の論文は無い
+VPS74,KTR1,gpp74,omh1,2026-10-24,18410729;18635803;32673164;24585773,要旨は「シス・メディアルゴルジのマンノース転移酵素」とまとめて書き、Ktr1 を名指ししない。32673164 の本文は「Ktr1p と Ktr3p は Vps74p の client として知られていない」と書く（Ktr3 は同論文で依存を示した）。24585773 の本文は Kre2 ファミリーのいくつかが Vps74 に依存するとまとめて書くだけ。Schmitz 2008（18410729）は本文が取れなかった
+VPS74,KTR2,gpp74,omh1,2026-10-24,18410729;18635803;34821548,要旨は糖転移酵素をまとめて書き、Ktr2 を名指ししない。34821548 の本文の Ktr2 は Erd1 との関係（査読意見）で、Vps74 との関係は書かれていない
+VPS74,KTR4,gpp74,omh1,2026-10-24,18410729;18635803;24585773,要旨は糖転移酵素をまとめて書き、Ktr4 を名指ししない。本文の検索でも Vps74 と Ktr4 の関係を示す文は無い
+VPS74,KTR6,gpp74,omh1,2026-10-24,18410729;18635803;24585773;355255,要旨は糖転移酵素をまとめて書き、Ktr6（Mnn6）を名指ししない。355255 は mnn6 の酵素活性の論文で Vps74 は出てこない
+VPS74,YUR1,gpp74,omh1,2026-10-24,18410729;18635803;24585773;7649981,要旨は糖転移酵素をまとめて書き、Yur1 を名指ししない。7649981 は YUR1 の欠失で GPI アンカーの側鎖が正常と書くだけで Vps74 は出てこない
+YPT7,YHC3,ypt7,btn1,2026-10-24,16291725,検索: (Btn1 OR Yhc3) AND Ypt7 は 1 件で、分裂酵母の論文。出芽酵母の論文は無い
+YTA12,MGM1,yta12,msp1,2026-10-24,17615298;23184936,17615298 は Mgm1 が Pcp1（と PARL）で切断されると書き、m-AAA（Yta10・Yta12）が要るのはヒト OPA1 の切断。23184936 は Mgm1 の C 末端を融合した報告タンパク質の選別を m-AAA の変異体で調べたもので、Mgm1 そのものへの Yta12 の作用は書かれていない
