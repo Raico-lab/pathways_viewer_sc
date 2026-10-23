@@ -35,6 +35,7 @@ POMBASE = ROOT / "raw_data" / "sp" / "POMBASE" / "gene_IDs_names_products.tsv"
 PROTEIN_NAMES = ROOT / "data" / "protein_names.csv"
 SPECIES = "sc"
 YEAST_WORDS = {"sc": r"yeast|cerevisiae", "sp": r"pombe|fission[ -]yeast"}
+YEAST_MESH = {"sc": r"Saccharomyces cerevisiae", "sp": r"Schizosaccharomyces"}   # MeSH の生物種の見出し
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 
 
@@ -117,15 +118,19 @@ def pubmed(pmids: list[str]) -> dict[str, dict]:
         xml = fetch(EUTILS + "efetch.fcgi?db=pubmed&rettype=abstract&retmode=xml&id=" + ",".join(batch))
         time.sleep(WAIT)
         abstracts = {}
+        meshes = {}
         for art in re.findall(r"<PubmedArticle>.*?</PubmedArticle>", xml, re.S):
             pid = re.search(r"<PMID[^>]*>(\d+)</PMID>", art).group(1)
             parts = re.findall(r"<ArticleTitle>(.*?)</ArticleTitle>", art, re.S) + \
                 re.findall(r"<AbstractText[^>]*>(.*?)</AbstractText>", art, re.S)
             abstracts[pid] = html.unescape(re.sub(r"<[^>]+>", "", " ".join(parts)))
+            # MeSH の見出し（要旨に種名の語がない論文も、MeSH で生物種が分かる）
+            meshes[pid] = " ".join(re.findall(r"<DescriptorName[^>]*>(.*?)</DescriptorName>", art, re.S))
         for p in batch:
             s = summary.get(p, {})
             info[p] = {"exists": bool(s) and "error" not in s, "title": s.get("title", ""),
-                       "year": s.get("pubdate", "")[:4], "journal": s.get("source", ""), "text": abstracts.get(p, "")}
+                       "year": s.get("pubdate", "")[:4], "journal": s.get("source", ""), "text": abstracts.get(p, ""),
+                       "mesh": meshes.get(p, "")}
     return info
 
 
@@ -190,7 +195,7 @@ def main():
         source = r.get("source_protein") or r.get("gene", "")
         target = r.get("target_protein") or source
         for k, p in enumerate([x.strip() for x in (r.get("pmids") or "").split(";") if x.strip()] or [""]):
-            i = info.get(p, {"exists": False, "title": "", "year": "", "journal": "", "text": ""})
+            i = info.get(p, {"exists": False, "title": "", "year": "", "journal": "", "text": "", "mesh": ""})
             text = f"{i['title']} {i['text']}"
             s_ok, t_ok = mentioned(source, text), mentioned(target, text)
             title = given[k] if k < len(given) else ""
@@ -208,7 +213,7 @@ def main():
                        "片方だけ言及" if s_ok or t_ok else "どちらにも言及なし")
             out.append([r["file"], source, r.get("target_protein") or r.get("complex", ""), r.get("interaction_type", ""),
                         r.get("effect", ""), p, i["year"], i["journal"],
-                        "yes" if re.search(YEAST_WORDS[SPECIES], text, re.I) else "no",
+                        "yes" if re.search(YEAST_WORDS[SPECIES], text, re.I) or re.search(YEAST_MESH[SPECIES], i.get("mesh", ""), re.I) else "no",
                         verdict + ("（引用は本文）" if in_body else ""), i["title"][:200]])
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t")
