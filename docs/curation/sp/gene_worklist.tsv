@@ -653,7 +653,6 @@
 2	psd2	SPAC25B8.03	1	phosphatidylserine decarboxylase Psd2	←fep1 transcription	
 2	psg2	SPCP31B10.04	1	ER/Golgi protein implicated in protein maturation or ER retrieval	←sre1 transcription	
 2	psi1	SPCC830.07c	1	Hsp40 family DNAJ domain protein Psi1	←hsf1 transcription	
-2	pst3	SPBC1734.16c	1	SIN3 family co-repressor, Clr6 and Rpd3L histone deacetylase complex subunit Pst3	←php3 transcription	
 2	ptl3	SPAC1A6.05c	1	triacylglycerol lipase ptl3	←sre1 transcription	
 2	ptp4	SPBC3D6.05	1	phosphatidate cytidylyltransferase Ptp4/Dgk1	←toe1 transcription	
 2	ptr1	SPAC19D5.04	1	HECT-type ubiquitin-protein ligase E3 Ptr1	←sst2 deubiquitination	
@@ -728,7 +727,6 @@
 2	rpp201	SPBP8B7.06	1	60S acidic ribosomal protein A2	←fhl1 transcription	
 2	rpp202	SPBC23G7.15c	1	60S acidic ribosomal protein P2	←sfp1 transcription	
 2	rpp21	SPCC16C4.19	1	RNase MRP subunit Rpp24	←fhl1 transcription	
-2	rps002	SPAPJ698.02c	1	40S ribosomal protein S0B	←fhl1 transcription	
 2	rps1101	SPAC31G5.03	1	40S ribosomal protein S11	←sfp1 transcription	
 2	rps1201	SPCC962.04	1	40S ribosomal protein S12	←fhl1 transcription	
 2	rps1602	SPAC664.04c	1	40S ribosomal protein S16	←fhl1 transcription	
@@ -780,7 +778,6 @@
 2	sfb3	SPBC4.03c	1	COPII-coated vesicle component Sfb3	←reb1 transcription	
 2	sgp1	SPAC823.11	1	sphingosine-1-phosphate phosphatase Sgp1/Lcb3	←sre1 transcription	
 2	shd1	SPAC16E8.01	1	Pan1-End3 to actin regulator adaptor, Sla1 family, Shd1	←cdc2 phosphorylation	
-2	shf1	SPAC22F8.12c	1	histone H2B-K119 ubiquitin ligase complex (HULC) subunit Shf1	←cdc2 phosphorylation	
 2	shr3	SPBC409.20c	1	ER packaging chaperone for amino acid permeases Shr3	←deb1 transcription	
 2	smb1	SPAC26A3.08	1	Sm snRNP core protein Smb1	←fhl1 transcription	
 2	smf1	SPBC3E7.14	1	Sm snRNP core protein Smf1	←mmi1 binding	
@@ -2353,7 +2350,6 @@
 3	nfs1	SPBC21D10.11c	0	mitochondrial [2Fe-2S] cluster assembly and tRNA modification cysteine desulfurase Nfs1		
 3	nfu1	SPBC1709.19c	0	mitochondrial [4Fe-4S] cluster transfer protein Nfu1		
 3	ngg1	SPBC28F2.10c	0	SAGA complex subunit Ngg1/Ada3		
-3	nhe1	SPAC977.10	0	plasma membrane/prospore membrane sodium ion/proton antiporter Nhe1/Sod2		
 3	nhm1	SPBP4H10.20	0	m7G(5')pppN diphosphatase Nhm1		
 3	nht1	SPAC10F6.08c	0	Ino80 complex HMG box subunit Nht1		
 3	nhx1	SPAC15A10.06	0	vacuolar/ prevacuolar endosome sodium/potassium ion/proton antiporter Nhx1		
@@ -2558,7 +2554,6 @@
 3	por1	SPAC1635.01	0	mitochondrial outer membrane channel Por1		
 3	pos5	SPAC323.01c	0	mitochondrial NADH kinase Pos5		
 3	pot1	SPAC26H5.06	0	shelterin complex ssDNA binding subunit Pot1		
-3	ppa1	SPAC823.15	0	serine/threonine protein phosphatase PP2A catalytic subunit Ppa1		
 3	ppc1	SPCC4B3.18	0	phosphopantothenate-cysteine ligase Cab2		
 3	ppk11	SPAC2C4.14c	0	PAK-related GC kinase Ppk11		
 3	ppk13	SPAC3H1.13	0	serine/threonine protein kinase Ppk13		
@@ -2606,7 +2601,6 @@
 3	psg1	SPBC21C3.17c	0	ER/Golgi protein implicated in protein maturation or ER retrieval Psg1		
 3	pso2	SPAC22A12.01c	0	DNA 5' exonuclease		
 3	psr1	SPAC2F7.02c	0	RNA polymerase II CTD S5 small phosphatase Psr1		
-3	pst2	SPAC23C11.15	0	Clr6 histone deacetylase complex subunit Pst2		
 3	ptb1	SPAC167.02	0	geranylgeranyltransferase II beta subunit Ptb1		
 3	ptc2	SPCC1223.11	0	serine/threonine protein phosphatase PP2C catalytic subunit Ptc2		
 3	ptc5	SPAC10F6.17c	0	mitochondrial pyruvate dehydrogenase (lipoamide) phosphatase		

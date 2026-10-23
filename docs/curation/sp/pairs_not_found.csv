@@ -6401,3 +6401,31 @@ wat1,isp5,LST8,GAP1,2026-10-24,,事前検索で 0 件（tools/prescreen_pairs.py
 wat1,meu22,LST8,GAP1,2026-10-24,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
 wat1,nrg1,LST8,GAP1,2026-10-24,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
 wat1,per1,LST8,GAP1,2026-10-24,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
+arp42,mst1,ARP4,ESA1,2026-10-24,15483052,事前検索の 1 本（15483052）は Alp5（Arp4 の相同体、遺伝子 alp5）と Mst1 HAT の複合体の論文で、arp42（SWI/SNF・RSC の Arp42）は出てこない
+atg20,atg24,ATG20,SNX4,2026-10-24,27737912,要旨では Atg24 はホモオリゴマーを作り、Atg20 がヘテロオリゴマーを作る相手は Atg24b（atg2402）。Atg20 と Atg24 は重複して働くと書くが結合は書かない（逆向き atg24→atg20 の other は verified_sp_pairs5 にある）
+cdc42,gef1,CDC42,FUS2,2026-10-24,26941334;30709916;31666919;26246599;31591131;30726745;31719163;32722101;32932721;17637568;34731607;29930085;22604726;25411334;12529446;24554432;40878921;12972551;19646873,分裂酵母の要旨は Gef1 が Cdc42 の GEF として Cdc42 を活性化する向きだけを書く（逆向き gef1→cdc42 は verified_sp_round1 にある）。Cdc42 が Gef1 に作用するとは書かない。cdc42[tiab] AND gef1[tiab]（事前検索の 19 本）
+cdc42,gef3,CDC42,FUS2,2026-10-24,25411334,Gef3 は Rho4 の GEF で、セプチン・Mid2 と結合する。Cdc42 と Gef3 の関係は書かれない
+cdc18,orc1,CDC6,ORC1,2026-10-24,8895665;12185500;10747035;8618924,既出: 8895665 の Orp1（orc1）と Cdc18 の複合体は verified_sp_round2 に orc1→cdc18 の binding として同じ論文で記録済み。新しい関係は見つからない
+cdc13,res1,CLB1,SWI4,2026-10-24,7909513;11029045,7909513 は B 型サイクリン Cyc17 と res1・res2 の話で Cdc13 は相同性の比較だけ。11029045 は MBF（Res2）が APC 調節因子の発現を通じて Cdc13 の分解に関わる話で、Cdc13 が Res1 を抑えるとは書かない。cdc13[tiab] AND res1[tiab]
+cdc13,res1,CLB2,SWI4,2026-10-24,7909513;11029045,7909513 は B 型サイクリン Cyc17 と res1・res2 の話で Cdc13 は相同性の比較だけ。11029045 は MBF（Res2）が APC 調節因子の発現を通じて Cdc13 の分解に関わる話で、Cdc13 が Res1 を抑えるとは書かない。cdc13[tiab] AND res1[tiab]
+ppb1,vcx1,CNA1,VCX1,2026-10-24,28751212,要旨は Vcx1 がカルシニューリンの上流で、その活性化に要ると書く（逆向き vcx1→ppb1 は verified_sp_pairs5・6 にある）。カルシニューリンが Vcx1 を抑えるとは書かない
+mei4,fkh2,HCM1,FKH1,2026-10-24,18815595;26804917;22238674,Mei4 と Fkh2 は同じ中期減数分裂遺伝子のプロモーターを取り合う（Fkh2 が先に結合し、リン酸化で外れたあと Mei4 が結合）。Mei4 が fkh2 の転写を制御するとは書かない。mei4[tiab] AND fkh2[tiab]
+sep1,fkh2,HCM1,FKH1,2026-10-24,25908789;15509866;18057023;26237280,Fkh2 と Sep1 の結合（18057023）は verified_sp_round1 に fkh2→sep1 の binding として記録済み。Sep1 が fkh2 の転写を活性化するとは書かない
+mei4,fkh2,HCM1,FKH2,2026-10-24,18815595;26804917;22238674,Mei4 と Fkh2 は同じ中期減数分裂遺伝子のプロモーターを取り合う（Fkh2 が先に結合し、リン酸化で外れたあと Mei4 が結合）。Mei4 が fkh2 の転写を制御するとは書かない。mei4[tiab] AND fkh2[tiab]
+sep1,fkh2,HCM1,FKH2,2026-10-24,25908789;15509866;18057023;26237280,Fkh2 と Sep1 の結合（18057023）は verified_sp_round1 に fkh2→sep1 の binding として記録済み。Sep1 が fkh2 の転写を活性化するとは書かない
+skb1,cdr2,HSL7,HSL1,2026-10-24,23615447,Skb1 は Cdr1 と Wee1 に結合し、Skb1 のノードは Cdr1/2 のノードと別の構造と書く。Skb1 と Cdr2 の関係は書かない
+hst4,hsk1,HST3,CDC7,2026-10-24,34608864,要旨は Hsk1（DDK）が複製ストレスで Hst4 をリン酸化し SCF-Pof3 による分解へ導く向きだけを書く（逆向き hsk1→hst4 は verified_sp_round2 にある）。Hst4 から Hsk1 への作用は書かない
+hst4,hsk1,HST4,CDC7,2026-10-24,34608864,要旨は Hsk1（DDK）が複製ストレスで Hst4 をリン酸化し SCF-Pof3 による分解へ導く向きだけを書く（逆向き hsk1→hst4 は verified_sp_round2 にある）。Hst4 から Hsk1 への作用は書かない
+ght5,scr1,HXT1,MIG1,2026-10-24,25411338;32086247;24815688,要旨は Scr1 が高グルコースで ght5 の転写を抑える向きだけを書く（逆向き scr1→ght5 は verified_sp_round1 にある）。Ght5 が Scr1 の局在を変えるとは書かない
+psc3,rec8,IRR1,REC8,2026-10-24,12750522;28199302;14532136,Rec8–Psc3 の複合体（12750522）は verified_sp_round4 に rec8→psc3 の binding として記録済み。28199302 は Rec8 が Psc3 の局在に要ると書く（逆向き）。Psc3 が rec8 の転写を制御するとは書かない
+mbx1,plo1,MCM1,CDC5,2026-10-24,18057023;15509866,否定: 15509866 は plo1+ を含む M 期の周期的転写（PCB 遺伝子）に Mbx1 は要らないと書く。逆向き plo1→mbx1 のリン酸化は verified_sp_round1 にある
+mph1,ndc80,MPS1,NDC80,2026-10-24,26900649;22184248,要旨は Ndc80 のヘアピン領域が Mph1 を動原体に呼び込む向きだけを書く（逆向き ndc80→mph1 は記録済み）。Mph1 による Ndc80 のリン酸化は書かない。mph1[tiab] AND ndc80[tiab]
+cdc11,mug27,NUD1,DBF2,2026-10-24,20980623,要旨は Slk1/Mug27 が Dma1・SIN と並行して胞子形成で働くと書くだけで、Cdc11 との関係は書かない
+cdc11,sid2,NUD1,DBF2,2026-10-24,9649519;22419817;10837231;12242222;20980623;10924454;20876564;10775265;12354095,要旨は Sid2 が Cdc11 をリン酸化する向き（verified_sp_round1 に sid2→cdc11 として記録済み）と、Cdc11 が SIN の足場として SIN の構成要素に直接結合するという一般の記述だけ。Cdc11 と Sid2 の結合や Cdc11 による Sid2 の活性化・局在は書かない。cdc11 AND sid2 AND (localiz* OR spindle pole)・cdc11 AND (sid4 OR scaffold) AND (sid2 OR mob1 OR SIN)
+par1,cdc2,RTS1,CDC28,2026-10-24,42613054;25487150,要旨は CDK1-サイクリン B が B56Par1 の T73・T75 をリン酸化して PP2A-B56 の活性を上げる向きを書く（逆向き cdc2→par1 は記録済み）。PP2A-B56Par1 が Cdc2 を脱リン酸化するとは書かない
+sir2,bdf2,SIR2,BDF2,2026-10-24,24013502,要旨は Bdf2 のブロモドメインが Sir2 による H4K16 の脱アセチル化に拮抗する向きだけを書く（逆向き bdf2→sir2 は verified_sp_round2 にある）
+pcr1,ctt1,SKO1,CTT1,2026-10-24,12383265;15292231,15292231 は ctt1+ プロモーター付近のヒストン脱アセチル化に Atf1・Pcr1 が要ると書くが、ctt1 の転写への作用の向きは書かない。12383265 は低温での ctt1+ の発現上昇を Atf1 のリン酸化に帰し、Pcr1 と ctt1 の関係は書かない。pcr1[tiab] AND ctt1[tiab]
+tps1,tps2,TPS1,TPS2,2026-10-24,12748054;18547390,事前検索の 2 本は Zygosaccharomyces rouxii と Candida glabrata の論文で、分裂酵母の tps1・tps2 の関係は書かない。tps1[tiab] AND tps2[tiab]
+trr1,hsf1,TRR1,HSF1,2026-10-24,10348908,10348908 は Prr1 が trr1+ などの転写に要るという論文で、Hsf1 は出てこない
+trr1,prr1,TRR1,HSF1,2026-10-24,10348908;11129048;22344694,要旨は Prr1 が trr1+ の転写に要る向きだけを書く（逆向き prr1→trr1 は verified_sp_round1 にある）。Trr1 が Prr1 を抑えるとは書かない
+rrp1,top2,ULS1,TOP2,2026-10-24,31932509,否定: 31932509 は Rrp1 ではなく Rrp2 がテロメアで働き、それは Rrp2 と Top2 の相互作用を反映すると書く（Top2 との関係は Rrp2 のもの）。(rrp1 OR rrp2) AND (top2 OR topoisomerase)

@@ -437,6 +437,18 @@
    ]
   },
   {
+   "pmid": "32204793",
+   "cite": "Argunhan et al. 2020 Elife",
+   "title": "Cooperative interactions facilitate stimulation of Rad51 by the Swi5-Sfr1 auxiliary factor complex",
+   "url": "https://doi.org/10.7554/eLife.52566",
+   "first": "Argunhan",
+   "year": "2020",
+   "authors": "Argunhan B, Sakakura M, Afshar N, Kurihara M, Ito K, Maki T, Kanamaru S, Murayama Y, Tsubouchi H, Takahashi M, Takahashi H, Iwasaki H",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "34608864",
    "cite": "Aricthota et al. 2021 Elife",
    "title": "DDK/Hsk1 phosphorylates and targets fission yeast histone deacetylase Hst4 for degradation to stabilize stalled DNA replication forks",
@@ -2879,6 +2891,18 @@
    ]
   },
   {
+   "pmid": "23673619",
+   "cite": "Dodgson et al. 2013 Nat Commun",
+   "title": "Spatial segregation of polarity factors into distinct cortical clusters is required for cell polarity control",
+   "url": "https://doi.org/10.1038/ncomms2813",
+   "first": "Dodgson",
+   "year": "2013",
+   "authors": "Dodgson J, Chessel A, Yamamoto M, Vaggi F, Cox S, Rosten E, Albrecht D, Geymonat M, Csikasz-Nagy A, Sato M, Carazo-Salas RE",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "25651781",
    "cite": "Doi et al. 2015 Genes Cells",
    "title": "Geranylgeranyltransferase Cwg2-Rho4/Rho5 module is implicated in the Pmk1 MAP kinase-mediated cell wall integrity pathway in fission yeast",
@@ -3141,6 +3165,18 @@
    "first": "Escandell",
    "year": "2019",
    "authors": "Escandell JM, Carvalho ES, Gallo-Fernandez M, Reis CC, Matmati S, Luís IM, Abreu IA, Coulon S, Ferreira MG",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "35908934",
+   "cite": "Esquivel-Chávez et al. 2022 Genes Genet Syst",
+   "title": "Euchromatin factors HULC and Set1C affect heterochromatin organization and mating-type switching in fission yeast Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1266/ggs.22-00012",
+   "first": "Esquivel-Chávez",
+   "year": "2022",
+   "authors": "Esquivel-Chávez A, Maki T, Tsubouchi H, Handa T, Kimura H, Haber JE, Thon G, Iwasaki H",
    "used": [
     "literature"
    ]
@@ -4460,6 +4496,18 @@
    ]
   },
   {
+   "pmid": "17716957",
+   "cite": "Haruta et al. 2008 DNA Repair (Amst)",
+   "title": "Fission yeast Swi5 protein, a novel DNA recombination mediator",
+   "url": "https://doi.org/10.1016/j.dnarep.2007.07.004",
+   "first": "Haruta",
+   "year": "2008",
+   "authors": "Haruta N, Akamatsu Y, Tsutsui Y, Kurokawa Y, Murayama Y, Arcangioli B, Iwasaki H",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "37923140",
    "cite": "Hati et al. 2023 J Biol Chem",
    "title": "Iron homeostasis proteins Grx4 and Fra2 control activity of the Schizosaccharomyces pombe iron repressor Fep1 by facilitating [2Fe-2S] cluster removal",
@@ -5009,6 +5057,18 @@
    "first": "Hoya",
    "year": "2017",
    "authors": "Hoya M, Yanguas F, Moro S, Prescianotto-Baschong C, Doncel C, de León N, Curto MÁ, Spang A, Valdivieso MH",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "21256022",
+   "cite": "Hsu et al. 2011 Curr Biol",
+   "title": "Ndc80 internal loop interacts with Dis1/TOG to ensure proper kinetochore-spindle attachment in fission yeast",
+   "url": "https://doi.org/10.1016/j.cub.2010.12.048",
+   "first": "Hsu",
+   "year": "2011",
+   "authors": "Hsu KS, Toda T",
    "used": [
     "literature"
    ]
@@ -6735,6 +6795,18 @@
    "first": "Kitajima",
    "year": "2003",
    "authors": "Kitajima TS, Miyazaki Y, Yamamoto M, Watanabe Y",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "14730319",
+   "cite": "Kitajima et al. 2004 Nature",
+   "title": "The conserved kinetochore protein shugoshin protects centromeric cohesion during meiosis",
+   "url": "https://doi.org/10.1038/nature02312",
+   "first": "Kitajima",
+   "year": "2004",
+   "authors": "Kitajima TS, Kawashima SA, Watanabe Y",
    "used": [
     "literature"
    ]
@@ -8817,6 +8889,18 @@
    ]
   },
   {
+   "pmid": "25052092",
+   "cite": "Martín-García et al. 2014 J Cell Sci",
+   "title": "F-BAR domain protein Rga7 collaborates with Cdc15 and Imp2 to ensure proper cytokinesis in fission yeast",
+   "url": "https://doi.org/10.1242/jcs.146233",
+   "first": "Martín-García",
+   "year": "2014",
+   "authors": "Martín-García R, Coll PM, Pérez P",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "12161753",
    "cite": "Mata et al. 2002 Nat Genet",
    "title": "The transcriptional program of meiosis and sporulation in fission yeast",
@@ -8959,6 +9043,18 @@
    "used": [
     "literature",
     "expression"
+   ]
+  },
+  {
+   "pmid": "28502666",
+   "cite": "Matsuo et al. 2017 Protein Expr Purif",
+   "title": "Purification and characterisation of the fission yeast Ndc80 complex",
+   "url": "https://doi.org/10.1016/j.pep.2017.05.002",
+   "first": "Matsuo",
+   "year": "2017",
+   "authors": "Matsuo Y, Maurer SP, Surrey T, Toda T",
+   "used": [
+    "literature"
    ]
   },
   {
@@ -11998,6 +12094,18 @@
    ]
   },
   {
+   "pmid": "11907263",
+   "cite": "Quinn et al. 2002 Mol Biol Cell",
+   "title": "Distinct regulatory proteins control the graded transcriptional response to increasing H(2)O(2) levels in fission yeast Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1091/mbc.01-06-0288",
+   "first": "Quinn",
+   "year": "2002",
+   "authors": "Quinn J, Findlay VJ, Dawson K, Millar JB, Jones N, Morgan BA, Toone WM",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24920823",
    "cite": "Rachfall et al. 2014 Mol Biol Cell",
    "title": "Cdk1 promotes cytokinesis in fission yeast through activation of the septation initiation network",
@@ -12282,6 +12390,18 @@
    "first": "Roberts-Galbraith",
    "year": "2009",
    "authors": "Roberts-Galbraith RH, Chen JS, Wang J, Gould KL",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "16087744",
+   "cite": "Rodríguez-Gabriel et al. 2005 Eukaryot Cell",
+   "title": "Distinct signaling pathways respond to arsenite and reactive oxygen species in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1128/EC.4.8.1396-1402.2005",
+   "first": "Rodríguez-Gabriel",
+   "year": "2005",
+   "authors": "Rodríguez-Gabriel MA, Russell P",
    "used": [
     "literature"
    ]
@@ -13176,6 +13296,7 @@
    "year": "1998",
    "authors": "Shieh JC, Wilkinson MG, Millar JB",
    "used": [
+    "literature",
     "expression"
    ]
   },
@@ -15414,6 +15535,18 @@
    ]
   },
   {
+   "pmid": "16360688",
+   "cite": "Vaur et al. 2005 Curr Biol",
+   "title": "Control of Shugoshin function during fission-yeast meiosis",
+   "url": "https://doi.org/10.1016/j.cub.2005.11.034",
+   "first": "Vaur",
+   "year": "2005",
+   "authors": "Vaur S, Cubizolles F, Plane G, Genier S, Rabitsch PK, Gregan J, Nasmyth K, Vanoosthuyse V, Hardwick KG, Javerzat JP",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "12063243",
    "cite": "Veal et al. 2002 J Biol Chem",
    "title": "Distinct roles for glutathione S-transferases in the oxidative stress response in Schizosaccharomyces pombe",
@@ -16601,6 +16734,18 @@
    "first": "Yamazaki",
    "year": "2012",
    "authors": "Yamazaki H, Tarumoto Y, Ishikawa F",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "1336448",
+   "cite": "Yanagida et al. 1992 Ciba Found Symp",
+   "title": "Protein phosphatases and cell division cycle control",
+   "url": "https://doi.org/10.1002/9780470514320.ch9",
+   "first": "Yanagida",
+   "year": "1992",
+   "authors": "Yanagida M, Kinoshita N, Stone EM, Yamano H",
    "used": [
     "literature"
    ]
