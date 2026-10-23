@@ -25,15 +25,12 @@
 2	pet3	SPAC22E12.01	2	Golgi phosphoenolpyruvate transmembrane transporter Pet3	←fhl1 transcription | ←deb1 transcription	
 2	pfk1	SPBC16H5.02	2	6-phosphofructokinase pfk1	←dsk1 phosphorylation | ←adn2 transcription	
 2	phf1	SPCC4G3.07c	2	PHD finger protein Phf1	←php3 transcription | ←moc3 transcription	
-2	pib2	SPBC9B6.03	2	zf-FYVE type zinc finger protein and glutamine sensor Pib2	←cdc2 phosphorylation | ←mmi1 binding	
 2	pmm1	SPAC1556.07	2	phosphomannomutase Pmm1	←ubp4 deubiquitination | ←ubp15 deubiquitination	
-2	pof1	SPAC57A10.05c	2	F-box/WD repeat protein, probable hydrogen sulfide sensing ubiquitin ligase adaptor Pof1	←zip1 transcription | ←cdc2 phosphorylation	
 2	ppk8	SPAC22G7.08	2	serine/threonine protein kinase Ppk8	←sst2 deubiquitination | ←SPAC3H8.08c transcription	
 2	prp22	SPAC10F6.02c	2	ATP-dependent RNA helicase, spliceosomal Prp22	←dsk1 phosphorylation | ←lkh1 phosphorylation	
 2	pss1	SPAC110.04c	2	heat shock protein Pss1	←hsf1 transcription | ←cdc10 transcription	
 2	psu2	SPBC2G2.17c	2	cell wall beta-glucosidase Psu2	←php3 transcription | ←SPBC56F2.05c transcription	
 2	pth4	SPAC589.11	2	mitochondrial peptidyl tRNA hydrolase, stalled-ribosome rescue factor srRF1, Pth4	←fhl1 transcription | ←toe1 transcription	
-2	pub3	SPBC16E9.11c	2	HECT-type ubiquitin-protein ligase E3 Pub3	←klf1 transcription | ←zas1 transcription	
 2	puf6	SPCP1E11.11	2	pumilio family RNA-binding protein Puf6	←toe3 transcription | ←cdc2 phosphorylation	
 2	pwi1	SPCC825.05c	2	splicing coactivator Pwi1	←dsk1 phosphorylation | ←fhl1 transcription	
 2	pyk1	SPAC4H3.10c	2	pyruvate kinase	←php3 transcription | ←hsf1 transcription	
@@ -109,7 +106,6 @@
 2	sur2	SPBC887.15c	2	sphingosine hydroxylase/sphingolipid delta-4 desaturase Sur2	←lkh1 phosphorylation | ←sre1 transcription	
 2	tcb1	SPCC962.01	2	tricalbin, C2 domain protein (phospholipid binding) ER-plasma membrane tethering protein Tcb1	←fhl1 transcription | ←atf1 transcription	
 2	tef5	SPCC1450.04	2	translation elongation factor EF-1 beta subunit, guanyl-nucleotide exchange factor (eEF1B)	←fhl1 transcription | ←SPAC3F10.12c transcription	
-2	tfg3	SPAC22H12.02	2	TFIID, TFIIF, Ino80, SWI/SNF, and NuA4 complex YEATS family subunit Tfg3	←hsf1 transcription | ←prr1 transcription	
 2	the4	SPBC26H8.11c	2	acyl-coenzyme A thioesterase The4	←sre1 transcription | ←prt1 transcription	
 2	thi201	SPBP8B7.18c	2	phosphomethylpyrimidine kinase Thi201	←ubp15 deubiquitination | ←thi5 transcription	
 2	tho2	SPAC1D4.14	2	THO complex subunit Tho2	←dsk1 phosphorylation | ←lkh1 phosphorylation	
@@ -135,17 +131,12 @@
 2	vma21	SPCC1235.16	2	ER membrane V-ATPase assembly factor Vma21	←deb1 transcription | ←res1 transcription	
 2	vps24	SPAC9E9.14	2	ESCRT III complex subunit Vps24	←hsf1 transcription | ←mmi1 binding	
 2	vps5	SPCPJ732.01	2	retromer complex subunit Vps5	←deb1 transcription | ←cdc2 phosphorylation	
-2	vps71	SPBC29A3.05	2	Swr1 complex histone chaperone module subunit Vps71	←fhl1 transcription | ←fep1 transcription	
-2	vps901	SPBC4F6.10	2	GEF Vps901	←ubp9 deubiquitination | ←ubp4 deubiquitination	
-2	vrp1	SPBC13E7.09	2	verprolin	←toe3 transcription | ←SPBC16G5.17 transcription	
 2	vtc1	SPBC21B10.04c	2	vacuolar transporter chaperone (VTC) complex, GTPase regulator subunit Vtc1	←prr1 transcription | ←cdc2 phosphorylation	
-2	vtc2	SPAC14C4.11	2	vacuolar transporter chaperone (VTC) complex polyphosphate synthetase subunit Vtc2/3	←fep1 transcription | ←ubp9 deubiquitination	
 2	wss2	SPCC1442.07c	2	ubiquitin/metalloprotease fusion protein Udp7	←hsf1 transcription | ←ace2 transcription	
 2	wtf13	SPCC162.04c	2	wtf meiotic drive antidote Wtf13 OR wtf meiotic drive poison Wtf13	←deb1 transcription | ←fkh2 transcription	
 2	wtf15	SPCC663.17	2	wtf element Wtf15	←deb1 transcription | ←fep1 transcription	
 2	wtf5	SPCC794.02	2	wtf antidote-like meiotic drive suppressor Wtf5	←php3 transcription | ←atf1 transcription	
 2	yif1	SPBC25H2.06c	2	COPII-coated vesicle component Hrf1	←fhl1 transcription | ←sfp1 transcription	
-2	ypt5	SPAC6F6.15	2	GTPase Ypt5	←ubp9 deubiquitination | ←ubp15 deubiquitination	
 2	SPAC1039.03	SPAC1039.03	1	esterase/lipase, implicated in cellular detoxification	←mmi1 binding	
 2	SPAC1071.13	SPAC1071.13	1	Schizosaccharomyces pombe specific protein, predicted KOW-SH3 superfamily member	←mmi1 binding	
 2	SPAC1142.09	SPAC1142.09	1	dubious	←pcr1 transcription	
@@ -290,9 +281,7 @@
 2	aim18	SPAC18G6.01c	1	chalcone-related heme binding protein, Aim18	←sre1 transcription	
 2	aim21	SPBC18E5.07	1	barbed end F-actin assembly inhibitor	←dsk1 phosphorylation	
 2	ale1	SPBC16A3.10	1	membrane bound O-acyltransferase, MBOAT Ale1	←sre1 transcription	
-2	alp13	SPAC23H4.12	1	Clr6 histone deacetylase complex, chromodomain subunit Alp13/Eaf3	←sst2 deubiquitination	
 2	amf1	SPBC1683.03c	1	plasma membrane ammonium transmembrane transporter Amf1	←sre1 transcription	
-2	amk2	SPCC1919.03c	1	serine/threonine protein kinase AMPK (beta) regulatory subunit Amk2	←gsf1 transcription	
 2	ani2	SPAC27F1.06c	1	nucleophosmin-like histone chaperone/CENP-A amino terminus domain (NTD) isomerase Ani2/Fkbp40	←gsf1 transcription	
 2	any2	SPAC1F12.05	1	arrestin family ubiquitin ligase substrate adaptor Any2	←ubp4 deubiquitination	
 2	apc14	SPAC27D7.05c	1	anaphase-promoting complex subunit Apc14	←mmi1 binding	
@@ -367,7 +356,6 @@
 2	cox24	SPAC1782.04	1	mitochondrial ribosomal protein subunit S38, human AURKAIP1 ortholog, Cox24	←reb1 transcription	
 2	cox8	SPAC24C9.16c	1	cytochrome c oxidase subunit VIII	←deb1 transcription	
 2	coy1	SPCC364.04c	1	CASP family protein, Golgi vesicle transport factor Coy1	←toe1 transcription	
-2	cph1	SPAC16C9.05	1	Clr6 histone deacetylase associated PHD finger protein Cph1	←cdc2 phosphorylation	
 2	cpn1	SPAC12G12.07c	1	caprin, Cpn1	←sak1 transcription	
 2	crr1	SPBC21B10.07	1	glycosyl hydrolase family Crr1	←prz1 transcription	
 2	crs1	SPBC2G2.09c	1	meiosis specific cyclin Crs1	←mmi1 binding	
@@ -418,7 +406,6 @@
 2	ent1	SPCC162.07	1	epsin	←dsk1 phosphorylation	
 2	erb1	SPBC4F6.13c	1	WD repeat/BOP1NT protein Erb1	←sfp1 transcription	
 2	erd2	SPBP8B7.22	1	HDEL receptor	←zas1 transcription	
-2	erf1	SPAC1834.01	1	cytoplasmic translation release factor class I eRF1	←rsv2 transcription	
 2	erg2	SPAC20G8.07c	1	C-8 sterol isomerase Erg2	←sre1 transcription	
 2	erg24	SPBC16G5.18	1	C-14 sterol reductase Erg24	←sre1 transcription	
 2	erg25	SPAC630.08c	1	C-4 methylsterol oxidase Erg25	←sre1 transcription	
@@ -440,7 +427,6 @@
 2	frp2	SPBC947.05c	1	plasma membrane ferric reductase Frp2	←fep1 transcription	
 2	fta4	SPCC1393.04	1	Mis6-Sim4 complex subunit Fta4	←fhl1 transcription	
 2	fta7	SPCC1235.07	1	CENP-Q homolog Fta7	←toe3 transcription	
-2	fur4	SPAC1399.03	1	plasma membrane uracil transmembrane transporter	←toe1 transcription	
 2	fyv4	SPBC4B4.11	1	mitochondrial ribosomal protein subunit S41	←mmi1 binding	
 2	gas5	SPAC11E3.13c	1	cell wall 1,3-beta-glucanosyltransferase Gas5	←sak1 transcription	
 2	gcs1	SPAC22F3.10c	1	glutamate-cysteine ligase Gcs1	←ubp15 deubiquitination	
@@ -468,7 +454,6 @@
 2	gti1	SPAC1751.01c	1	gluconate transmembrane transporter inducer Gti1	←mca1 transcription	
 2	gud1	SPCC1672.03c	1	guanine deaminase Gud1	←gsf1 transcription	
 2	gwt1	SPAC144.10c	1	pig-W	←toe2 transcription	
-2	hal4	SPAC29A4.16	1	serine/threonine protein kinase Hal4	←cdc2 phosphorylation	
 2	has1	SPAC1F7.02c	1	ribosome biogenesis ATP-dependent RNA helicase Has1	←sfp1 transcription	
 2	hdd1	SPCC4G3.17	1	GMP 5'-nucleotidase	←ubp4 deubiquitination	
 2	hem1	SPAC2F3.09	1	5-aminolevulinate synthase Hem1	←adn2 transcription	
@@ -494,13 +479,10 @@
 2	ifs1	SPAC3G6.03c	1	Maf-like protein, nucleoside-triphosphate diphosphatase, human ASMTL ortholog	←ubp15 deubiquitination	
 2	ilv3	SPAC17G8.06c	1	dihydroxy-acid dehydratase Ilv3	←php3 transcription	
 2	inp53	SPAC9G1.10c	1	inositol polyphosphate phosphatase Inp53	←cdc2 phosphorylation	
-2	inv1	SPCC191.11	1	external invertase, beta-fructofuranosidase Inv1	←adn3 transcription	
 2	iqw1	SPBC609.03	1	WD repeat protein, Iqw1	←SPBC16G5.17 transcription	
 2	irc6	SPAC19A8.11c	1	clathrin coat adaptor Irc6	←zas1 transcription	
 2	isp3	SPAC1F8.05	1	spore wall structural constituent Isp3	←atf1 transcription	
-2	isp5	SPAC1039.09	1	plasma membrane amino acid transmembrane transporter Isp5	←php3 transcription	
 2	isu1	SPAC227.13c	1	mitochondrial [2Fe-2S] cluster assembly protein Isu1	←php3 transcription	
-2	iws1	SPBC19G7.16	1	chromatin remodelling factor Iws1	←deb1 transcription	
 2	jmj4	SPCC622.19	1	histone demethylase Jmj4	←fhl1 transcription	
 2	kap104	SPAC2F3.06c	1	karyopherin/importin beta family nuclear import signal receptor Kap104	←sst2 deubiquitination	
 2	kei1	SPAC26H5.13c	1	inositol phoshorylceramide synthase regulatory subunit Kei1	←sre1 transcription	
@@ -594,7 +576,6 @@
 2	nbp35	SPAC637.08	1	CIA machinery ATPase Nbp35	←toe1 transcription	
 2	nce103	SPBP8B7.05c	1	carbonic anhydrase	←fhl1 transcription	
 2	new4	SPAC3H5.13	1	client-loading PAQosome cofactor	←fhl1 transcription	
-2	nhp6	SPAC57A10.09c	1	HMG-box non-histone chromatin protein	←gsf1 transcription	
 2	nip7	SPCC320.11c	1	RNA-binding ribosome biogenesis protein Nip7	←ubp9 deubiquitination	
 2	nmd3	SPAC16C9.03	1	ribosome export adaptor Nmd3	←sfp1 transcription	
 2	nnf1	SPAC29E6.04	1	MIS12/MIND complex subunit Nnf1	←fkh2 transcription	
@@ -651,7 +632,6 @@
 2	pit1	SPAC3C7.06c	1	serine/threonine protein kinase, meiotic, STKc MAK-like Pit1	←mmi1 binding	
 2	plb2	SPAC1786.02	1	phospholipase Plb2	←php3 transcription	
 2	pls1	SPAC343.06c	1	mitochondrial phospholipid scramblase Pls1	←mmi1 binding	
-2	pob3	SPBC609.05	1	histone H2A-H2B chaperone, FACT complex subunit Pob3	←ubp15 deubiquitination	
 2	pof2	SPBC25B2.11	1	F-box protein Pof2	←mmi1 binding	
 2	pom2	SPAC16C9.07	1	DYRK family protein kinase Pom2	←cdc2 phosphorylation	
 2	pop4	SPBC1703.01c	1	RNase P and RNase MRP structural subunit Pop4	←zas1 transcription	
@@ -668,14 +648,12 @@
 2	pre5	SPAC6G10.04c	1	20S proteasome complex subunit alpha 6 Pre5	←zas1 transcription	
 2	prm1	SPAP7G5.03	1	plasma membrane fusion protein Prm1	←mmi1 binding	
 2	prp3	SPAC29E6.02	1	U4/U6 x U5 tri-snRNP complex subunit Prp3	←cdc2 phosphorylation	
-2	prp43	SPBC16H5.10c	1	ATP-dependent RNA helicase, spliceosomal Prp43	←sfp1 transcription	
 2	prp45	SPCC188.11	1	Prp19 complex subunit Prp45	←fep1 transcription	
 2	prs5	SPBC3D6.06c	1	ribose-phosphate pyrophosphokinase Prs5	←toe1 transcription	
 2	psd2	SPAC25B8.03	1	phosphatidylserine decarboxylase Psd2	←fep1 transcription	
 2	psg2	SPCP31B10.04	1	ER/Golgi protein implicated in protein maturation or ER retrieval	←sre1 transcription	
 2	psi1	SPCC830.07c	1	Hsp40 family DNAJ domain protein Psi1	←hsf1 transcription	
 2	pst3	SPBC1734.16c	1	SIN3 family co-repressor, Clr6 and Rpd3L histone deacetylase complex subunit Pst3	←php3 transcription	
-2	pta1	SPAC1071.01c	1	mRNA cleavage and polyadenylation specificity factor complex, symplekin scaffold subunit Pta1	←fep1 transcription	
 2	ptl3	SPAC1A6.05c	1	triacylglycerol lipase ptl3	←sre1 transcription	
 2	ptp4	SPBC3D6.05	1	phosphatidate cytidylyltransferase Ptp4/Dgk1	←toe1 transcription	
 2	ptr1	SPAC19D5.04	1	HECT-type ubiquitin-protein ligase E3 Ptr1	←sst2 deubiquitination	
@@ -702,7 +680,6 @@
 2	rex4	SPBC1604.09c	1	exoribonuclease Rex4	←sfp1 transcription	
 2	rfc3	SPAC27E2.10c	1	DNA replication factor C complex subunit Rfc3	←mmi1 binding	
 2	rhp42	SPCC4G3.10c	1	DNA repair protein Rhp42	←mmi1 binding	
-2	rhp7	SPCC330.02	1	Rad7 homolog Rhp7	←res1 transcription	
 2	rib1	SPAP27G11.09c	1	GTP cyclohydrolase Rib1	←ubp4 deubiquitination	
 2	rib4	SPBC409.13	1	6,7-dimethyl-8-ribityllumazine synthase	←sre1 transcription	
 2	rib5	SPCC1450.13c	1	riboflavin synthase Rib5	←sre1 transcription	
@@ -793,7 +770,6 @@
 2	sdh1	SPAC1556.02c	1	succinate dehydrogenase Sdh1	←toe3 transcription	
 2	sdh3	SPCC330.12c	1	succinate dehydrogenase and TIM2 translocase adaptor subunit	→sdh2 binding	
 2	sdj1	SPAC22E12.03c	1	glyoxylase III Sdj1	←sre1 transcription	
-2	sds3	SPAC25B8.02	1	Clr6 and Rpd3L histone deacetylase complex subunit Sds3	←fep1 transcription	
 2	sec16	SPAC29B12.07	1	COPII coat organizer Sec16	←cdc2 phosphorylation	
 2	sec28	SPBC24C6.05	1	coatomer epsilon subunit	←toe3 transcription	
 2	sec61	SPBC354.02c	1	Sec61 translocon alpha subunit Sec61	←SPAC3F10.12c transcription	
@@ -801,7 +777,6 @@
 2	sec74	SPAC26F1.01	1	ArfGEF Sec74	←zas1 transcription	
 2	sei1	SPAC3A11.04	1	ER-associated lipid droplet biogenesis protein, seipin Sei1	←toe1 transcription	
 2	sen34	SPBC19C7.07c	1	tRNA-splicing endonuclease catalytic subunit Sen34	←mmi1 binding	
-2	set3	SPAC22E12.11c	1	Set3 and Rpd3L-Expanded complex histone H3K9me2/3 reader Set3	←cdc2 phosphorylation	
 2	sfb3	SPBC4.03c	1	COPII-coated vesicle component Sfb3	←reb1 transcription	
 2	sgp1	SPAC823.11	1	sphingosine-1-phosphate phosphatase Sgp1/Lcb3	←sre1 transcription	
 2	shd1	SPAC16E8.01	1	Pan1-End3 to actin regulator adaptor, Sla1 family, Shd1	←cdc2 phosphorylation	
@@ -809,17 +784,13 @@
 2	shr3	SPBC409.20c	1	ER packaging chaperone for amino acid permeases Shr3	←deb1 transcription	
 2	smb1	SPAC26A3.08	1	Sm snRNP core protein Smb1	←fhl1 transcription	
 2	smf1	SPBC3E7.14	1	Sm snRNP core protein Smf1	←mmi1 binding	
-2	snf22	SPCC1620.14c	1	SWI/SNF ATP-dependent chromatin remodeler Snf22	←cdc2 phosphorylation	
 2	snf30	SPAC23G3.07c	1	SWI/SNF complex subunit Snf30	←lkh1 phosphorylation	
-2	snt1	SPAC22E12.19	1	Set3 complex SANT/Myb domain subunit Snt1	←cdc2 phosphorylation	
 2	snx41	SPBC14F5.11c	1	sorting nexin Snx41	←mmi1 binding	
-2	sos7	SPAPB17E12.06	1	outer kinetochore KNL network protein Sos7	←fhl1 transcription	
 2	spb4	SPBC24C6.02	1	ATP-dependent RNA helicase Spb4	←sfp1 transcription	
 2	spc19	SPCC1223.15c	1	DASH complex subunit Spc19	←fhl1 transcription	
 2	spc25	SPCC188.04c	1	Ndc80 complex subunit Spc25	←mmi1 binding	
 2	spo5	SPBC29A10.02	1	meiotic RNA-binding protein 1	←mmi1 binding	
 2	spo73	SPAC1296.04	1	tectonin WD repeat-containing, dysferlin-like autophagy-related protein Mug65/Spo73	←sre1 transcription	
-2	spt6	SPAC1F7.01c	1	histone H3-H4 chaperone Spt6	←cdc10 transcription	
 2	sqs1	SPBC30B4.02c	1	R3H and G-patch domain protein Sqs1	←ubp9 deubiquitination	
 2	srb7	SPBC1604.10	1	mediator complex subunit Med21	←mmi1 binding	
 2	srs1	SPAC29A4.15	1	cytoplasmic serine-tRNA ligase Srs1	←ubp9 deubiquitination	
@@ -831,7 +802,6 @@
 2	stt3	SPBC1271.02	1	oligosaccharyltransferase complex, dolichyl-diphosphooligosaccharide-protein glycotransferase catalytic subunit, Stt3	←dsk1 phosphorylation	
 2	sua1	SPBC27.08c	1	sulfate adenylyltransferase	←zip1 transcription	
 2	sui1	SPBC23G7.05	1	translation initiation factor eIF1	←zas1 transcription	
-2	sup35	SPCC584.04	1	cytoplasmic translation release factor class II, GTPase eRF3	←cdc2 phosphorylation	
 2	svf1	SPCC584.11c	1	ER to Golgi ceramide transport protein, lipocalin superfamily Svf1	←pcr1 transcription	
 2	svf2	SPBC36B7.02	1	ER to Golgi ceramide transport protein, lipocalin superfamily Svf2	←sre1 transcription	
 2	svp26	SPCC1795.10c	1	COPII-coated ER to Golgi transport vesicle protein Svp26	←fhl1 transcription	
@@ -843,11 +813,9 @@
 2	tam12	SPBC1105.19	1	Schizosaccharomyces specific microprotein Tam12	←prr1 transcription	
 2	tbc13	SPAC1952.17c	1	RabGAP Tbc13	←mca1 transcription	
 2	tef3	SPCC417.08	1	translation elongation factor eEF3	←dsk1 phosphorylation	
-2	ten1	SPCC1393.14	1	telomere cap complex subunit Ten1	←atf1 transcription	
 2	tfs1	SPAC20H4.03c	1	general transcription elongation factor TFIIS	←ubp4 deubiquitination	
 2	thi20	SPBP8B7.17c	1	phosphomethylpyrimidine kinase Thi20	←thi5 transcription	
 2	tho4	SPBC106.12c	1	THO complex subunit Tho4	←sre1 transcription	
-2	tho7	SPCC24B10.11c	1	THO complex subunit Tho7	←mca1 transcription	
 2	tht2	SPAC23C4.07	1	karyogamy protein Tht2	←mmi1 binding	
 2	tif1	SPAC1006.07	1	translation initiation factor eIF4A tif1	←fhl1 transcription	
 2	tif212	SPAC32A11.04c	1	translation initiation factor eIF2 beta subunit	←esc1 transcription	
@@ -861,15 +829,12 @@
 2	tmf1	SPBC365.07c	1	Golgin Tmf1	←cdc2 phosphorylation	
 2	tms1	SPBC1773.05c	1	xylitol dehydrogenase	←sre1 transcription	
 2	toa1	SPBC28F2.09	1	transcription factor TFIIA complex large subunit Toa1	←moc3 transcription	
-2	tol1	SPCC1753.04	1	3'(2'),5'-bisphosphate nucleotidase/inositol-1,4- bisphosphate 1-phosphatase	←dsk1 phosphorylation	
 2	tom5	SPBC19G7.19	1	mitochondrial TOM complex subunit Tom5	←deb1 transcription	
 2	tpp2	SPAP8A3.12c	1	tripeptidyl-peptidase II Tpp2, implicated in protein maturation, or protein catabolic process	←dsk1 phosphorylation	
 2	tps2	SPAC3G6.09c	1	trehalose-phosphate synthase Tps2	←mca1 transcription	
-2	tpz1	SPAC6F6.16c	1	shelterin complex subunit Tpz1	←mmi1 binding	
 2	trk2	SPAC1639.02c	1	plasma membrane potassium ion transmembrane transporter Trk2	←dsk1 phosphorylation	
 2	trm112	SPAC31A2.02	1	eRF1 methyltransferase complex and tRNA (m2G10) methyltransferase complex regulatory subunit Trm112	←mca1 transcription	
 2	trm140	SPBC21C3.07c	1	tRNA (cytosine-3) methyltransferase Trm140	←toe3 transcription	
-2	trm732	SPCC1494.07	1	tRNA (cytosine 32-2'-O)-methyltransferase regulator Trm732	←prr1 transcription	
 2	trp1322	SPCC1322.03	1	plasma membrane TRP-like calcium ion channel Trp1322	←mmi1 binding	
 2	trp3	SPCC1442.09	1	anthranilate synthase component I Trp3	←ubp15 deubiquitination	
 2	trs1	SPBC25H2.02	1	cytoplasmic threonine-tRNA ligase Trs1	←deb1 transcription	
@@ -899,7 +864,6 @@
 2	utp7	SPAC959.03c	1	small subunit processome, U3 snoRNP-associated protein Utp7	←sfp1 transcription	
 2	vac8	SPBC354.14c	1	vacuolar protein-membrane adaptor Vac8	←ubp9 deubiquitination	
 2	vba2	SPBC460.03	1	vacuolar amino acid uptake transporter	←zip1 transcription	
-2	vcx1	SPCC1795.02c	1	vacuolar proton/calcium exchanger Vcx1	←toe1 transcription	
 2	vid27	SPBC1685.14c	1	WD repeat protein, Vid27 family, conserved in fungi and plants	←deb1 transcription	
 2	vma10	SPBC1289.05c	1	V-type ATPase V1 domain subunit G	←ubp4 deubiquitination	
 2	vma3	SPAC1B3.14	1	V-type ATPase V0 subunit c (proteolipid subunit)	←reb1 transcription	
@@ -1413,7 +1377,6 @@
 3	acl1	SPBC1703.07	0	ATP citrate synthase subunit 1		
 3	acl2	SPAC22A12.16	0	ATP-citrate synthase subunit 2		
 3	aco2	SPBP4H10.15	0	mitochondrial ribosomal protein subunit L21/aconitate hydratase, fusion protein		
-3	acr1	SPBC17D1.04	0	RNA polymerase I upstream activation factor complex subunit Acr1		
 3	ade1	SPBC405.01	0	phosphoribosylamine-glycine ligase/phosphoribosylformylglycinamidine cyclo-ligase		
 3	ade2	SPAC144.03	0	adenylosuccinate synthetase Ade2		
 3	ade4	SPAC4D7.08c	0	amidophosphoribosyltransferase Ade4		
@@ -1439,7 +1402,6 @@
 3	aim22	SPBC17A3.09c	0	mitochondrial lipoate-protein ligase A		
 3	aim29	SPAC2C4.04c	0	Zpr1 co-chaperone for EF-1 alpha folding		
 3	aim41	SPAC22F3.15	0	mitochondrial protien, implicated in tRNA metabolism Aim41		
-3	air1	SPBP35G2.08c	0	TRAMP complex zinc knuckle subunit Air1		
 3	akr7	SPCC1281.04	0	pyridoxal reductase		
 3	ala1	SPAC23C11.09	0	mitochondrial and cytoplasmic alanine-tRNA ligase Ala1		
 3	alb1	SPBC2D10.19c	0	ribosome biogenesis protein Alb1		
@@ -1466,7 +1428,6 @@
 3	amo1	SPBC15D4.10c	0	nuclear rim protein Amo1		
 3	amt2	SPAC664.14	0	plasma membrane ammonium transmembrane transporter Amt2		
 3	amt3	SPAC2E1P3.02c	0	plasma membrane ammonium transmembrane transporter Amt3		
-3	anp1	SPBC1734.04	0	Golgi mannan polymerase I complex subunit Anp1		
 3	apc10	SPBC1A4.01	0	anaphase-promoting complex substrate recognition subunit Apc10		
 3	apc13	SPBC28E12.01c	0	anaphase-promoting complex TPR lobe accessory factor Apc13		
 3	apc15	SPBC83.04	0	anaphase-promoting complex platform subcomplex scaffold subunit Apc15		
@@ -1479,7 +1440,6 @@
 3	apm3	SPBC651.11c	0	AP-3 adaptor complex subunit Apm3		
 3	apm4	SPAC31A2.09c	0	AP-2 adaptor complex mu subunit Apm4		
 3	apn2	SPBC3D6.10	0	AP-endonuclease Apn2		
-3	apq12	SPBC428.04	0	nuclear membrane organization protein Apq12		
 3	aps1	SPAC13G6.14	0	diadenosine 5',5'''-p1,p6-hexaphosphate hydrolase Aps1		
 3	aps3	SPAC30D11.05	0	AP-3 adaptor complex subunit Aps3		
 3	aqp1	SPAC977.17	0	plasma membrane aquaporin family transmembrane transporter, Aqp1		
@@ -1514,7 +1474,6 @@
 3	atg15	SPAC23C4.16c	0	autophagy associated lysophospholipase Atg15		
 3	atg1802	SPAC823.16c	0	autophagy associated WD repeat protein (PROPPIN) Atg18b		
 3	atg22	SPAC2G11.13	0	vacuolar amino acid transmembrane transporter Atg22		
-3	atg24	SPAC6F6.12	0	autophagy associated PX/BAR domain sorting nexin Atg24		
 3	atg44	SPAC26A3.14c	0	mitofissin Atg44		
 3	atl1	SPAC1250.04c	0	alkyltransferase-like protein Atl1		
 3	atm1	SPAC15A10.01	0	mitochondrial iron-sulfur cluster exporter Atm1		
@@ -1553,7 +1512,6 @@
 3	bop1	SPAP32A8.03c	0	ubiquitin-protein ligase E3, human RNF126 ortholog		
 3	bor1	SPBC543.05c	0	plasma membrane borate efflux transmembrane transporter Bor1		
 3	bot1	SPBC14C8.16c	0	mitochondrial ribosomal protein subunit S45		
-3	brr6	SPAC8F11.06	0	nuclear envelope protein Brr6/Brl1		
 3	btb2	SPBC25B2.06c	0	BTB/POZ family ubiquitin-type ligase substrate adaptor Btb2		
 3	btn3	SPAC6G10.06	0	FAD-dependent oxidoreductase involved in late endosome to Golgi transport Tda3/Btn3		
 3	bud22	SPAC4F10.06	0	ribosome small subunit biogenesis protein, BUD22 family		
@@ -1570,7 +1528,6 @@
 3	cbp3	SPCC4B3.17	0	mitochondrial respiratory chain complex III assembly protein Cbp3		
 3	cbp4	SPBC27B12.14	0	mitochondrial respiratory chain complex III assembly protein Cbp4		
 3	cbp6	SPBC947.14c	0	mitochondrial respiratory chain complex III assembly protein Cbp6		
-3	cbs2	SPAC1556.08c	0	serine/threonine protein kinase AMPK (gamma) subunit Cbs2		
 3	cca1	SPAC1093.04c	0	CTP 3'-tRNA nucleotidyltransferase Cca1		
 3	cca2	SPCC645.10	0	ATP 3-'tRNA nucleotidyltransferase Cca2		
 3	cce1	SPAC25G10.02	0	cruciform-cutting endonuclease Cce1		
@@ -1607,7 +1564,6 @@
 3	clr2	SPAC1B3.17	0	SHREC complex subunit Clr2		
 3	clr5	SPAC29B12.08	0	Clr5 protein		
 3	cmc1	SPCC4B3.20	0	copper-binding protein involved in cytochrome c oxidase assembly, Cmc1		
-3	cmp7	SPBC1604.18c	0	ESCRT III complex subunit, nuclear envelope specific subunit Cmp7		
 3	cmr2	SPAC56F8.02	0	Disco interacting protein family protein, implicated in acetyl-CoA metabolism and regulation of diacylglycerol lipid levels Cmr2		
 3	cns1	SPAC17A2.04c	0	HSP chaperone complex subunit Cns1		
 3	cnx2	SPBP4H10.19c	0	calreticulin/calnexin divergent homolog, lectin-type holdase		
@@ -1640,7 +1596,6 @@
 3	cox6	SPAC1B2.04	0	cytochrome c oxidase subunit VI		
 3	cox7	SPBC2F12.17	0	cytochrome c oxidase subunit VII Cox7		
 3	cox9	SPCC1259.05c	0	cytochrome c oxidase subunit VIIa		
-3	cph2	SPAC2F7.07c	0	Clr6 histone deacetylase associated PHD-finger protein Cph2		
 3	cps3	SPAC3A11.02	0	E3 ubiquitin ligase, makorin family		
 3	cqd1	SPBC21C3.03	0	mitochondrial UbiB/ABC kinase -like family membrane protein contact site protein Cqd1		
 3	cqd2	SPBC15C4.02	0	mitochondrial UbiB/ABC kinase -like family membrane protein involved in ubiquinone mobilization Cqd2		
@@ -1654,7 +1609,6 @@
 3	csn2	SPAPB17E12.04c	0	COP9/signalosome complex subunit Csn2		
 3	csn3	SPAC222.16c	0	COP9/signalosome complex subunit Csn3		
 3	csn71	SPAC1952.12c	0	COP9/signalosome complex subunit 7a		
-3	cta3	SPBC839.06	0	plasma membrane P-type ATPase, potassium exporting Cta3		
 3	cta4	SPACUNK4.07c	0	P-type ATPase family V, transmembrane protein dislocase Cta4		
 3	cta5	SPAC29A4.19c	0	P-type ATPase P5 type Cta5		
 3	cti1	SPCC1739.07	0	exosome C1D family subunit Cti1		
@@ -1705,7 +1659,6 @@
 3	dal81	SPAC105.03c	0	DNA-binding transcription factor		
 3	dar2	SPCC736.06	0	mitochondrial aspartate-tRNA ligase Dar2		
 3	dbl1	SPCC2H8.05c	0	double strand break localizing protein Dbl1, implicated in DNA repair		
-3	dbl2	SPCC553.01c	0	DNA recombination protein Dbl2		
 3	dbl5	SPCC548.05c	0	ubiquitin-protein ligase E3 Dbl5		
 3	dbl6	SPBC16C6.04	0	double strand break localizing protein Dbl6, implicated in DNA repair		
 3	dbp5	SPBC12C2.06	0	cytoplasmic ATP-dependent RNA helicase Dbp5		
@@ -1792,7 +1745,6 @@
 3	ell1	SPBP23A10.14c	0	RNA polymerase II transcription elongation factor Ell1		
 3	elo1	SPAC1639.01c	0	fatty acid elongase Elo1		
 3	elp1	SPBC36.07	0	elongator complex WD repeat protein Elp1		
-3	elp3	SPAC29A4.20	0	elongator complex tRNA uridine(34) acetyltransferase subunit Elp3		
 3	elp4	SPCC11E10.06c	0	elongator complex subunit Elp4		
 3	elp6	SPBC3H7.10	0	elongator complex subunit Elp6		
 3	ely5	SPBC29A10.06c	0	nuclear pore protein Ely5		
@@ -1802,7 +1754,6 @@
 3	emc5	SPAP4C9.02	0	ER membrane protein complex subunit Emc5		
 3	emc6	SPCC1020.11c	0	ER membrane protein complex subunit Emc6		
 3	emc7	SPBC83.10	0	ER membrane protein complex subunit Emc7		
-3	emp43	SPBC4F6.05c	0	lectin family glycoprotein receptor Emp43		
 3	emp65	SPBC13G1.05	0	ER membrane protein involved in protein folding, human TAPT1 ortholog		
 3	emp70	SPBC1105.08	0	EMP70 family endosomal transport protein Emp70		
 3	emr1	SPAC8C9.19	0	ERMES regulator Emr1		
@@ -1839,7 +1790,6 @@
 3	etp1	SPAC22E12.10c	0	mitochondrial [2Fe-2S] cluster assembly ferredoxin Etp1/ heme O monooxygenase Cox15, fusion protein		
 3	exg2	SPAC12B10.11	0	cell wall glucan glucosidase Exg2		
 3	exg3	SPBC2D10.05	0	cell wall glucan 1,3-beta-glucosidase Exg3		
-3	exo1	SPBC29A10.05	0	exonuclease I Exo1		
 3	exo2	SPAC17A5.14	0	exonuclease II Exo2		
 3	exo5	SPBC685.02	0	nuclear single stranded DNA specific 5'-3' exodeoxyribonuclease Exo5.1 OR mitochondrial single stranded DNA specific 5'-3' exodeoxyribonuclease Exo5.2		
 3	exo8	SPAC6F12.08c	0	exocyst complex subunit Exo8		
@@ -1861,12 +1811,10 @@
 3	fft1	SPAC20G8.08c	0	histone chaperone/ATP-dependent chromatin remodeller, SMARCAD1 family Fft1		
 3	fig4	SPAC1093.03	0	inositol polyphosphate phosphatase Fig4		
 3	fit1	SPBC543.08	0	ER membrane CoA pyrophosphatase (FIT) family lipid storage protein Fit1		
-3	fkh1	SPBC839.17c	0	FKBP-type peptidyl-prolyl cis-trans isomerase Fkh1		
 3	flx1	SPBC27B12.09c	0	mitochondrial carrier, FAD Flx1		
 3	fma1	SPBC3E7.10	0	methionine aminopeptidase Fma1		
 3	fmc1	SPAC1486.11	0	mitochondrial proton-transporting ATP synthase complex assembly factor, LYR family, Fmc1		
 3	fmd1	SPBC1539.07c	0	glutathione-dependent formaldehyde dehydrogenase		
-3	fml1	SPAC9.05	0	ATP-dependent 3' to 5' DNA helicase, FANCM ortholog Fml1		
 3	fml2	SPAC20H4.04	0	ATP-dependent 3' to 5' DNA helicase		
 3	fmn1	SPCC18.16c	0	riboflavin kinase Fmn1		
 3	fmo1	SPBP16F5.08c	0	ER flavin-containing N,N-dimethylaniline monooxygenase activity Fmo1		
@@ -2005,13 +1953,11 @@
 3	hid1	SPAC17A5.16	0	HID1 domain-containing protein, Hid1		
 3	hid2	SPBP19A11.07c	0	HID1 domain-containing protein, Hid2		
 3	hid3	SPAP27G11.12	0	HID1 domain-containing protein, Hid3		
-3	hif2	SPCC1235.09	0	Set3 complex WD repeat subunit Hif2		
 3	his3	SPBC11B10.02c	0	histidinol-phosphate transaminase His3		
 3	his4	SPBC418.01c	0	imidazoleglycerol-phosphate synthase His4		
 3	his5	SPBC21H7.07c	0	imidazoleglycerol-phosphate dehydratase His5		
 3	his6	SPAC3F10.09	0	1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino) methylideneamino]imidazole-4-carboxamide isomerase His6		
 3	hit1	SPAC4F10.19c	0	zf-HIT family C/D snoRNP assembly protein Hit1		
-3	hmg1	SPCC162.09c	0	3-hydroxy-3-methylglutaryl-CoA reductase Hmg1		
 3	hnt1	SPCC1442.14c	0	adenosine 5'-monophosphoramidase		
 3	hnt3	SPCC18.09c	0	aprataxin Hnt3		
 3	hom2	SPCC1827.06c	0	aspartate semialdehyde dehydrogenase Hom2		
@@ -2028,7 +1974,6 @@
 3	hrd3	SPBC28F2.08c	0	substrate-receptor and structural component of the Hrd1 (E3 ubiquitin ligase) ERAD retrotranslocation complex Hrd3		
 3	hrd302	SPAC1B3.10c	0	Substrate-receptor and structural component of the Hrd1 (E3 ubiquitin ligase) ERAD retrotranslocation complex Hrd302		
 3	hrq1	SPAC23A1.19c	0	RecQ type DNA helicase Hrq1		
-3	hsp104	SPBC16D10.08c	0	heat shock protein, disaggregase Hsp104		
 3	hsp20	SPCC338.06c	0	heat shock protein Hsp20/Hsp15.8		
 3	hsp3101	SPCC757.03c	0	glyoxylase III Hsp3101		
 3	hsp3103	SPBC947.09	0	glyoxylase III Hsp3103		
@@ -2062,7 +2007,6 @@
 3	ina22	SPAC926.10	0	mitochondrial F1-FO ATP synthase peripheral stalk assembly factor Ina22		
 3	inh1	SPCC70.02c	0	mitochondrial proton-transporting ATP synthase inhibitor Inh1		
 3	inp2	SPBC21B10.06c	0	myosin binding vezatin family, impicated in actin cytoskeleton processes Inp2		
-3	ins1	SPCC306.05c	0	INSIG domain protein		
 3	ipa1	SPBC1734.10c	0	cleavage and polyadenylation HECT-type ubiquitin-protein ligase E3 Ipa1		
 3	iph1	SPACUNK4.12c	0	mitochondrial matrix endopeptidase		
 3	ipk1	SPCC4B3.10c	0	inositol 1,3,4,5,6-pentakisphosphate (IP5) kinase		
@@ -2088,7 +2032,6 @@
 3	izh2	SPBC12C2.09c	0	Haemolysin-III family plasma membrane receptor implicated in zinc ion homeostasis Izh2		
 3	izh3	SPAC30D11.11	0	ER membrane Haemolysin-III family protein involved in zinc homeostasis Izh3		
 3	jmj1	SPAC25H1.02	0	2-oxoglutarate- and Fe(II)-dependent oxygenase Jmj1		
-3	jmj2	SPAC1002.05c	0	histone demethylase Jmj2		
 3	jmj3	SPBC83.07	0	histone demethylase H3-K36 specific, Lid2 complex subunit Jmj3		
 3	kap109	SPBC30B4.05	0	karyopherin/importin beta family nuclear export signal receptor Kap109		
 3	kap111	SPAC22G7.02	0	karyopherin/importin beta family nuclear import signal receptor Kap111		
@@ -2153,7 +2096,6 @@
 3	lys4	SPBC1105.02c	0	homocitrate synthase		
 3	mae2	SPCC794.12c	0	malic enzyme, malate dehydrogenase (oxaloacetate decarboxylating), Mae2		
 3	mag2	SPBC23G7.11	0	DNA-3-methyladenine glycosylase Mag2		
-3	mak1	SPAC1834.08	0	phosphorelay sensor kinase Mak1		
 3	mak5	SPBC4F6.07c	0	ATP-dependent RNA helicase Mak5		
 3	mal1	SPBC1683.07	0	maltase alpha-glucosidase Mal1		
 3	mam3	SPAP11E10.02c	0	cell surface adhesion protein for conjugation Mam3		
@@ -2178,7 +2120,6 @@
 3	mdm38	SPAC23C11.17	0	mitochondrial membrane-associated mt-ribosome receptor Mdm38		
 3	mdn1	SPCC737.08	0	rixosome complex midasin subunit Mdn1		
 3	med1	SPAC2F7.04	0	mediator complex subunit Med1		
-3	med13	SPAC589.02c	0	mediator complex subunit Med13		
 3	med14	SPBC1A4.10c	0	mediator complex subunit Med14		
 3	med31	SPCP31B10.03c	0	mediator complex subunit Med31		
 3	med7	SPBC14F5.08	0	mediator complex subunit Med7		
@@ -2225,11 +2166,9 @@
 3	mmt1	SPCC1020.03	0	mitochondrial (zinc or iron) ion transmembrane transporter Mmt1		
 3	mnh1	SPBC3B9.08c	0	exon junction complex subunit, Mago-nashi homolog Mnh1		
 3	mnl1	SPAC23A1.04c	0	alpha mannosidase Mnl1		
-3	mnn9	SPAC4F10.10c	0	Golgi mannan polymerase I complex subunit Mnn9		
 3	mnr2	SPAC17A2.14	0	vacuolar CorA family magnesium ion transmembrane transporter Mnr2		
 3	mod21	SPAC806.08c	0	gamma tubulin complex GCP5 subunit Mod21		
 3	moe1	SPAC637.07	0	translation initiation factor eIF3d		
-3	mog1	SPCC1840.01c	0	Ran GTPase binding protein Mog1		
 3	moh1	SPAPJ691.02	0	yippee-like protein, Moh1		
 3	mok11	SPAC1527.01	0	cell wall alpha-1,3-glucan synthase Mok11		
 3	mok12	SPBC32H8.13c	0	spore wall alpha-1,3-glucan synthase Mok12		
@@ -2449,8 +2388,6 @@
 3	nuc2	SPAC17C9.01c	0	anaphase-promoting complex TPR lobe subcomplex subunit Apc3		
 3	nud3	SPBC19F8.02	0	nuclear distribution protein NUDC homolog		
 3	nuf2	SPAC27F1.04c	0	Ndc80 complex subunit Nuf2		
-3	nup131	SPBP35G2.06c	0	nucleoporin, WD repeat Nup131		
-3	nup132	SPAC1805.04	0	nucleoporin, WD repeat Nup132		
 3	nup155	SPAC890.06	0	nucleoporin, WD repeat Nup155		
 3	nup184	SPAP27G11.10c	0	nucleoporin Nup184		
 3	nup189	SPAC1486.05	0	nucleoporin Nup98 and Nup96		
@@ -2494,7 +2431,6 @@
 3	otg3	SPBC4C3.09	0	alpha-1,3-galactosyltransferase Otg3		
 3	oxa102	SPBP4H10.03	0	mitochondrial inner membrane insertase Oxa102		
 3	oxr1	SPAC8C9.16c	0	V-type ATPase inhibitor and disassembly protein in response to oxidative stress Oxr1		
-3	pabp	SPAC57A7.04c	0	major poly(A) binding protein Pabp/Pab1		
 3	pac1	SPBC119.11c	0	double-strand-specific ribonuclease Pac1		
 3	pac2	SPAC31G5.11	0	cAMP-independent regulatory protein Pac2		
 3	pac3	SPBC16E9.19	0	proteasome assembly-related protein Pac3		
@@ -2522,9 +2458,7 @@
 3	pdi3	SPBC3D6.13c	0	ER associated protein disulfide isomerase Pdi3		
 3	pdi4	SPAC959.05c	0	ER membrane protein disulfide isomerase Pdi4		
 3	pdi5	SPCC1840.08c	0	protein disulfide isomerase		
-3	pdk1	SPBC1778.10c	0	phosphoinositide-dependent protein kinase Pdk1		
 3	pdp2	SPBC215.07c	0	PWWP domain protein Pdp2		
-3	pdp3	SPAC23D3.01	0	PWWP domain protein, involved in chromatin remodeling		
 3	pdr1	SPAPB24D3.09c	0	ABC transmembrane transporter Pdr1		
 3	pdx1	SPCC1259.09c	0	pyruvate dehydrogenase protein x component, Pdx1		
 3	pdx3	SPAC1093.02	0	pyridoxamine 5'-phosphate oxidase Pdx3		
@@ -2653,7 +2587,6 @@
 3	pre3	SPBC4C3.10c	0	20S proteasome complex subunit beta 1 Pre3		
 3	pre8	SPCC1442.06	0	20S proteasome complex subunit alpha 2, Pre8		
 3	pre9	SPAC13C5.01c	0	20S proteasome complex subunit alpha 3 Pre9		
-3	prf1	SPBC651.09c	0	RNA polymerase II associated Paf1 complex		
 3	prh1	SPAC2G11.11c	0	ATP-dependent RNA helicase Prh1		
 3	prl46	SPAC144.19	0	Schizosaccharomyces specific protein		
 3	prl65	SPAC19A8.16	0	tudor domain superfamily protein, potential role in central carbon metabolism based on C. neoformans metabolic data, see PF11160		
@@ -2668,11 +2601,9 @@
 3	prp31	SPBC119.13c	0	U4/U6 x U5 tri-snRNP complex subunit Prp31		
 3	prp39	SPBC4B4.09	0	U1 snRNP-associated protein Prp39		
 3	prs1	SPBC19C7.06	0	cytoplasmic proline-tRNA ligase Prs1		
-3	prw1	SPAC29A4.18	0	histone chaperone, Clr6 and Rpd3L complex WD repeat subunit Prw1		
 3	psd1	SPBC16E9.18	0	phosphatidylserine decarboxylase Psd1		
 3	psd3	SPAC31G5.15	0	phosphatidylserine decarboxylase Psd3		
 3	psg1	SPBC21C3.17c	0	ER/Golgi protein implicated in protein maturation or ER retrieval Psg1		
-3	psl1	SPBC20F10.10	0	cyclin pho85 family Psl1		
 3	pso2	SPAC22A12.01c	0	DNA 5' exonuclease		
 3	psr1	SPAC2F7.02c	0	RNA polymerase II CTD S5 small phosphatase Psr1		
 3	pst2	SPAC23C11.15	0	Clr6 histone deacetylase complex subunit Pst2		
@@ -2743,9 +2674,7 @@
 3	rfc4	SPAC1687.03c	0	DNA replication factor C complex subunit Rfc4		
 3	rfc5	SPBC83.14c	0	DNA replication factor C complex subunit Rfc5		
 3	rft1	SPBC887.19	0	ER membrane protein required for translocation of Man5GlcNac2-PP-Dol from the cytoplasmic side to the lumenal side of the ER Rft1		
-3	rho5	SPAC20H4.11c	0	Rho family GTPase Rho5		
 3	rhp14	SPBC649.03	0	XP-A family homolog Rhp14		
-3	rhp16	SPCC330.01c	0	DNA translocase/ubiquitin protein ligase E3 Rhp16/Rad16		
 3	rhp1602	SPBC582.10c	0	DNA translocase Rhp16b		
 3	rhp23	SPBC2D10.12	0	proteasome-associated ubiquitin receptor, S. cerevisiae Rad23 homolog, Rhp23		
 3	rhp26	SPCP25A2.02c	0	SNF2 family DNA-dependent ATPase (human ERCC6) Rhp26		
@@ -2808,7 +2737,6 @@
 3	rrn10	SPAC22E12.08	0	RNA polymerase I upstream activation factor complex subunit Rrn10		
 3	rrn11	SPBC725.17c	0	RNA polymerase I general transcription initiation factor subunit Rrn11		
 3	rrn3	SPAC18G6.11c	0	RNA polymerase I general transcription inititation factor subunit Rrn3		
-3	rrn5	SPAC29A4.10	0	RNA polymerase I upstream activation factor complex subunit Rrn5		
 3	rrn6	SPBC3B8.11	0	RNA polymerase I general transcription initiation factor subunit Rrn6		
 3	rrp12	SPAPB8E5.07c	0	rRNA processing protein Rrp12		
 3	rrp14	SPAC8C9.10c	0	ribosome biogenesis protein Rrp14		
@@ -2860,7 +2788,6 @@
 3	sap114	SPAC22A12.09c	0	U2 snRNP-associated protein Sap114		
 3	sap14	SPBC29A3.07c	0	U2 snRNP-associated protein SF3B14 Sap14		
 3	sap18	SPCC126.13c	0	exon junction complex associated protein Sap18		
-3	sap34	SPAC6F6.19	0	RNA binding splicing factor, human GPATCH11 ortholog, Sap34		
 3	sap49	SPAC31G5.01	0	U2 snRNP-associated RNA-binding protein Sap49		
 3	sap61	SPBC36.09	0	U2 snRNP-associated protein sap61		
 3	sap62	SPBC21C3.05	0	U2 snRNP-associated protein Sap62		
@@ -2881,7 +2808,6 @@
 3	sdh7	SPBP23A10.03c	0	mitochondrial respiratory chain complex II assembly LYR family protein Sdh7		
 3	sdh8	SPBC26H8.16	0	mitochondrial respiratory chain complex II assembly factor 4 Sdh8		
 3	sdo1	SPAC4F8.03	0	SBDS family ribosome assembly protein Sdo1		
-3	sds22	SPAC4A8.12c	0	serine/threonine protein phosphatase PP1 regulatory subunit Sds22		
 3	sdu1	SPAPYUG7.06	0	PPPDE peptidase family deubiquitinase/desumoylase Sdu1		
 3	sea2	SPAC4F8.11	0	GATOR2-SEACAT complex WD repeat subunit Sea2		
 3	sea4	SPAC12G12.01c	0	GATOR2-SEACAT complex ubiquitin-protein ligase E3 subunit Sea4		
@@ -2898,7 +2824,6 @@
 3	sec31	SPBC8D2.20c	0	COPII-coated vesicle component Sec31		
 3	sec39	SPAC7D4.11c	0	Dsl1/NZR complex secretory pathway protein Sec39		
 3	sec59	SPCC63.10c	0	dolichol kinase Sec59		
-3	sec6	SPCC1235.10c	0	exocyst complex subunit Exo3		
 3	sec63	SPBC36B7.03	0	ER protein translocation subcomplex DNAJ domain protein subunit Sec63		
 3	sec65	SPCC126.15c	0	signal recognition particle subunit Sec65		
 3	sec66	SPBC409.21	0	ER protein translocation subcomplex subunit Sec66		
@@ -2916,12 +2841,10 @@
 3	set5	SPCC1739.05	0	histone lysine methyltransferase Set5		
 3	set6	SPBP8B7.07c	0	histone lysine methyltransferase Set6		
 3	set8	SPAC3C7.09	0	lysine methyltransferase Set8, unknown specificity, implicated in ribosome biogenesis or translation		
-3	sfc1	SPAC6F12.11c	0	transcription factor TFIIIC complex A box associated subunit Sfc1		
 3	sfc2	SPAC144.09c	0	transcription factor TFIIIA		
 3	sfc3	SPBC336.07	0	transcription factor TFIIIC complex B box binding subunit Sfc3		
 3	sfc4	SPCC16C4.14c	0	transcription factor TFIIIC complex subunit Sfc4		
 3	sfc6	SPBC21H7.05	0	transcription factor TFIIIC complex subunit Sfc6		
-3	sfc7	SPAC1250.07	0	transcription factor TFIIIC complex subunit Sfc7		
 3	sfc9	SPBC8D2.07c	0	transcription factor TFIIIC complex subunit Sfc9		
 3	sfh1	SPCC16A11.14	0	RSC complex subunit Sfh1		
 3	sfk1	SPCC16A11.01	0	plasma membrane protein implicated in involved in phospholipid organization and actin skeleton organization, Sfk1		
@@ -2930,7 +2853,6 @@
 3	sgd1	SPAC24C9.11	0	ribosome small subunit biogenesis protein Sgd1		
 3	sgf11	SPAC57A10.14	0	SAGA complex deubiquitinating submodule subunit Sgf11		
 3	sgf29	SPBC1921.07c	0	SAGA complex subunit Sgf29		
-3	sgf73	SPCC126.04c	0	SAGA complex deubiquitinating submodule subunit Sgf73		
 3	sgt1	SPAC1002.10c	0	snRNP binding protein Sgt1		
 3	sgt2	SPAC1142.02c	0	TRC complex (ER membrane insertion) TPR repeat subunit Sgt2		
 3	she9	SPAC823.13c	0	mitochondrial inner membrane protein She9/Mdm33		
@@ -2941,7 +2863,6 @@
 3	sif2	SPCC16C4.01	0	mitochondrial protein, involved in mitochondrial gene expression		
 3	sif3	SPAC12G12.15	0	mitochondrial protein, involved in mitochondrial gene expression		
 3	sil1	SPAC1071.03c	0	nucleotide exchange factor for the ER lumenal Hsp70 chaperone, Sil1		
-3	sin1	SPAPYUG7.02c	0	MAP kinase and TOR substrate adaptor Sin1		
 3	sip1	SPBC27B12.08	0	AP-1 accessory protein Sip1		
 3	siw14	SPBC17A3.03c	0	inositol pyrophosphatase Siw14		
 3	ski2	SPCC550.03c	0	Ski complex RNA helicase Ski2		
@@ -2953,8 +2874,6 @@
 3	slm5	SPBC1198.10c	0	mitochondrial asparagine-tRNA ligase Slm5		
 3	slr1	SPAC1527.03	0	RNA-binding protein, LARP1 family Slr1		
 3	slu7	SPBC365.05c	0	splicing factor Slu7		
-3	slx1	SPAP27G11.15	0	structure-specific endonuclease catalytic subunit Slx1		
-3	slx4	SPAC688.06c	0	structure-specific endonuclease subunit Slx4		
 3	slx9	SPAPB21F2.03	0	ribosome biogenesis protein Slx9		
 3	sly1	SPCC74.01	0	SNARE binding protein Sly1		
 3	smd1	SPAC27D7.07c	0	Sm snRNP core protein Smd1		
@@ -2982,28 +2901,22 @@
 3	soa1	SPAC1039.08	0	serine O-acetyltransferase-like		
 3	sod2	SPAC1486.01	0	mitochondrial superoxide dismutase Sod2		
 3	sof1	SPBC1A4.07c	0	small subunit processome, U3 snoRNP-associated protein Sof1		
-3	sol1	SPBC30B4.04c	0	SWI/SNF complex subunit Sol1		
 3	spa1	SPBC577.14c	0	ornithine decarboxylase antizyme with +1 programmed ribosomal frameshift Spa1		
 3	spb70	SPCC553.09c	0	DNA polymerase alpha B-subunit		
 3	spc1	SPBC887.22	0	signal peptidase complex subunit Spc1		
 3	spc2	SPAC1071.04c	0	signal peptidase subunit Spc2		
 3	spc24	SPBC336.08	0	Ndc80 complex subunit Spc24		
 3	spc3	SPAC56F8.11	0	signal peptidase subunit Spc3		
-3	spc34	SPAC8C9.17c	0	DASH complex subunit Spc34		
 3	spe1	SPAC144.04c	0	ornithine decarboxylase Spe1		
-3	spf1	SPCC594.05c	0	Set1C PHD finger subunit Spf1		
 3	spf30	SPCC1281.02c	0	splicing factor Spf30		
 3	spf31	SPBC1734.05c	0	DNAJ protein, splicing factor Spf31		
 3	spf38	SPBC1289.11	0	U5 snRNP complex subunit Spf38		
 3	spg4	SPAC328.04	0	microtubule severing ATPase Spg4		
 3	spn1	SPAC4F10.11	0	mitotic septin Spn1		
-3	spn3	SPBC16A3.01	0	mitotic septin Spn3		
-3	spn4	SPAC9G1.11c	0	mitotic septin Spn4		
 3	spn6	SPCC188.12	0	meiotic (sporulation) septin Spn6		
 3	spo2	SPBC16C6.14	0	sporulation specific protein Spo2		
 3	spo3	SPAC607.10	0	sporulation protein Spo3		
 3	spo7	SPAC6G9.04	0	ArfGEF Spo7		
-3	spp2	SPBC17D11.06	0	DNA primase large subunit Spp2		
 3	spp27	SPCC285.17	0	RNA polymerase I upstream activation factor complex subunit Spp27		
 3	spp41	SPBC17D1.01	0	DUF3020 family conserved fungal protein Spp41		
 3	spp42	SPAC4F8.12c	0	U5 snRNP complex subunit Spp42		
@@ -3014,7 +2927,6 @@
 3	sqs2	SPCC1442.13c	0	R3H and G-patch domain protein Sqs2		
 3	sqt1	SPAC25H1.08c	0	ribosome assembly protein Sqt1		
 3	srb11	SPBC12D12.06	0	mediator complex cyclin subunit Srb11		
-3	srb8	SPAC688.08	0	mediator complex subunit Med12		
 3	srm1	SPBC12C2.07c	0	spermidine synthase Srm1		
 3	sro7	SPAC1F3.03	0	Lgl family protein Sro7		
 3	srp101	SPBC3B9.03	0	signal recognition particle receptor alpha subunit Srp101		
@@ -3024,13 +2936,10 @@
 3	srp68	SPCC1682.05c	0	signal recognition particle subunit		
 3	srp72	SPCC320.10	0	signal recognition particle subunit Srp72		
 3	srr1	SPBC14C8.13	0	SRR1 family protein, DNA-repair associated protein, Srr1, conflicting annotations across species		
-3	srs2	SPAC4H3.05	0	ATP-dependent DNA helicase, UvrD subfamily		
-3	ssb2	SPCC1753.01c	0	single-stranded DNA binding protein Ssb2		
 3	ssb3	SPCC23B6.05c	0	DNA replication factor A subunit Ssb3		
 3	ssd1	SPAC1002.12c	0	succinate-semialdehyde dehydrogenase [NAD(P)+] Ssd1		
 3	ssd2	SPAC139.05	0	succinate-semialdehyde dehydrogenase Ssd2		
 3	ssh1	SPBC19G7.17	0	Ssh1 translocon subunit Ssh1		
-3	ssp120	SPCC613.03	0	endoplasmic reticulum EF hand protein Ssp120		
 3	ssr1	SPAC17G6.10	0	SWI/SNF and RSC complex subunit Ssr1		
 3	ssr2	SPAC23H3.10	0	SWI/SNF and RSC complex subunit Ssr2		
 3	ssr3	SPAC23G3.10c	0	SWI/SNF and RSC complex subunit Ssr3		
@@ -3050,16 +2959,11 @@
 3	sul3	SPCC320.05	0	sulfate transmembrane transporter		
 3	sum2	SPBC800.09	0	translational repressor Sum2		
 3	sus1	SPBC6B1.12c	0	SAGA complex deubiquitinating submodule subunit, TREX complex subunit Sus1		
-3	swc2	SPBP35G2.13c	0	Swr1 complex histone chaperone module subunit Swc2		
 3	swc3	SPAC4H3.02c	0	Swr1 complex histone chaperone module subunit Swc3		
 3	swc4	SPAC9G1.13c	0	Swr1 complex/NuA4 histone acetyltransferase complex subunit Swc4		
 3	swc5	SPCC576.13	0	Swr1 complex subunit Swc5		
-3	swd1	SPAC23H3.05c	0	Set1C complex WD repeat subunit Swd1		
-3	swd2	SPBC18H10.06c	0	Set1C complex WD repeat subunit Swd2.1		
 3	swd22	SPAC824.04	0	mRNA cleavage and polyadenylation specificity factor complex, WD repeat subunit Swd22		
-3	swd3	SPBC354.03	0	Set1C complex WD repeat subunit Swd3		
 3	swf1	SPBC13G1.07	0	palmitoyltransferase Swf1		
-3	swi3	SPBC30D10.04	0	replication fork protection complex subunit Swi3		
 3	swp1	SPCC553.06	0	oligosaccharyltransferase compex delta subunit, Swp1		
 3	sws1	SPBC11B10.06	0	Srs2 interacting SWIM domain protein Srs1		
 3	swt1	SPCC24B10.15	0	RNA endoribonuclease involved in mRNP quality control Swt1		
@@ -3071,8 +2975,6 @@
 3	syo2	SPBC1703.03c	0	armadillo repeat protein, involved in nucleocytoplasmic transport Syo2		
 3	tac1	SPBC8D2.12c	0	mitochondrial Cox1 translational activator Tac1		
 3	tad1	SPBC16A3.06	0	tRNA specific adenosine-37 deaminase Tad1		
-3	tad2	SPBC16D10.10	0	tRNA specific adenosine-34 deaminase subunit Tad2		
-3	tad3	SPAP27G11.04c	0	tRNA specific adenosine-34 deaminase subunit Tad3		
 3	tae1	SPAC16E8.14c	0	ribosomal protein AdoMet-dependent proline dimethyltransferase Tae1		
 3	taf1	SPAC2G11.14	0	transcription factor TFIID complex, histone acetyltransferase and histone fold subunit Taf111		
 3	taf11	SPAC1002.04c	0	transcription factor TFIID complex subunit Taf11		
@@ -3099,7 +3001,6 @@
 3	tcb3	SPAPYUK71.03c	0	tricalbin, C2 domain protein (phospholipid binding) ER-plasma membrane tethering protein Tcb3		
 3	tcd1	SPAC1A6.10	0	tRNA threonylcarbamoyladenosine dehydratase Tcd1		
 3	tda1	SPBC1677.03c	0	threonine ammonia-lyase Tda1		
-3	tdp1	SPCP31B10.05	0	tyrosyl-DNA phosphodiesterase Tdp1		
 3	tea5	SPAC12B10.14c	0	pseudokinase Tea5		
 3	ted1	SPAC23A1.02c	0	GPI-remodelling mannose-ethanolamine phosphate phosphodiesterase Ted1		
 3	ted2	SPAC630.12	0	GPI-remodelling mannose-ethanolamine phosphate phosphodiesterase Ted2		
@@ -3120,7 +3021,6 @@
 3	the13	SPBC31F10.02	0	acyl-coenzyme A thioesterase The13		
 3	thg1	SPCC63.07	0	tRNA-His 5'-guanylyltransferase Thg1		
 3	thi7	SPBC1683.05	0	plasma membrane thiamine/nicotinamide riboside transmembrane transporter transmembrane transporter family, Thi7		
-3	tho1	SPCP25A2.03	0	THO complex subunit Tho1		
 3	tho5	SPBC577.04	0	THO complex subunit Tho5		
 3	thp1	SPCC965.05c	0	uracil DNA N-glycosylase Thp1		
 3	thr1	SPBC4C3.03	0	homoserine kinase Thr1		
@@ -3160,7 +3060,6 @@
 3	tom7	SPBC27B12.10c	0	mitochondrial TOM complex subunit Tom7		
 3	tpt1	SPAC2C4.12c	0	tRNA 2'-phosphotransferase Tpt1/ CIA machinery involved in ribosome biogenesis protein Yae1 fusion protein		
 3	tre1	SPBC354.09c	0	Transferrin receptor-like protease Tre1		
-3	trk1	SPAC3F10.02c	0	plasma membrane potassium ion transmembrane transporter Trk1		
 3	trl1	SPAC17G8.01c	0	tRNA ligase Trl1		
 3	trm1	SPBC25D12.05	0	mitochondrial tRNA (guanine-N2-)-methyltransferase Trm1.1 OR nuclear and mitochondrial tRNA (guanine-N2-)-methyltransferase Trm1.2		
 3	trm10	SPAC6B12.09	0	tRNA m(1)G methyltransferase Trm10		
@@ -3222,7 +3121,6 @@
 3	ugp1	SPCC794.10	0	UTP-glucose-1-phosphate uridylyltransferase-like Ugp1		
 3	ump1	SPCC14G10.03c	0	proteasome maturation factor Ump1		
 3	ung1	SPCC1183.06	0	uracil DNA N-glycosylase Ung1		
-3	upf2	SPAC19A8.08	0	nonsense-mediated decay protein Upf2		
 3	ups1	SPAP8A3.10	0	mitochondrial phosphatidic acid transfer protein Ups1		
 3	ups2	SPBC36.10	0	mitochondrial phosphatidic acid transfer protein Ups2		
 3	ura2	SPAC16.03c	0	dihydroorotase Ura2		
@@ -3311,7 +3209,6 @@
 3	whi2	SPAC20H4.08	0	G-patch RNA-binding protein, involved in splicing		
 3	whi5	SPBC800.02	0	SBF complex transcription corepressor, Whi5		
 3	whr1	SPAC1834.09	0	Winged helix repair factor Whr1		
-3	wos2	SPAC9E9.13	0	p23 homolog, Hsp90 co-chaperone Wos2		
 3	wrs1	SPAC2F7.13c	0	cytoplasmic tryptophan-tRNA ligase Wrs1		
 3	wsc1	SPBC30B4.01c	0	plasma membrane-associated serine-rich cell wall sensor Wsc1		
 3	wss1	SPAC521.02	0	DNA repair WLM domain metallopeptidase Wss1		

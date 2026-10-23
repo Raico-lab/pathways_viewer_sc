@@ -41,11 +41,14 @@ def gene_names() -> dict[str, set[str]]:
     """遺伝子名 → 検索に使う名前（[tiab] で引く名前）と系統名。"""
     out: dict[str, set[str]] = {}
     with open(GENES, encoding="utf-8") as f:
-        for r in csv.DictReader(f, delimiter="\t"):
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    official = {r["gene_name"].upper() for r in rows if r["gene_name"]}   # 別名がほかの遺伝子の正式名と重なるものは使わない
+    for r in rows:
             if r["gene_type"] != "protein coding gene":
                 continue
             g = r["gene_name"] or r["gene_systematic_id"]
-            names = {g, r["gene_systematic_id"]} | {s.strip() for s in r["synonyms"].split(",") if s.strip()}
+            names = {g, r["gene_systematic_id"]} | {s.strip() for s in r["synonyms"].split(",")
+                                                     if s.strip() and (s.strip().upper() not in official or s.strip().upper() == g.upper())}
             out[g] = {n for n in names if len(n) >= 3}
     if MANUAL.exists():
         with open(MANUAL, encoding="utf-8") as f:
