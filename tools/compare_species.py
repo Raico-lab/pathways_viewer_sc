@@ -6,7 +6,8 @@
 - data/compare/orthologs.tsv : オルソログ対応（PomBase の pombe_cerevisiae_orthologs.txt）。sp の遺伝子ごとに sc の遺伝子を 1 行ずつ。
                                型は 1:1・1:多（sp 1 つに sc が複数）・多:1・多:多。融合（sc の 2 つの遺伝子が sp の 1 つに当たる）は note に書く
 - data/compare/relations.tsv : 文献で確認した関係（確度 A）を相手の種のオルソログ対に写し、相手の種の記録と並べる。
-                               分類は「両種で確認」「出芽酵母のみ」「分裂酵母のみ」「向きが食い違う」「未調査」。
+                               分類は「両種で確認」「両種で確認（向きが逆）」「出芽酵母のみ」「分裂酵母のみ」「向きが食い違う」「未調査」。
+                               「向きが逆」は、相手の種では上流と下流を入れ替えた組が文献で確認済みのもの。
                                「のみ」は相手の種で探して見つからなかった記録（docs/curation/sp/pairs_not_found.csv、
                                docs/curation/pairs_not_found.csv）があるときだけ。記録がなければ「未調査」
 - docs/compare/candidates.tsv: 新規候補。「分裂酵母のみ」と「未調査（sp に文献あり）」のうち、出芽酵母側の一括データに同じ組の記録が
@@ -154,9 +155,17 @@ def main() -> None:
                     if sc_a and sp_a:
                         cls = "向きが食い違う" if {effect_of(sc_best), effect_of(sp_best)} == {"activate", "inhibit"} else "両種で確認"
                     elif sc_a:
-                        cls = "出芽酵母のみ" if sp_pair in not_found["sp"] else "未調査"
+                        rev = best(sp_rels.get((sp_pair[1], sp_pair[0]), []))
+                        if rev is not None and rev["level"] == "A":   # 相手の種では逆向きで文献確認済み
+                            cls = "両種で確認（向きが逆）"
+                        else:
+                            cls = "出芽酵母のみ" if sp_pair in not_found["sp"] else "未調査"
                     else:
-                        cls = "分裂酵母のみ" if sc_pair in not_found["sc"] else "未調査"
+                        rev = best(sc_rels.get((sc_pair[1], sc_pair[0]), []))
+                        if rev is not None and rev["level"] == "A":
+                            cls = "両種で確認（向きが逆）"
+                        else:
+                            cls = "分裂酵母のみ" if sc_pair in not_found["sc"] else "未調査"
                     rows.append({
                         "sc_source": sc_pair[0], "sc_target": sc_pair[1], "sp_source": sp_pair[0], "sp_target": sp_pair[1],
                         "文献あり": LABEL[code] if not (sc_a and sp_a) else "両種",
