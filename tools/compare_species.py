@@ -89,6 +89,22 @@ def load_not_found(code: str) -> set[tuple[str, str]]:
                 if r.get(f"{code}_source", "").strip()}
 
 
+# TOR は種で名前が逆（出芽酵母の TORC1 の触媒は TOR1・TOR2、TORC2 は TOR2。分裂酵母の TORC1 は tor2、TORC2 は tor1）。
+# PomBase の対応は多:多なので、複合体に合わせて写す。根拠欄に TORC1／TORC2 とあればそれに従う
+def tor_filter(code: str, gene: str, partners: list[str], evidence: str) -> list[str]:
+    ev = evidence or ""
+    if code == "sc" and gene in ("TOR1", "TOR2"):
+        if gene == "TOR1" or ("TORC1" in ev and "TORC2" not in ev):
+            want = {"tor2"}
+        else:
+            want = {"tor1"}
+        return [p for p in partners if p in want]
+    if code == "sp" and gene in ("tor1", "tor2"):
+        want = {"TOR1", "TOR2"} if gene == "tor2" else {"TOR2"}
+        return [p for p in partners if p in want]
+    return partners
+
+
 def best(records: list[dict]) -> dict | None:
     """同じ組の関係のうち、いちばん確かなもの（確度 A が最優先）。"""
     return min(records, key=lambda r: confidence.ORDER.index(r["level"])) if records else None
@@ -123,8 +139,8 @@ def main() -> None:
             mine = best(records)
             if mine is None or mine["level"] != "A":
                 continue
-            for a2 in to_other[code].get(a, []):
-                for b2 in to_other[code].get(b, []):
+            for a2 in tor_filter(code, a, to_other[code].get(a, []), mine["evidence"]):
+                for b2 in tor_filter(code, b, to_other[code].get(b, []), mine["evidence"]):
                     if a2 == b2:
                         continue
                     key = (code, a, b, a2, b2) if code == "sc" else (other, a2, b2, a, b)
