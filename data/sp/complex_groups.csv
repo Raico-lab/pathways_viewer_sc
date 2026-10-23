@@ -7,3 +7,4 @@ CK2,cka1;ckb1;ckb2,CK2|casein kinase II|casein kinase 2|CKII,CPX-26514;CPX-26515
 condensin,cut3;cut14;cnd1;cnd2;cnd3,condensin|コンデンシン,,
 Dsc complex,dsc1;dsc2;dsc3;dsc4;dsc5,Dsc complex|Dsc E3 ligase|DSC E3 ligase|Dsc E3 ligase complex,CPX-26034,
 eIF2B,tif222;tif223;tif224;tif225,eIF2B|eIF-2B,,
+MBF,res1;res2;cdc10,MBF|MluI cell cycle box binding factor|DSC1,,
