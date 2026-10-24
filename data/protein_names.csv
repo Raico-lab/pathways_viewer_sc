@@ -35,3 +35,5 @@ ETFbeta,CIR1,ETF の β サブユニット（CIR1）
 SDHB,SDH2,コハク酸脱水素酵素の鉄硫黄サブユニット（ヒトの名前。酵母では SDH2 だけ）
 carboxypeptidase Y,PRC1,液胞のカルボキシペプチダーゼ Y は PRC1 だけ
 proteinase B,PRB1,液胞のプロテイナーゼ B は PRB1 だけ
+Aurora B,IPL1,出芽酵母の Aurora B は IPL1 だけ
+Atg6,VPS30,ATG6 は VPS30 の別名
