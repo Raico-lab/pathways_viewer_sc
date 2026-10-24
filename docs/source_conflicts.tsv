@@ -228,6 +228,17 @@
 文献で誤りと確認	MOT2	RPS7B	転写制御以外	取り込まない	要旨: Not4 は Rps7A を生体内と試験管内でユビキチン化するが、パラログの Rps7B はしない（22243599）（PMID: 22243599）
 文献で誤りと確認	CDC28	HHO1	転写制御以外	取り込まない	本文: H1 キナーゼ測定の基質は Upstate 社のヒストン H1（10871278）、H1 由来のペプチド PKTPKKAKKL（21658602）（PMID: 10871278, 21658602）
 文献で誤りと確認	CKA2	HHT1	転写制御以外	取り込まない	要旨: CK2 はヒストン H4 の Ser1 をリン酸化し、Rpd3 脱アセチル化酵素複合体と結合する（16135807）（PMID: 16135807）
+文献で誤りと確認	CAD1	SSA1	転写制御	取り込まない	要旨: YAP2 は TRX2・SSA1・GSH1 の発現を制御しない（7565103）（PMID: 7565103）
+文献で誤りと確認	BAS1	PHO5	転写制御	取り込まない	要旨: PHO5 の転写は Bas2p に依存し Bas1p には依存しない（10931295）（PMID: 10931295）
+文献で誤りと確認	CBF1	TRP1	転写制御	取り込まない	要旨: cpf1 株で MET25・GAL2・TRP1 の転写を調べ、CPF1 はそれらの転写制御に直接の役割をもたない（2057354）（PMID: 2057354）
+文献で誤りと確認	ACE2	AIM44	転写制御	取り込まない	要旨: PIR1・YPL158C（AIM44）・YNL046W の発現は Swi5p だけに依存する（11309124）（PMID: 11309124）
+文献で誤りと確認	CAD1	GSH1	転写制御	取り込まない	要旨: YAP2 は TRX2・SSA1・GSH1 の発現を制御しない（7565103）（PMID: 7565103）
+文献で誤りと確認	FHL1	RNR2	転写制御	取り込まない	要旨: FHL1 のヘテロ欠失で RNR1・RNR3 の転写は下がるが RNR2・RNR4 は下がらない（28495531）（PMID: 28495531）
+文献で誤りと確認	CBF1	GAL2	転写制御	取り込まない	要旨: cpf1 株で MET25・GAL2・TRP1 の転写を調べ、CPF1 はこれらの転写制御に直接の役割をもたないとした（2057354）。CP1 の結合配列は GAL2 の上流にもある（3550420）（PMID: 2057354, 3550420）
+文献で誤りと確認	ACE2	PIR1	転写制御	取り込まない	要旨: PIR1・YPL158C・YNL046W の発現は Swi5 だけに依存する（11309124）（PMID: 11309124）
+文献で誤りと確認	CBF1	PGK1	転写制御	取り込まない	要旨: PGK プロモーターの新しい結合部位に Cpf1 と Reb1 が試験管内で結合するが、cpf1 破壊株で染色体・プラスミドの PGK の活性化はほとんど変わらない（8602150）（PMID: 8602150）
+文献で誤りと確認	ECM22	MOT3	転写制御	取り込まない	要旨: 塩ショックで、ERG 遺伝子の主な活性化因子 Ecm22 の発現が Hog1 と Mot3・Rox1 により負に制御される（21299653）（PMID: 21299653）
+文献で誤りと確認	FHL1	RNR4	転写制御	取り込まない	要旨: FHL1 のヘテロ欠失で RNR1・RNR3 の転写は減るが RNR2・RNR4 は減らない。Fhl1 は RNR1・RNR3 のプロモーターに結合する（28495531）（PMID: 28495531）
 文献で誤りと確認	URE2	GLN3	転写制御	取り込まない	要旨: Ure2 は Gln3・Gat1 の局在と転写活性化を抑える中心の負の調節因子で、窒素が十分な細胞で複合体を作って細胞質に留める（23184930）。窒素が十分だと Gln3 は細胞質にあり、Ure2 の負の調節を外す配列が核移行に要る（29113979）（PMID: 23184930, 29113979）
 文献で誤りと確認	URE2	GAT1	転写制御	取り込まない	要旨: Ure2 は Gln3・Gat1 の局在と転写活性化を抑え、窒素が十分な細胞で Ure2-Gat1 の複合体として細胞質に留めると考えられている（23184930）（PMID: 23184930）
 精査済みと公開データ	RPN4	PUP1	転写制御	促進	YEASTRACT+ 転写制御・抑制
@@ -271,6 +282,19 @@
 精査済みと公開データ	NRG1	ALT1	転写制御	抑制	YEASTRACT+ 転写制御・促進
 精査済みと公開データ	RFX1	YLR345W	転写制御	作用不明	YEASTRACT+ 転写制御・促進
 精査済みと公開データ	UGA3	UGA2	転写制御	促進	YEASTRACT+ 転写制御・抑制
+精査済みと公開データ	AFT2	AFT1	その他	抑制	YEASTRACT+ 転写制御・促進
+精査済みと公開データ	CBF1	PHO4	機構不明（抑制）	抑制	YEASTRACT+ 転写制御・促進
+精査済みと公開データ	CYC8	PHD1	結合	作用不明	YEASTRACT+ 転写制御・抑制
+精査済みと公開データ	CYC8	YAP6	結合	作用不明	YEASTRACT+ 転写制御・抑制
+精査済みと公開データ	CYC8	CIN5	結合	作用不明	YEASTRACT+ 転写制御・抑制
+精査済みと公開データ	ACE2	CLN3	転写制御	抑制	YEASTRACT+ 転写制御・促進
+精査済みと公開データ	CYC8	NRG1	結合	促進	YEASTRACT+ 転写制御・抑制
+精査済みと公開データ	CRZ1	HXT7	転写制御	促進	YEASTRACT+ 転写制御・抑制
+精査済みと公開データ	FHL1	RNR3	転写制御	促進	YEASTRACT+ 転写制御・抑制
+精査済みと公開データ	ABF1	RPO31	転写制御	作用不明	YEASTRACT+ 転写制御・促進
+精査済みと公開データ	CAD1	PDR5	転写制御	促進	YEASTRACT+ 転写制御・抑制
+精査済みと公開データ	CBF1	PHO8	転写制御	抑制	YEASTRACT+ 転写制御・促進
+精査済みと公開データ	ERT1	HAP4	転写制御	作用不明	YEASTRACT+ 転写制御・促進
 精査済みと公開データ	SKN7	YAP1	結合	促進	YEASTRACT+ 転写制御・抑制
 精査済みと公開データ	SKO1	CTT1	転写制御	促進	YEASTRACT+ 転写制御・抑制
 精査済みと公開データ	ACE2	CHS7	転写制御	抑制	YEASTRACT+ 転写制御・促進
@@ -444,13 +468,11 @@ IDEA と記録	DAL81	FRE2	転写制御	抑制	IDEA（Hackett et al. 2020、転�
 IDEA と記録	DAL81	GAT1	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 9 分で標的が増加（log2 +0.79）→ 促進。記録は抑制
 IDEA と記録	DAL81	ICY1	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 4 分で標的が増加（log2 +0.86）→ 促進。記録は抑制
 IDEA と記録	DAL81	MTH1	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 2 分で標的が増加（log2 +0.90）→ 促進。記録は抑制
-IDEA と記録	DAL82	DAL4	転写制御	抑制	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 13 分で標的が減少（log2 -2.49）→ 抑制。記録は促進
 IDEA と記録	ECM22	BNA3	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 4 分で標的が増加（log2 +0.50）→ 促進。記録は抑制
 IDEA と記録	ECM22	FEN2	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 3 分で標的が増加（log2 +0.65）→ 促進。記録は抑制
 IDEA と記録	ECM22	FRE2	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 15 分で標的が増加（log2 +0.80）→ 促進。記録は抑制
 IDEA と記録	ECM22	GLY1	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 17 分で標的が増加（log2 +1.62）→ 促進。記録は抑制
 IDEA と記録	ECM22	INA1	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 14 分で標的が増加（log2 +3.66）→ 促進。記録は抑制
-IDEA と記録	ECM22	MOT3	転写制御	抑制	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 16 分で標的が減少（log2 -0.75）→ 抑制。記録は促進
 IDEA と記録	ECM22	NEO1	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 4 分で標的が増加（log2 +0.82）→ 促進。記録は抑制
 IDEA と記録	ECM22	RAD14	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 11 分で標的が増加（log2 +0.98）→ 促進。記録は抑制
 IDEA と記録	ECM22	RPS14B	転写制御	促進	IDEA（Hackett et al. 2020、転写因子の誘導）: 誘導 13 分で標的が増加（log2 +0.75）→ 促進。記録は抑制
@@ -999,7 +1021,25 @@ IDEA と記録	YAP6	SLG1	転写制御	促進	IDEA（Hackett et al. 2020、転写
 文献で注記	RAD6	UBI4	ubiquitination	作用不明	信号の流れではない（E2 とユビキチン（鎖の材料））。要旨: Bre1 の N 末端ドメインが Rad6 と結合し Rad6 の酵素活性を高め、H2B のモノユビキチン化を助ける（36912886）。UBI4 はユビキチンそのもので、Ubi4 の働きを変える関係ではない（PMID: 36912886）
 文献で注記	UBP3	UBI4	deubiquitination	作用不明	信号の流れではない（UBI4 はユビキチンそのもの。BioGRID の記録は試験管内での K63・K48 鎖の切断）。要旨: 脱ユビキチン化酵素の鎖の種類の好みを調べ、Cpr1 の K48 鎖は主に Ubp3 が調節する（32240951）（PMID: 32240951）
 文献で注記	RAD6	ASR1	ubiquitination	作用不明	信号の流れではない（E2 と E3 の組）。要旨: E3 の Asr1 は Pol II の CTD の Ser7 リン酸化に呼ばれ、サブテロメアの遺伝子の抑制に働く。Ubc2（Rad6）が Asr1 と組む E2（40513950）（PMID: 40513950）
+文献で注記	ABF1	HIS4	transcription	促進	要旨: ABF1 は RAP1 と同様に結合部位の近くに開いたクロマチンをつくり、HIS4・ADE5,7・HIS7 プロモーターで活性化された転写を高める（15456886）（PMID: 15456886）
+文献で注記	ABF1	RPC40	transcription	作用不明	要旨: ABF1 が RPC160 と RPC40 のプロモーターの転写開始点近くに結合する（2203770）（PMID: 2203770）
 文献で注記	ACE2	MCR1	transcription	促進	要旨: Ace2・Swi5 の 34 の標的遺伝子のうち、MCR1 の欠失は静置発酵でのエタノール収率を下げる（26975390）（PMID: 26975390）
+文献で注記	ACE2	RPS4A	transcription	作用不明	要旨: Ace2 と Swi5 が制御する 34 の標的遺伝子に RPS4A が含まれる（26975390）（PMID: 26975390）
+文献で注記	ADR1	PCK1	transcription	作用不明	本文: adr1 欠損で PCK1-lacZ の発現は有意に変わらない。Cat8 と Gsm1 が主に制御（39336719）（PMID: 39336719）
+文献で注記	ADR1	YAT1	transcription	作用不明	本文: adr1 欠損で YAT1-lacZ の発現は有意に変わらない。Cat8 と Gsm1 が主に制御（39336719）（PMID: 39336719）
+文献で注記	ARG80	ARG56	transcription	抑制	要旨: ARG5,6 の 2 つの酵素は arginine と ARGRI・ARGRII・ARGRIII で協調して制御されるが、mRNA 量は酵素量と相関せず、転写後の制御を含む（1851947）。ARGR タンパク質は試験管内で ARG5,6 プロモーターとの複合体形成に要り、arginine で促される（2005902）（PMID: 1851947, 2005902）
+文献で注記	ARG81	ARG56	transcription	作用不明	要旨: ARGR タンパク質は試験管内で ARG5,6 プロモーターとの複合体の形成に要る（2005902）。ARG5,6 の mRNA 量は酵素量と相関せず、ARGR による制御は転写後の仕組みを含む（1851947）（PMID: 2005902, 1851947）
+文献で注記	ASH1	INO1	transcription	作用不明	要旨: Ash1 と Ume6 は INO1・HO のプロモーターに局在するが、INO1 の抑制は Ume6 だけに依存（16314178）（PMID: 16314178）
+文献で注記	ASH1	PDR5	transcription	作用不明	要旨: ρ0 細胞の PDR5 mRNA は rpd3∆・ume6∆ で減るが ash1∆ では減らない（34753419）（PMID: 34753419）
+文献で注記	BAS1	HIS5	transcription	作用不明	要旨: HIS1・HIS4 はプリン合成遺伝子（BAS1・BAS2 が必要）と共調節されるが、HIS2・HIS3・HIS5・HIS6 はされない（9822821）（PMID: 9822821）
+文献で注記	CAD1	OSI1	transcription	促進	要旨: YKL071W はグリコールアルデヒド・フルフラールで転写が上がり、その転写はおそらく YAP1・CAD1・PDR3・STB5 が制御する（29034432）（PMID: 29034432）
+文献で注記	CBF1	PHO84	transcription	作用不明	要旨: グルコース枯渇で、PHO84 プロモーターからの TBP の除去が Cbf1 と Isw1 に依存する（12820973）（PMID: 12820973）
+文献で注記	CBF1	RPP2B	transcription	作用不明	要旨: L45 遺伝子のプロモーターに CP1 と ABF1 の結合部位がある。CP1 部位は転写の活性化に関わらない（1932111）（PMID: 1932111）
+文献で注記	CIN5	ENA1	transcription	促進	要旨: Hal6p の過剰発現は ENA1 の発現増加を介して塩耐性を上げるが、破壊は ENA1 の発現に影響せず、生理的な活性化因子ではない（9559673）（PMID: 9559673）
+文献で注記	CRZ1	HAC1	transcription	促進	要旨: 新しく見つかった UAS の 1 つから Crz1 が Hac1 の活性化因子である可能性が示唆される（17720707）（PMID: 17720707）
+文献で注記	CYC8	GPD1	transcription	作用不明	要旨: Ssn6（CYC8）-Tup1 は GPD1・CTT1・ALD2・ENA1・SIP18 など HOG 依存の遺伝子の制御に関わる（9564037）。ssn6 の欠失で GPD1 の誘導の経過は大きく変わらない（10217506）（PMID: 9564037）
+文献で注記	ERT1	FBP1	transcription	作用不明	本文: Ert1 は試験管内で FBP1 プロモーターの断片 Z1 と HAP4 プロモーターの断片の両方を認識する（38109318）（PMID: 38109318）
+文献で注記	ERT1	PCK1	transcription	作用不明	要旨: Ert1 は PCK1 と PDC1 のプロモーターに直接結合する（25123508）（PMID: 25123508）
 文献で注記	GCN4	PDX3	transcription	促進	要旨: PDX3 のプロモーターに Gcn4 結合配列の候補がいくつかあり、窒素代謝の一般制御を受けると推測（実験なし）（7896706）（PMID: 7896706）
 文献で注記	GCN4	TYR1	transcription	促進	要旨: TYR1 の発現は GCN4 の一般制御を受けないらしく、フェニルアラニンの有無に依存する（2697638）（PMID: 2697638）
 文献で注記	HAP2	QCR2	transcription	促進	要旨: COR2 の合成は HAP1・HAP2/HAP3・ヘムで制御される（向きは要旨に無い）（2167771）（PMID: 2167771）
