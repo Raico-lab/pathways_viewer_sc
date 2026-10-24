@@ -53,6 +53,10 @@ def main() -> None:
                 src, tgt, typ = (r.get("source_protein") or "").strip(), (r.get("target_protein") or "").strip(), (r.get("interaction_type") or "").strip()
                 vs = verdicts.get((path.name, src, tgt, typ), [])
                 ok = any("両方" in v or "（引用は本文）" in v for v, _ in vs) and all(y != "no" for _, y in vs)
+                # reject（記録が誤り）の行は、論文が誤った相手の名を書かないので照合で遺伝子名が揃わない。
+                # PMID が実在し出芽酵母の論文なら残す
+                if (r.get("status") or "").strip() == "reject" and vs:
+                    ok = all(v != "PMID なし" for v, _ in vs) and all(y != "no" for _, y in vs)
                 a, b = names.get(src.upper()), names.get(tgt.upper())
                 if not ok or not a or not b or not (r.get("pmids") or "").strip():
                     dropped.append((path.name, src, tgt, " / ".join(f"{v}（酵母 {y}）" for v, y in vs) or "照合なし・遺伝子なし"))
