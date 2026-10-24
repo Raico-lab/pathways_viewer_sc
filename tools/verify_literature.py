@@ -182,7 +182,11 @@ def main():
 
     def mentioned(gene: str, text: str) -> bool:
         # 名前の後ろに大文字が続く書き方（Cds1Chk2、Gad8AKT のようにオルソログ名を上付きで添えるもの）も言及とみなす
-        return any(re.search(r"(?<![A-Za-z0-9])" + re.escape(n) + r"p?(?-i:(?![a-z0-9]))", text, re.I) for n in names.get(gene.upper(), {gene}))
+        # 英字と番号のあいだにハイフンを入れる書き方（Met-32、Cdc-2）も言及とみなす
+        def pat(n: str) -> str:
+            m = re.fullmatch(r"([A-Za-z]+)(\d+)", n)
+            return re.escape(m[1]) + "-?" + m[2] if m else re.escape(n)
+        return any(re.search(r"(?<![A-Za-z0-9])" + pat(n) + r"p?(?-i:(?![a-z0-9]))", text, re.I) for n in names.get(gene.upper(), {gene}))
 
     def norm(t: str) -> str:
         return re.sub(r"[^a-z0-9]", "", t.lower())
