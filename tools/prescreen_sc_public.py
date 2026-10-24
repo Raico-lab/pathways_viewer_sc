@@ -15,6 +15,7 @@ import json
 import sqlite3
 import sys
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,22 +55,26 @@ def targets(which: str) -> list[dict]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--set", choices=("sig", "yeastract"), required=True)
+    ap.add_argument("--workers", type=int, default=4, help="同時に送る検索の数（API キーの上限 1 秒 10 回に収まる数）")
     args = ap.parse_args()
     names = S.sgd_names()
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     rows = targets(args.set)
     todo = [r for r in rows if f"{r['source']}|{r['target']}" not in cache]
     print(f"対象 {len(rows)} 組、検索する組 {len(todo)}")
-    for i, r in enumerate(todo, 1):
+    def search(r: dict) -> tuple[str, dict]:
         a, b = r["source"], r["target"]
         if a not in names or b not in names:
-            cache[f"{a}|{b}"] = {"count": -1, "pmids": []}
-            continue
+            return f"{a}|{b}", {"count": -1, "pmids": []}
         n, ids = P.esearch(f"{S.term(names[a])} AND {S.term(names[b])} AND {S.CEREVISIAE}")
-        cache[f"{a}|{b}"] = {"count": n, "pmids": ids}
-        if i % 500 == 0:
-            CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
-            print(f"  {i} / {len(todo)}", flush=True)
+        return f"{a}|{b}", {"count": n, "pmids": ids}
+
+    with ThreadPoolExecutor(args.workers) as pool:
+        for i, (key, hit) in enumerate(pool.map(search, todo), 1):
+            cache[key] = hit
+            if i % 500 == 0:
+                CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+                print(f"  {i} / {len(todo)}", flush=True)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
     for r in rows:
         c = cache.get(f"{r['source']}|{r['target']}", {})
