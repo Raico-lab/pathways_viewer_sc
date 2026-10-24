@@ -1,0 +1,62 @@
+source	target	type	effect	count	pmids	evidence
+RAD6	UBI4	ubiquitination	none	169	20453836;38246123;28813668;20010813;18562693;1311695;14732404;19164530;1559696;9032276;10421424;18316726;36912886;16809783;3306404;10642555;2154679;37872231;20096653;16142820	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 36912886; 実験の規模: 個別実験あり; 注記: Rad6's ubiquitination activity is stimulated by Bre1; 信号の流れではない（E2 とユビキチン（鎖の材料））。要旨: Bre1 の N 末端ドメインが Rad6 と結合し Rad6 の酵素活性を高め、H2B のモノユビキチン化を助ける（36912886）。UBI4 はユビキチンそのもので、Ubi4 の働きを変える関係ではない（PMID: 36912886）
+YDJ1	SSA1	enzymatic	none	56	39795068;23217712;16221677;11320326;23530260;30582872;28665048;36350833;29653997;32299842;31125567;16737444;39652584;17441508;29463764;35883419;32205407;25913688;40775600;18706386	BioGRID 5.0.261 Biochemical Activity (No Modification); PMID: 8144572, 9843586, 18706386; 実験の規模: 個別実験あり; 注記: Ydj1p stimulates Ssa1p ATPase activity in vitro.
+HOS3	HHF1	deacetylation	none	44	14711989;24807621;24385627;30660775;10535926;17908798;18007591;20385597;11095743;27516616;19372273;36007612;21467995;8858151;15506920;8962081;31537788;28357333;31574302;15469825	BioGRID 5.0.261 Biochemical Activity (Deacetylation); PMID: 35623387; 実験の規模: 個別実験あり; 注記: dimer
+KSS1	STE12	phosphorylation	none	33	7991592;12744460;16782869;9744865;9660964;9860980;19218425;1946350;14734536;14668360;36890107;10880465;10891512;24832137;39475321;8918885;17310144;16518547;23416049;24236068	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 11525741; 実験の規模: 個別実験あり
+CDH1	PDS1	ubiquitination	inhibit	25	14634663;26252546;25025567;15797380;16275330;42360689;24930963;9334304;11179223;15649358;20164229;14724179;11719221;11566880;11553328;10647015;35141499;27418100;12861013;29883473	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 18498748, 16364911, 23372810, 22072716, 23707760 ほか 7 報; 実験の規模: 個別実験あり; 注記: CDH1 and the APC complex ubiquitinate PDS1 in vitro / in the presence of ubiquitin-conjugating enzyme (E2) Ubc4p and APC complex / Cdh1 brokers the ubiquitination 
+RPN11	UBI4	deubiquitination	none	20	26301997;23770819;12477409;12183637;24463465;25389291;25631053;31487956;28844860;17018280;22927375;26744777;12353037;16149916;40411784;26130806;35155172;27092291;10809753;10913188	BioGRID 5.0.261 Biochemical Activity (Deubiquitination); PMID: 24463465, 25389291, 28844860, 26929360, 31381834; 実験の規模: 個別実験あり; 注記: Rpn11 (in heterdimer with Rpn8) displayed isopeptidase activity toward diubiquitin / Figure 1|RPN11 processed (removed ubiquitin) from K48 and K63-linked ubiquitin chai
+SIR4	HHF2	deacetylation	none	17	30455303;10586882;27516616;19782027;19217406;8221892;19875981;27835568;9055071;18794362;2201024;18158899;12796514;15280228;8436267;1913809;15907466	BioGRID 5.0.261 Biochemical Activity (Deacetylation); PMID: 22654676; 実験の規模: 個別実験あり; 注記: histone 4 is deacetylated in vitro by the SIR complex
+ATG1	ATG18	phosphorylation	none	14	32038502;41806572;24905091;41055993;32203894;41966270;37758522;12958363;14723849;41563375;24440502;36803233;20543572;23549786	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894, 34798055; 実験の規模: 個別実験あり; 注記: 32P incorporation on protein chip
+PPH3	RAD53	dephosphorylation	none	12	25533186;18628397;31644792;26362319;30622624;21890819;17517611;18075314;18441009;21135129;19884341;22782902	BioGRID 5.0.261 Biochemical Activity (Dephosphorylation); PMID: 17517611, 22333918; 実験の規模: 個別実験あり
+HOG1	STE50	phosphorylation	none	11	16778768;25898136;20932477;17875425;28062576;19218425;22242015;36135679;26787842;19234305;18854322	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 18854322; 実験の規模: 個別実験あり; BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S155・S196・S202・S248・T244・T341; PMID: 18854322, 20932477
+RAD53	RAD55	phosphorylation	none	10	2245471;2693956;16793401;3554318;27001511;80746;21085632;20061370;12556502;2652919	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16966380, 20061370; 実験の規模: 個別実験あり; 注記: Figure 2; BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S14・S2・S8; PMID: 16966380
+SNF1	GLN3	phosphorylation	none	9	11809814;30335186;17439949;15911613;32793580;16487345;32505207;9045801;22525679	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 11809814; 実験の規模: 個別実験あり
+KSS1	DIG2	phosphorylation	none	8	18682702;16782869;9094309;19218425;9860980;14734536;14668360;8918885	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 11525741; 実験の規模: 個別実験あり
+SLX8	NFI1	sumoylation	none	8	18499666;30479332;28550017;34818558;23935535;27056668;21869594;24485833	BioGRID 5.0.261 Biochemical Activity (Sumoylation); PMID: 18499666; 実験の規模: 個別実験あり; 注記: The slx5-slx8 heterodimer ubiquitinates sumoylated Siz2 in vitro in the presence of the E2: Ubc5
+UBP12	UBI4	deubiquitination	none	7	39964481;29309037;22072716;28966167;23317502;31665643;15519996	BioGRID 5.0.261 Biochemical Activity (Deubiquitination); PMID: 29309037; 実験の規模: 個別実験あり; 注記: #LPPI|Ubp12 hydrolyzes a variety of ub chain linkages in vitro; 信号の流れではない（ユビキチン鎖の切断。UBI4 はユビキチンそのもの）。要旨: Ubp12 と Ubp2 はミトコンドリア融合に逆の作用をもち、Fzo1 の上の別々のユビキチン鎖を切る（29309037）。BioGRID の記録は試験管内のいろいろな鎖の切断（PMID: 2930903
+PAB1	POP2	enzymatic	none	6	33764672;15044470;29932902;17766253;23563484;18056425	BioGRID 5.0.261 Biochemical Activity (No Modification); PMID: 17766253; 実験の規模: 個別実験あり
+RPD3	IME1	transcription	inhibit	6	17158929;33941619;12722950;10359799;8455605;17400752	SGD GO 注釈: negative regulation of transcription by RNA polymerase II（GO:0000122、IMP、PMID: 24358376）
+SIZ1	RAD52	sumoylation	none	5	27505077;28637749;19918932;21362066;24043837	BioGRID 5.0.261 Biochemical Activity (Sumoylation); PMID: 17848550; 実験の規模: 個別実験あり; 注記: Requires Slx8p as a cofactor.
+WSS1	SMT3	desumoylation	none	5	25496645;26349035;18336552;28550017;11606525	BioGRID 5.0.261 Biochemical Activity (Desumoylation); PMID: 20516210; 実験の規模: 個別実験あり; 注記: Ulp1 and Ulp2 proteolyze poly-Sumo chains; 信号の流れではない（ポリ SUMO 鎖の切断と伸長。SMT3 は SUMO そのもの）。要旨: Wss1 は SUMO に結合し、試験管内でポリ SUMO 鎖を切るイソペプチダーゼ活性をもつ（20516210）。DNA 損傷で Wss1/Cdc48/Doa1 が SUMO 化された標的に集まり、SUMO 鎖を伸ばす（26349035）
+RAD53	HHF1	phosphorylation	none	5	22323608;21467995;33933452;25786853;39356727	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S61・S65; PMID: 17563356
+UBC9	RAD18	sumoylation	none	4	19092928;24224485;12226657;16095633	BioGRID 5.0.261 Biochemical Activity (Sumoylation); PMID: 23034805; 実験の規模: 個別実験あり
+SSN3	SRB4	phosphorylation	none	4	16630887;11555651;29990553;18310102	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 33933450; 実験の規模: 個別実験あり; 注記: CKM phosphorylation in vitro
+GYP1	YPT7	enzymatic	inhibit	3	32213587;10091609;22999853	BioGRID 5.0.261 Biochemical Activity (No Modification); PMID: 9452439; 実験の規模: 個別実験あり; 作用の向き: UniProt P32939 活性の調節（2026-10-03 取得）: YPT7 is activated by GEFs MON1-CCZ1 complex (MC1) and VAM6/VPS39, and inactivated by GAPs GYP7 and GYP1.（PMID: 11062257, 11210571, 19386605, 20797862, 22593205）
+HST3	HHF2	deacetylation	none	3	25786853;33273685;28120189	BioGRID 5.0.261 Biochemical Activity (Deacetylation); PMID: 17977840; 実験の規模: 個別実験あり; 注記: Acetylated histone H3 and H4 peptides were used in the biochemical assay.
+HST2	HHT1	deacetylation	none	3	33187982;26615018;22474337	BioGRID 5.0.261 Biochemical Activity (Deacetylation); PMID: 22474337, 35296687; 実験の規模: 個別実験あり
+NFI1	POL30	sumoylation	none	3	17077124;17234788;21869594	BioGRID 5.0.261 Biochemical Activity (Sumoylation); PMID: 23395907; 実験の規模: 個別実験あり; 注記: E2:Ubc9|In vitro SUMOylation assay of PCNA/Pol30
+HEL2	RPS7B	ubiquitination	none	3	36583309;30609991;33184379	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 30609991; 実験の規模: 個別実験あり
+CDC28	CDC19	phosphorylation	none	3	7867719;7867720;6372721	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 T407; PMID: 19779198
+MEC1	MLH1	phosphorylation	none	3	9017389;8889512;25457771	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S441; PMID: 17563356
+FUS3	CDC25	phosphorylation	none	2	10557209;12867033	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 12867033; 実験の規模: 個別実験あり
+RIM11	PAH1	phosphorylation	none	2	35780834;42637080	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894, 35780834; 実験の規模: 個別実験あり; 注記: 32P incorporation on protein chip
+DBF2	CHS2	phosphorylation	none	2	22573892;35230542	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 22573892; 実験の規模: 個別実験あり
+SIZ1	RAD1	sumoylation	none	2	21968059;16990054	BioGRID 5.0.261 Biochemical Activity (Sumoylation); PMID: 24753409; 実験の規模: 個別実験あり; 注記: in vitro assay
+SAK1	SIP2	phosphorylation	none	2	15340085;27592031	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 27524664; 実験の規模: 個別実験あり
+RAD53	DPB4	phosphorylation	none	2	11024162;21436894	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 33932350; 実験の規模: 個別実験あり
+RSP5	RIM21	ubiquitination	none	2	25002535;20028738	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 33667410; 実験の規模: 個別実験あり
+MEC1	ISW2	phosphorylation	none	2	37850655;20190278	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S1082; PMID: 20190278
+MOT2	HEL2	activation	activate	2	30609991;33184379	GO-CAM「Activation of the No-Go decay (NGD) pathway in response to ribosome collision by HEL2, leading to ubiquitination of RPS7/eS7, recruitment of CUE2 and mRNA degradation (S.cerevisiae).」: 直接正に制御（PMID: 30609991）
+NFI1	CDC3	sumoylation	none	1	17077124	BioGRID 5.0.261 Biochemical Activity (Sumoylation); PMID: 12761287; 実験の規模: 個別実験あり
+ATG1	WHI5	phosphorylation	none	1	40365021	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894, 40365021; 実験の規模: 個別実験あり; 注記: 32P incorporation on protein chip
+UBP2	ECM21	deubiquitination	none	1	17028178	BioGRID 5.0.261 Biochemical Activity (Deubiquitination); PMID: 17028178; 実験の規模: 個別実験あり
+PRK1	LAS17	phosphorylation	none	1	22825870	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 20159853; 実験の規模: 個別実験あり
+LYS20	HHF2	acetylation	none	1	17194708	BioGRID 5.0.261 Biochemical Activity (Acetylation); PMID: 20810648; 実験の規模: 個別実験あり
+STE20	BUD6	phosphorylation	none	1	10866679	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 20020052; 実験の規模: 個別実験あり
+SAK1	PSO2	phosphorylation	none	1	24362320	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 24362320; 実験の規模: 個別実験あり
+RPN11	RUB1	deubiquitination	none	1	31487956	BioGRID 5.0.261 Biochemical Activity (Deubiquitination); PMID: 23105008; 実験の規模: 個別実験あり; 注記: Purified yeast proteasome complex can cleave Rub1-Ub heterodimers; 信号の流れではない（Rub1-ユビキチンの鎖を切る反応で、修飾分子そのものの加工）。要旨: K48 結合の Rub1-ユビキチンのヘテロ二量体は COP9 シグナロソームや 26S プロテアソームで切断される（23105008）（PMID: 23105008）
+CDH1	SGO1	ubiquitination	none	1	15797380	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 25236599; 実験の規模: 個別実験あり; 注記: APC/C|Figure 1
+CDC28	RTT106	phosphorylation	none	1	22156209	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 25602519; 実験の規模: 個別実験あり
+HMT1	RPA43	methylation	none	1	26572822	BioGRID 5.0.261 Biochemical Activity (Methylation); PMID: 26572822; 実験の規模: 個別実験あり
+NFI1	DNA2	sumoylation	none	1	26083678	BioGRID 5.0.261 Biochemical Activity (Sumoylation); PMID: 31098407; 実験の規模: 個別実験あり
+CBK1	FIR1	phosphorylation	none	1	30455324	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 30455324; 実験の規模: 個別実験あり
+RSP5	PAL2	ubiquitination	none	1	33667410	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 37561636; 実験の規模: 個別実験あり; 注記: E2:Ubc1
+UPC2	PRR2	transcription	activate	1	26448198	SGD GO 注釈: positive regulation of transcription by RNA polymerase II（GO:0045944、IGI、PMID: 26448198）; SGD GO 注釈: positive regulation of transcription by RNA polymerase II（GO:0045944、IMP、PMID: 26448198）
+CDC28	BCK1	phosphorylation	none	1	8598209	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S411・S747・S816; PMID: 19779198
+MEC1	DPB4	phosphorylation	none	1	21436894	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S183; PMID: 17563356, 20190278
+TEL1	ISW2	phosphorylation	none	1	20190278	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S1082; PMID: 20190278
+CDC28	MSA2	phosphorylation	none	1	18948746	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S147・S157; PMID: 19779198
+CDC28	RIF1	phosphorylation	none	1	37140180	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S45; PMID: 19779198
+CDC28	SPC105	phosphorylation	none	1	22561345	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 T356; PMID: 19779198
+MEC1	SUM1	phosphorylation	none	1	11101521	BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S712; PMID: 17563356, 20190278
+SLH1	RQC2	activation	activate	1	28223409	GO-CAM「Activity of the RQC complex via ubiquitination and degradation of incompletely synthesized nascent proteins (by RQC2 and RKR1/LTN1) following ribosome dissociation (S.cerevisiae)」: 直接正に制御（PMID: 30893611）
