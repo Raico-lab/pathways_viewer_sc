@@ -2084,3 +2084,72 @@ YAP1,ZPR1,2026-10-25,23512334,23512334 は KNU5377 株で Yap1 や Zpr1 など�
 YAP6,FLO11,2026-10-25,20118212,20118212 は Tec1 による FLO11 の制御と、Tec1 の標的の一群に Yap6 などの結合が多いとするだけ。Yap6 による FLO11 の制御の記述はない。検索 Yap6 AND FLO11 もこの 1 件
 YRR1,ALF1,2026-10-25,10923024,10923024 は機能解析の論文で、要旨に YRR1・ALF1 とも出てこない
 YRR1,PMA1,2026-10-25,37178307,37178307 は適応進化株の全ゲノム解析で、YRR1 のモチーフと発現の変わった遺伝子の関連を述べるだけ。Yrr1 による PMA1 の制御ではない
+HSF1,MSN2,2026-10-26,26391581;25511255;41390490;23512334;18793336;24140345;18811975;15947197;18359875;15545649;16713599;38366111,再確認: 要旨に複合体名（Msn2/4・Cyc8-Tup1・HAP complex など）で書かれた組の関係もない。前回: 種間比較（分裂酵母 prr1→hsr1）: 出芽酵母の論文で Hsf1 と Msn2 は並べて扱われるだけで、Hsf1 が MSN2 の転写を制御するとは書かれていない。15545649 は小型熱ショック遺伝子の発現で Msn2/4 と独立に Hsf1 が働くと報告。検索: Hsf1 AND (MSN2 OR MSN4) AND (promoter OR heat shock element OR expression OR induction) AND cerevisiae
+RHB1,TOR1,2026-10-26,29152581;28566496,再確認: 検索 Rhb1 AND (TORC1 OR TOR OR Tor1) AND cerevisiae は Candida albicans の論文だけ。前回: 種間比較（分裂酵母 rhb1→tor2）: 検索: Rhb1 AND (Tor1 OR TOR OR TORC1)。28566496・29152581 は Candida albicans の Rhb1 の論文で、出芽酵母の Rhb1 と Tor1 の関係は書かれていない
+SUM1,DIT1,2026-10-26,29066473;12612074,再確認: Sum1-Rfm1-Hst1 による中期胞子形成遺伝子の抑制の論文も DIT1 を名指ししない。検索: (Sum1 OR Hst1 OR Rfm1) AND (DIT1 OR mid-sporulation)。前回: 以前の調査: Sum1 は中期胞子形成遺伝子（MSE を持つもの）を体細胞分裂中に抑える抑制因子と要旨にあるが、DIT1 を名指しした論文は見つからない（DIT1 の要旨は Ssn6-Tup1・Rim101 による NRE を介した抑制）。抑制の可能性が高いが DIT1 について書いた一文がないため決めない
+TOR1,CDC33,2026-10-26,37700444,再確認: 検索 (TORC1 OR TOR) AND (Cdc33 OR eIF4E) AND phosphorylation で、TORC1 がリン酸化するのは eIF4E 結合タンパク質 Caf20 で Cdc33 ではない（37700444）。前回: 以前の調査: この論文（Rho1 と TORC1）の要旨・本文に Cdc33（eIF4E）のリン酸化の記述が見つからない
+WHI2,PSR1,2026-10-26,12090248;40103213,再確認: 要旨に複合体名（Msn2/4・Cyc8-Tup1・HAP complex など）で書かれた組の関係もない。前回: 以前の調査: Whi2 と Psr1 は two-hybrid・共沈で結合し、Whi2 が Psr1 を TORC1 へ連れてくるモデルだが、Whi2 が Psr1 の活性を上げる・下げるとは書かれていない
+TOR1,ATG29,2026-10-26,31553916;41035828;25139988,再確認: 要旨は Atg29 を TORC1 と Atg1 の共通の下流標的と書く（複合体名 TORC1）が、照合で 31553916 が酵母の論文と判定されず使えない。作用の向きも書かれない。検索: Atg29 AND (TORC1 OR TOR OR rapamycin)。前回: 以前の調査: Atg29 は TORC1 と Atg1 の共通の標的とされるが、TORC1 によるリン酸化の作用（向き）が要旨に書かれていない。本文は PMC になし
+RAD53,PLM2,2026-10-26,17563356;20190278;22333912,再確認: 要旨に複合体名（Msn2/4・Cyc8-Tup1・HAP complex など）で書かれた組の関係もない。前回: 以前の調査: 網羅的な論文だけ（個別の論文が見つからない）（17563356・20190278 は網羅的なリン酸化プロテオミクスで、部位だけ）。22333912 は Rad53-MBF による PLM2 と対の TOS4 の発現誘導の話で、Rad53 による Plm2 タンパク質のリン酸化の働きは書かれていない
+MSN4,FPR1,2026-10-26,,"再確認: 検索 (Msn2 OR Msn4 OR Msn2p OR Msn4p OR ""Msn2/4"" OR ""Msn2/Msn4"" OR ""Msn2p/Msn4p"" OR STRE) AND FPR1 の結果にも、Msn2/4 が FPR1 の発現を制御するという記述はない。前回: 以前の調査: Msn2/4 と複数の標的をまとめた検索（発現・転写）でこの組を扱う論文は見つからない。網羅的データ（YEASTRACT+）にしかない組として飛ばした"
+MSN4,RIM15,2026-10-26,24140345;33678121;15661010,"再確認: 検索 (Msn2 OR Msn4 OR Msn2p OR Msn4p OR ""Msn2/4"" OR ""Msn2/Msn4"" OR ""Msn2p/Msn4p"" OR STRE) AND RIM15 の結果にも、Msn2/4 が RIM15 の発現を制御するという記述はない。Rim15 が Msn2/4 をリン酸化して活性化する逆向きの関係（24140345）。前回: 以前の調査: Msn2/4 と複数の標的をまとめた検索（発現・転写）でこの組を扱う論文は見つからない。網羅的データ（YEASTRACT+）にしかない組として飛ばした"
+SWI4,GAT1,2026-10-26,,再確認: 検索 (SBF OR Swi4 OR Swi4-Swi6 OR Swi4/Swi6 OR SCB) AND GAT1 は 0 件。前回: 以前の調査: Swi4（SBF）とこの標的の両方を扱う個別の実験の論文なし（ヒットは SIT4 が SWI4 の発現に要るという逆向きの論文など）。網羅的なデータだけ
+SWI4,PHO81,2026-10-26,,再確認: 検索 (SBF OR Swi4 OR Swi4-Swi6 OR Swi4/Swi6 OR SCB) AND PHO81 は 0 件。前回: 以前の調査: Swi4（SBF）とこの標的の両方を扱う個別の実験の論文なし（ヒットは SIT4 が SWI4 の発現に要るという逆向きの論文など）。網羅的なデータだけ
+LST8,MKS1,2026-10-26,11882290;15326168,再確認: Mks1 のリン酸化が TOR に応答するとあるが、書き方は TOR・Tor signaling で TORC1 の別名に当たらず、Lst8 の名指しもない。検索: (TORC1 OR Lst8) AND Mks1。前回: 以前の調査: Lst8 は RTG 経路の抑制因子として Rtg2 と Rtg1/3 の間で働くとあるのみで、Mks1 への直接の作用は書かれていない
+CLB2,MBP1,2026-10-26,10611226;8649372;7791768,複合体名での再確認: 8649372 は Clb2/Cdc28 が MBF の転写活性の抑制に要らず、Mbp1 は Clb2/Cdc28 と結合しないとする（否定）
+HOG1,GLO2,2026-10-26,21310260,複合体名での再確認: Hog1 と Msn2/Msn4 による発現の制御は GLO1 についてだけ書かれ、GLO2 にはない
+MSN2,RPL15B,2026-10-26,41813847;42239353;24598258;11102521,複合体名での再確認: RP 遺伝子全体についての記述のみで RPL15B の個別の記述はない（以前の調査のとおり）。検索 Msn2/4 AND RPL15B は 0 件
+VMA2,GTR1,2026-10-26,25002144;29570051;33064727;37792530,複合体名での再確認: 要旨は V-ATPase と書くが、V-ATPase は data/complex_groups.csv にない。V-ATPase と Gtr1・TORC1 の関係は論文で食い違う（以前の調査のとおり）
+MSN2,ATG1,2026-10-26,29198169;34099851,複合体名での再確認: Msn2/Msn4 は ATG8・ATG39 の発現を上げるとし、ATG1 は出てこない。検索 Msn2/4 AND ATG1 は 0 件
+MSN2,GTR1,2026-10-26,,複合体名での再確認: 検索 (Msn2 OR Msn4 OR Msn2p OR Msn4p OR Msn2/4) AND GTR1 AND (expression OR transcription OR promoter OR induction OR STRE) は 0 件
+MSN2,NPR2,2026-10-26,,複合体名での再確認: 検索 (Msn2 OR Msn4 OR Msn2/4 など) AND NPR2 AND (expression OR transcription OR promoter など) は 0 件
+MSN2,SLM4,2026-10-26,,複合体名での再確認: 検索 (Msn2 OR Msn4 OR Msn2/4 など) AND (SLM4 OR EGO3) AND (expression OR transcription など) は 0 件
+MSN2,TPK2,2026-10-26,24530423,複合体名での再確認: TPK2 のプロモーターは TPK1 と違いストレスで活性化されないとし、Msn2/4 による TPK2 の制御はない
+MSN4,SAP185,2026-10-26,,複合体名での再確認: 検索 (Msn2 OR Msn4 OR Msn2/4 など) AND SAP185 AND (expression OR transcription など) は 0 件
+SWI4,GTR1,2026-10-26,,複合体名での再確認: 検索 (SBF OR Swi4 OR Swi4/Swi6) AND (Gtr1 OR Slm4 OR Ego3 OR EGO complex) は 0 件
+SWI4,SLM4,2026-10-26,,複合体名での再確認: 検索 (SBF OR Swi4 OR Swi4/Swi6) AND (Gtr1 OR Slm4 OR Ego3 OR EGO complex) は 0 件
+SLT2,BLM10,2026-10-26,27462806;38949052,複合体名での再確認: TORC1 の阻害の下流で Mpk1 が RAC と プロテアソームのサブユニットの供給を増やすとするが、Blm10 への作用はない
+RFA1,CHL1,2026-10-26,34542280;35017203,複合体名で再確認: 35017203 は chl1 欠失で dNTP が増え RPA に覆われた ssDNA の形成が損なわれるとする（CHL1 から RPA への間接の関係で、一覧と逆向き）。RPA が CHL1 を制御するとは書かない
+MSN2,RPL41A,2026-10-26,41813847;42239353;24598258;11102521,複合体名で再確認: 検索 Msn2/4 AND (RPL41A OR RPL41) は 0 件。以前の調査のとおり、RP 遺伝子全体の記述をこの遺伝子に当てはめられない
+TOR1,WHI3,2026-10-26,33566094,複合体名で再確認: 33566094 の要旨は TORC1 の相互作用の網羅的解析と Scd6 の直接のリン酸化だけで、Whi3 は出てこない
+NPR2,MEP2,2026-10-26,24476960,複合体名で再確認: 要旨は Npr1 と上流の TORC1 制御因子 Npr2 が Mep2 の活性を制御するとするが、Npr2 は Npr1 を介した間接の作用で向きの明言がない。該当する複合体名の記述もない
+RSC1,KOG1,2026-10-26,26212438,複合体名で再確認: rsc1Δ で Rho1-Kog1 の結合が損なわれ、TORC1 の不活性化が Rsc1 によると possibly とするだけ
+HOG1,HXT1,2026-10-26,15014083,複合体名で再確認: 要旨は HOG 経路が Sko1-Tup1-Ssn6 を介して HXT1 の発現に要るとするが、HOG 経路は複合体の label になく、Hog1 を名指ししない
+MSN2,HKR1,2026-10-26,,複合体名で再確認: 検索 (Msn2 OR Msn4 OR Msn2/4 など) AND HKR1 は 0 件
+MSN2,NPR3,2026-10-26,,複合体名で再確認: 検索 (Msn2 OR Msn4 OR Msn2/4 など) AND NPR3 は 0 件
+MSN2,RIM15,2026-10-26,24140345;18225956,複合体名で再確認: Rim15 が Msn2/4 を活性化・リン酸化するという逆向きの記述だけ（RIM15→MSN2 は DB に既にある）。検索 Msn2/4 AND RIM15 の 28 件の題名に Msn2/4 が RIM15 を制御するものなし
+MSN2,SSK1,2026-10-26,15060153,複合体名で再確認: 検索 Msn2/4 AND SSK1 は 15060153 の 1 件で、ssk1・msn4 欠失がともにクエン酸に感受性とする並列の記述のみ
+MSN2,YAK1,2026-10-26,18793336;9649426,複合体名で再確認: Yak1 が Msn2 をリン酸化して活性化するという逆向きの記述だけ（YAK1→MSN2 は DB に既にある）
+MSN4,IML1,2026-10-26,,複合体名で再確認: 検索 (Msn2 OR Msn4 OR Msn2/4 など) AND IML1 は 0 件
+MSN4,SEA4,2026-10-26,,複合体名で再確認: 検索 (Msn2 OR Msn4 OR Msn2/4 など) AND SEA4 は 0 件
+SWI4,SSK22,2026-10-26,1334024;7705654,複合体名で再確認: 検索 (SBF OR Swi4 OR Swi4/Swi6) AND SSK22 は 0 件
+TOR1,ECM29,2026-10-26,27462806;38949052,複合体名で再確認: TORC1 の阻害で Mpk1 を介して RAC と proteasome の構成要素が増えるとするが、Ecm29 は要旨に出てこない
+ATG1,SLT2,2026-10-26,34965436;31201849;35205847;37042757,再確認: TORC1 の名でも検索。Atg1 と Slt2 は TORC1 の下流のキナーゼとして並ぶ、または Slt2 が TORC1 を抑えるとするだけで、Atg1 が Slt2 に作用する記述はない
+MSN2,RPL43A,2026-10-26,41813847;42239353;24598258;11102521,再確認: 前回の理由（Dataset EV4 でこの遺伝子は塩で抑えられない）は複合体名の問題ではない
+TPK1,TOD6,2026-10-26,19901341;35310337;21730963,再確認: PKA の名で書かれる（19901341）が、Tod6 は TORC1 の経路の後の抑制、Dot6 は PKA の経路の後の抑制を担うとされ、PKA が Tod6 に作用するとの個別の記述はない（TPK1→DOT6・TOR1→TOD6 は DB にある）。35310337 も TORC1 の経路による
+MSN2,FPR1,2026-10-26,,再確認: 複合体名（Msn2/4・Msn2/Msn4・Msn2p/Msn4p）を含めて「(Msn2 OR Msn4 OR Msn2/4 …)[tiab] AND 標的[tiab]」で検索した（0 件）
+MSN2,ORM1,2026-10-26,,再確認: 複合体名（Msn2/4・Msn2/Msn4・Msn2p/Msn4p）を含めて「(Msn2 OR Msn4 OR Msn2/4 …)[tiab] AND 標的[tiab]」で検索した（0 件）
+MSN2,SAP155,2026-10-26,,再確認: 複合体名（Msn2/4・Msn2/Msn4・Msn2p/Msn4p）を含めて「(Msn2 OR Msn4 OR Msn2/4 …)[tiab] AND 標的[tiab]」で検索した（0 件）
+MSN2,SSK22,2026-10-26,,再確認: 複合体名（Msn2/4・Msn2/Msn4・Msn2p/Msn4p）を含めて「(Msn2 OR Msn4 OR Msn2/4 …)[tiab] AND 標的[tiab]」で検索した（0 件）
+MSN4,LST8,2026-10-26,,再確認: 複合体名（Msn2/4・Msn2/Msn4・Msn2p/Msn4p）を含めて「(Msn2 OR Msn4 OR Msn2/4 …)[tiab] AND 標的[tiab]」で検索した（0 件）
+MSN4,SLM4,2026-10-26,,再確認: 複合体名（Msn2/4・Msn2/Msn4・Msn2p/Msn4p）を含めて「(Msn2 OR Msn4 OR Msn2/4 …)[tiab] AND 標的[tiab]」で検索した（0 件）
+SWI4,HXK2,2026-10-26,1334024;7705654;25112483,再確認: (SBF OR Swi4 OR Swi4/6) AND (HXK2 OR TOS3) で検索（0 件）
+SWI4,TOS3,2026-10-26,1334024;7705654;25112483,再確認: (SBF OR Swi4 OR Swi4/6) AND (HXK2 OR TOS3) で検索（0 件）
+MSN4,RPL15B,2026-10-26,41813847;42239353;24598258;11102521,複合体名で読み直し: RP 遺伝子全体の Msn2/4 依存の抑制（41813847）はこの遺伝子に当てはまらない（Dataset EV4 で塩により抑えられていない）。個別の論文なし
+KNR4,SLT2,2026-10-26,12823808,複合体名で読み直し: 12823808 は Knr4 が Slt2 と結合し、欠損で Rlm1 への信号は下がり SBF は上がるとする。Slt2 への作用の向きが決まらない（複合体名の問題ではない）
+MSN2,LST8,2026-10-26,,複合体名で検索: (Msn2 OR Msn4 OR Msn2/4 OR Msn2/Msn4 OR Msn2p/Msn4p OR Msn2/4p) AND LST8[tiab]（0 件）
+MSN2,ORM2,2026-10-26,,複合体名で検索: (Msn2 OR Msn4 OR Msn2/4 OR Msn2/Msn4 OR Msn2p/Msn4p OR Msn2/4p) AND ORM2[tiab]（0 件）
+MSN2,SAP4,2026-10-26,,複合体名で検索: (Msn2 OR Msn4 OR Msn2/4 OR Msn2/Msn4 OR Msn2p/Msn4p OR Msn2/4p) AND SAP4[tiab]（0 件）
+MSN2,STE20,2026-10-26,,複合体名で検索: (Msn2 OR Msn4 OR Msn2/4 OR Msn2/Msn4 OR Msn2p/Msn4p OR Msn2/4p) AND STE20[tiab]（0 件）
+MSN4,ATG13,2026-10-26,29198169;34099851,複合体名で読み直し: Msn2/4 は ATG8（29198169）・ATG39（34099851）の発現を上げるとし、ATG13 は出てこない
+MSN4,STE20,2026-10-26,,複合体名で検索: (Msn2 OR Msn4 OR Msn2/4 …) AND STE20[tiab]（0 件）
+SWI4,MSB2,2026-10-26,1334024;7705654;25112483,複合体名で検索: (Swi4 OR SBF OR Swi4-Swi6 OR Swi4/Swi6) AND MSB2[tiab] AND (cerevisiae OR yeast)（0 件）
+SWI4,URE2,2026-10-26,1334024;7705654;25112483,複合体名で検索: (Swi4 OR SBF OR Swi4-Swi6 OR Swi4/Swi6) AND URE2[tiab] AND (cerevisiae OR yeast)（0 件）
+YPK1,ROG3,2026-10-26,40945725,複合体名で読み直し: 40945725 は TORC1 の阻害が TORC2・Ypk1・Rod1・Rog3 を通して Ste2 の取り込みを起こすとするが、Ypk1 が Rog3 に何をするかは要旨にない
+TOR1,MKS1,2026-10-26,34445723;11882290;15326168,"複合体名で検索: (Mks1 OR Lys80) AND (TORC1 OR ""TOR complex 1"")（3 件）。34445723 は TORC1 が Sit4・Mks1・Sfp1 に依存して DGA1 の発現を制御するとするだけ。11882290・15326168 は「TOR」とだけ書き（TORC1 とも Tor1 とも書かない）、38269097 は分裂酵母"
+MBP1,RNR1,2026-10-26,23593391;12455700;9202020,"複合体名でも再確認: Mbp1 の RNR1 プロモーターへの結合（23593391）のみで、MBF・Mbp1 が RNR1 の発現を上げるか下げるかを組で書いた要旨はない。検索: (MBF OR Mbp1 OR ""Mbp1-Swi6"") AND RNR1"
+NPR1,PIB2,2026-10-26,31622882,複合体名でも再確認: Npr1 が窒素源に依存した Pib2 のリン酸化を担い、Pib2 を介して TORC1 を抑えるとする（作用の上下は書かれない）。行を作ったが照合で「酵母の論文」が no（MeSH なし）のため使わない
+MSN4,NPR1,2026-10-26,,複合体名でも再確認: 検索 (Msn2 OR Msn4 OR Msn2p OR Msn4p) AND NPR1 AND (cerevisiae OR yeast) AND (expression OR transcription OR promoter OR induction) の結果の題名と、前回までに読んだ要旨に、Msn2/4 が NPR1 の発現を制御すると組で書いた論文はない。前回: 以前の調査: Msn2/4 と複数の標的をまとめた検索（発現・転写）でこの組を扱う論文は見つからない。網羅的データ（YEASTRACT+）にしかない組として飛ばした
+MSN4,TIP41,2026-10-26,,複合体名でも再確認: 検索 (Msn2 OR Msn4 OR Msn2p OR Msn4p) AND TIP41 AND (cerevisiae OR yeast) AND (expression OR transcription OR promoter OR induction) の結果の題名と、前回までに読んだ要旨に、Msn2/4 が TIP41 の発現を制御すると組で書いた論文はない。前回: 以前の調査: Msn2/4 と複数の標的をまとめた検索（発現・転写）でこの組を扱う論文は見つからない。網羅的データ（YEASTRACT+）にしかない組として飛ばした
+SWI4,FKS1,2026-10-26,8890173;18268013;20641022,"複合体名でも再確認: 8890173 は SBF（Swi4p-Swi6p）が細胞壁合成の 6 遺伝子の周期的発現を担うとするが、要旨に FKS1 が出ず本文も PMC にない。18268013・20641022 は SBF による FKS2 の活性化。検索: (SBF OR Swi4 OR ""Swi4-Swi6"") AND FKS1 は 0 件"
+TOR2,MKS1,2026-10-26,15326168;11882290;14536080;34445723,複合体名でも再確認: Tor のシグナルが Mks1 のリン酸化に収束するとするが「Tor」「TOR」とだけ書き、TOR2 も TORC1 も名指ししない（TORC1 の別名に当たらない）。34445723 は TORC1 による DGA1 の制御に Mks1 が要るとするのみ。検索: (TORC1 OR TOR) AND Mks1 AND cerevisiae、Mks1 AND (rapamycin OR TORC1) AND phosphorylat*
