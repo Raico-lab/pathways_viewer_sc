@@ -7411,3 +7411,5 @@ sck2,gpa2,SCH9,GPA2,2026-10-26,,事前検索で 0 件（tools/prescreen_pairs.py
 sum3,atg1,DED1,ATG1,2026-10-26,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
 tea2,cdc2,KIP2,CDC28,2026-10-26,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
 ubp16,ssp2,UBP10,SNF1,2026-10-26,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
+cdc2,slp1,CDC28,CDC20,2026-10-21,39412391;9001228;10884416;35923846;16950791,事前検索の 3 本と slp1[tiab] AND (cdk1 OR cdc2 OR CDK)、(APC/C OR cyclosome) AND (Cdk1 OR Cdc2) AND phosphorylat*: Cdk1 による APC/C-Slp1 の活性化は要旨に書かれていない。9001228 は slp1 と cdc2 の制御因子の遺伝学的相互作用だけ、16950791 は Cdk1 による APC/C の Hcn1 のリン酸化で Slp1 は出ない。39412391 は Slp1 の分解を促すリン酸化は Pmk1 によるもので Cdk1 によらないと書く
+wee1,tip1,SWE1,BIK1,2026-10-21,12234926;16611237,事前検索の 2 本と wee1[tiab] AND (tip1 OR CLIP-170): 両要旨とも Wee1 依存の G2 遅延と Tip1 の局在を別々に書くだけで、Wee1 による Tip1 のリン酸化や制御は書かれていない

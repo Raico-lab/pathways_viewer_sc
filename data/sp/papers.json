@@ -245,6 +245,18 @@
    ]
   },
   {
+   "pmid": "29514920",
+   "cite": "Allard et al. 2018 J Cell Biol",
+   "title": "Cell size-dependent regulation of Wee1 localization by Cdr2 cortical nodes",
+   "url": "https://doi.org/10.1083/jcb.201709171",
+   "first": "Allard",
+   "year": "2018",
+   "authors": "Allard CAH, Opalko HE, Liu KW, Medoh U, Moseley JB",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "19427212",
    "cite": "Almonacid et al. 2009 Curr Biol",
    "title": "Spatial control of cytokinesis by Cdr2 kinase and Mid1/anillin nuclear export",
@@ -3700,6 +3712,18 @@
    ]
   },
   {
+   "pmid": "18303049",
+   "cite": "Dischinger et al. 2008 J Cell Sci",
+   "title": "Chemical genetic analysis of the regulatory role of Cdc2p in the S. pombe septation initiation network",
+   "url": "https://doi.org/10.1242/jcs.021584",
+   "first": "Dischinger",
+   "year": "2008",
+   "authors": "Dischinger S, Krapp A, Xie L, Paulson JR, Simanis V",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "24939935",
    "cite": "Doamekpor et al. 2014 Genes Dev",
    "title": "How an mRNA capping enzyme reads distinct RNA polymerase II and Spt5 CTD phosphorylation codes",
@@ -4267,6 +4291,18 @@
    ]
   },
   {
+   "pmid": "2004705",
+   "cite": "Feilotter et al. 1991 Genetics",
+   "title": "Genetic and molecular analysis of cdr1/nim1 in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1093/genetics/127.2.309",
+   "first": "Feilotter",
+   "year": "1991",
+   "authors": "Feilotter H, Nurse P, Young PG",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "41326690",
    "cite": "Fellas et al. 2026 EMBO J",
    "title": "Heterochromatin epimutations impose mitochondrial dysfunction to confer antifungal resistance",
@@ -4816,6 +4852,18 @@
    "first": "Furuya",
    "year": "2010",
    "authors": "Furuya K, Miyabe I, Tsutsui Y, Paderi F, Kakusho N, Masai H, Niki H, Carr AM",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "29813053",
+   "cite": "G et al. 2018 PLoS Genet",
+   "title": "Specific detection of fission yeast primary septum reveals septum and cleavage furrow ingression during early anaphase independent of mitosis completion",
+   "url": "https://doi.org/10.1371/journal.pgen.1007388",
+   "first": "G",
+   "year": "2018",
+   "authors": "G Cortés JC, Ramos M, Konomi M, Barragán I, Moreno MB, Alcaide-Gavilán M, Moreno S, Osumi M, Pérez P, Ribas JC",
    "used": [
     "literature"
    ]
@@ -12621,6 +12669,30 @@
    ]
   },
   {
+   "pmid": "10436027",
+   "cite": "Mulvihill et al. 1999 Mol Biol Cell",
+   "title": "Plo1 kinase recruitment to the spindle pole body and its role in cell division in Schizosaccharomyces pombe",
+   "url": "https://doi.org/10.1091/mbc.10.8.2771",
+   "first": "Mulvihill",
+   "year": "1999",
+   "authors": "Mulvihill DP, Petersen J, Ohkura H, Glover DM, Hagan IM",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "12186944",
+   "cite": "Mulvihill et al. 2002 J Cell Sci",
+   "title": "Cytokinetic actomyosin ring formation and septation in fission yeast are dependent on the full recruitment of the polo-like kinase Plo1 to the spindle pole body and a functional spindle assembly checkpoint",
+   "url": "https://doi.org/10.1242/jcs.00031",
+   "first": "Mulvihill",
+   "year": "2002",
+   "authors": "Mulvihill DP, Hyams JS",
+   "used": [
+    "literature"
+   ]
+  },
+  {
    "pmid": "11854407",
    "cite": "Mundt et al. 2002 Mol Biol Cell",
    "title": "Deletion mutants in COP9/signalosome subunits in fission yeast Schizosaccharomyces pombe display distinct phenotypes",
@@ -14591,6 +14663,18 @@
    "first": "Park",
    "year": "2012",
    "authors": "Park J, Freitag SI, Young PG, Hobman TC",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "8515817",
+   "cite": "Parker et al. 1993 Nature",
+   "title": "Phosphorylation and inactivation of the mitotic inhibitor Wee1 by the nim1/cdr1 kinase",
+   "url": "https://doi.org/10.1038/363736a0",
+   "first": "Parker",
+   "year": "1993",
+   "authors": "Parker LL, Walter SA, Young PG, Piwnica-Worms H",
    "used": [
     "literature"
    ]
@@ -20792,6 +20876,18 @@
    "first": "Wong",
    "year": "2019",
    "authors": "Wong IN, Neo JP, Oehler J, Schafhauser S, Osman F, Carr SB, Whitby MC",
+   "used": [
+    "literature"
+   ]
+  },
+  {
+   "pmid": "8515818",
+   "cite": "Wu et al. 1993 Nature",
+   "title": "Nim1 kinase promotes mitosis by inactivating Wee1 tyrosine kinase",
+   "url": "https://doi.org/10.1038/363738a0",
+   "first": "Wu",
+   "year": "1993",
+   "authors": "Wu L, Russell P",
    "used": [
     "literature"
    ]
