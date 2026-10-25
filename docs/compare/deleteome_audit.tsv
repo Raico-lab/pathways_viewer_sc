@@ -1,0 +1,6 @@
+group	pairs	testable	changed	changed_rate	directed_changed	direction_agree	agree_rate	fold_over_background
+文献で確認した転写制御（YEASTRACT+ にも記録）	1660	1388	361	26.0%	345	318	92.2%	18.4
+YEASTRACT+ のみ・論文を読んで見つからず	1960	1643	122	7.4%	61	47	77.0%	5.2
+YEASTRACT+ のみ・両遺伝子名の論文なし	47142	38819	1655	4.3%	986	755	76.6%	3.0
+文献で誤りと分かった組	226	147	4	2.7%	0	0		1.9
+基準: 記録のない転写因子と遺伝子の組（無作為）	20000	20000	283	1.4%	0	0		1.0

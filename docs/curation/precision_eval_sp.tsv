@@ -1,0 +1,201 @@
+no	source_protein	target_protein	interaction_type	effect	direct	condition	pmids	status	confidence	file	judge_relation（関係が論文に書かれているか: yes/no/partial）	judge_direction（向き: ok/reversed）	judge_type（種類: ok/wrong）	judge_effect（作用: ok/wrong/none が妥当）	judge_note
+1	sds3	clr6	binding	none	直接かは不明		37076472	new	high	verified_sp_pairs5.csv					
+2	plo1	rec8	phosphorylation	activate	direct		33888556	confirm	high	verified_sp_round1.csv					
+3	ssn6	tup12	binding	none	直接かは不明		15632072;17101775	confirm	high	verified_sp_pairs8.csv					
+4	dms1	spo2	localization	activate	直接かは不明		29813128	new	high	verified_sp_round5.csv					
+5	fim1	adf1	localization	inhibit	直接かは不明		11694585	new	medium	verified_sp_round3.csv					
+6	rec27	rec12	activation	activate	直接かは不明		23395004	new	medium	verified_sp_round5.csv					
+7	klp6	dis1	other	none	直接かは不明	分裂期	31427431	new	medium	verified_sp_pairs5.csv					
+8	atg14	atg38	localization	activate	直接かは不明	窒素飢餓	31941401	new	high	verified_sp_pairs1.csv					
+9	nab2	rpl3002	activation	activate	direct		24081329	new	high	verified_sp_round3.csv					
+10	cnp3	csm1	activation	activate	直接かは不明	分裂期	19758558	correct	medium	verified_sp_round2.csv					
+11	srw1	cig1	proteolysis	inhibit	直接かは不明	G1 期	10921876	confirm	high	verified_sp_round2.csv					
+12	oca3	ltc1	localization	activate	直接かは不明		40124504	confirm	high	verified_sp_round2.csv					
+13	rtt109	hht2	acetylation	activate	direct	S 期	17369611	confirm	high	verified_sp_round1.csv					
+14	ddb1	epe1	ubiquitination	inhibit	direct		21215368	confirm	high	verified_sp_round1.csv					
+15	sty1	glo2	transcription	activate	直接かは不明		16141205	new	high	verified_sp_round5.csv					
+16	sir2	hhf1	deacetylation	inhibit	direct		24013502	confirm	high	verified_sp_round2.csv					
+17	pdc2	ste13	binding	none	直接かは不明		28031482	confirm	medium	verified_sp_pairs4.csv					
+18	rhp6	htb1	ubiquitination	activate	direct		17363370	confirm	high	verified_sp_round1.csv					
+19	spn7	spn2	binding	none	direct		20123972	new	high	verified_sp_round2.csv					
+20	gfh1	mod21	binding	none	直接かは不明		17021256	new	low	verified_sp_round5.csv					
+21	pli1	top1	sumoylation	none	直接かは不明		23936535	confirm	high	verified_sp_round1.csv					
+22	gfh1	alp16	binding	none	直接かは不明		17021256	new	medium	verified_sp_round5.csv					
+23	rec8	rec11	binding	none	直接かは不明	減数分裂	12750522	confirm	high	verified_sp_pairs7.csv					
+24	pap1	SPBC36.02c	transcription	activate	直接かは不明	酸化ストレス	27664222	confirm	medium	verified_sp_round2.csv					
+25	rps001	rps21	binding	none	直接かは不明		14623272	new	medium	verified_sp_round3.csv					
+26	mis4	rec8	binding	activate	direct		42270435	new	high	verified_sp_round1.csv					
+27	isp6	cpy1	proteolysis	activate	直接かは不明		21153812	confirm	medium	verified_sp_round1.csv					
+28	pvg5	pvg3	activation	activate	直接かは不明		37002018	new	medium	verified_sp_round5.csv					
+29	pob1	for3	localization	activate	direct		19710424;21401840	new	high	verified_sp_round2.csv					
+30	cbh2	swi6	localization	activate	直接かは不明		12130537	new	medium	verified_sp_round4.csv					
+31	pph3	maf1	dephosphorylation	activate	直接かは不明		31833215	flag	medium	verified_sp_round1.csv					
+32	sty1	sro1	transcription	activate	via atf1		18410345	new	medium	verified_sp_round1.csv					
+33	epe1	hht3	demethylation	inhibit	直接かは不明		25831549	confirm	medium	verified_sp_pairs5.csv					
+34	yta4	dnm1	inhibition	inhibit	direct		37590302	confirm	high	verified_sp_round2.csv					
+35	skb5	shk1	activation	activate	direct		10593886	confirm	high	verified_sp_round2.csv					
+36	tti2	tra1	activation	activate	direct		31748520;42275414	correct	high	verified_sp_recheck1.csv					
+37	sce3	cdc14	transcription	activate	直接かは不明		9254700	new	medium	verified_sp_round4.csv					
+38	pck2	pmk1	activation	activate	直接かは不明	細胞壁ストレス	25416816	new	high	verified_sp_round1.csv					
+39	mam4	ras1	methylation	activate	direct		28729673	new	high	verified_sp_round1.csv					
+40	sty1	mae2	transcription	activate	直接かは不明		11453251	new	medium	verified_sp_round5.csv					
+41	raf2	hht1	methylation	activate	直接かは不明		16024659;22319459	new	high	verified_sp_round2.csv					
+42	aps1	tgp1	transcription	inhibit	直接かは不明		38940614	new	medium	verified_sp_round5.csv					
+43	dis1	klp9	localization	activate	直接かは不明	分裂期	34080538	new	medium	verified_sp_round2.csv					
+44	sti1	hsp90	binding	none	direct		23664927	flag	medium	verified_sp_round1.csv					
+45	ppr6	atp9	activation	activate	直接かは不明		21727087	confirm	medium	verified_sp_pairs4.csv					
+46	wis1	sty1	phosphorylation	activate	直接かは不明		12383265	confirm	high	verified_sp_round1.csv					
+47	cid12	rdp1	binding	none	直接かは不明		15607976	new	high	verified_sp_round5.csv					
+48	rga4	cdc42	inhibition	inhibit	direct		30279276	confirm	high	verified_sp_round1.csv					
+49	atf1	apc5	activation	activate	直接かは不明		19584054	new	medium	verified_sp_round6.csv					
+50	fep1	php4	transcription	inhibit	直接かは不明		16963626	confirm	high	verified_sp_round1.csv					
+51	par1	cdc11	dephosphorylation	inhibit	直接かは不明	分裂期の終わり	12546793	new	medium	verified_sp_round1.csv					
+52	drp1	rad50	binding	none	direct		32956753	new	high	verified_sp_round5.csv					
+53	bqt2	rap1	binding	activate	direct	接合	16615890	confirm	high	verified_sp_round1.csv					
+54	rad3	brc1	localization	activate	via hta1	S 期	20661445	new	high	verified_sp_pairs4.csv					
+55	pkl1	wdr8	localization	activate	直接かは不明	分裂期	25987607	new	high	verified_sp_round4.csv					
+56	pck2	ags1	localization	activate	直接かは不明		10087262;11102532	new	high	verified_sp_round2.csv					
+57	rho5	pck1	binding	none	直接かは不明		25651781	new	medium	verified_sp_pairs5.csv					
+58	dsk2	tip1	proteolysis	activate	直接かは不明		19808886	new	high	verified_sp_round2.csv					
+59	hht1	chp2	binding	activate	direct		20299449	confirm	high	verified_sp_round1.csv					
+60	erd1	bip1	localization	activate	直接かは不明		33536395	new	medium	verified_sp_round5.csv					
+61	atg16	atg5	binding	none	直接かは不明		23950735	new	high	verified_sp_pairs1.csv					
+62	mei4	mde1	transcription	activate	直接かは不明	胞子形成	10747048	new	high	verified_sp_round5.csv					
+63	kin1	tea4	phosphorylation	none	direct		29249658	confirm	high	verified_sp_round1.csv					
+64	sty1	pmk1	inhibition	inhibit	via atf1	浸透圧ストレス	16291757	new	medium	verified_sp_pairs5.csv					
+65	dis3	spf30	localization	activate	直接かは不明		20028739	new	high	verified_sp_round5.csv					
+66	pck1	pmk1	activation	activate	直接かは不明	細胞壁ストレス	24498240	confirm	high	verified_sp_pairs7.csv					
+67	hsf1	hsp16	transcription	activate	直接かは不明	熱ショック	11452028;17341318	confirm	high	verified_sp_round2.csv					
+68	lkh1	csx1	phosphorylation	activate	直接かは不明	酸化ストレス	17612531	confirm	medium	verified_sp_round1.csv					
+69	pof3	mcl1	binding	none	直接かは不明		16997270	new	medium	verified_sp_pairs4.csv					
+70	rad9	rad4	binding	activate	direct	DNA 損傷・S 期	15155581	confirm	high	verified_sp_round1.csv					
+71	pch1	spt5	phosphorylation	activate	direct		12904290	confirm	high	verified_sp_round1.csv					
+72	atg1801	atg16	localization	activate	直接かは不明		23950735	new	high	verified_sp_pairs5.csv					
+73	cds1	dna2	phosphorylation	activate	direct	S 期	22682245	confirm	high	verified_sp_round2.csv					
+74	sld5	cdc45	localization	activate	直接かは不明	S 期	19109429	confirm	medium	verified_sp_pairs5.csv					
+75	wis4	wis1	phosphorylation	activate	direct		9321395	confirm	high	verified_sp_round1.csv					
+76	imp1	pap1	localization	activate	direct		15937127	confirm	high	verified_sp_round1.csv					
+77	mpg2	mpg1	binding	none	direct		22416758	new	medium	verified_sp_round5.csv					
+78	atf1	cta3	transcription	activate	直接かは不明		10428498;12221110	new	high	verified_sp_pairs5.csv					
+79	prz1	cbf12	transcription	inhibit	直接かは不明		26896331	new	high	verified_sp_round3.csv					
+80	sin1	gad8	binding	activate	direct		28264193	confirm	high	verified_sp_pairs5.csv					
+81	kin1	mod5	phosphorylation	none	direct		29249658	confirm	high	verified_sp_round1.csv					
+82	bpb1	prp2	binding	none	direct		17130122	confirm	high	verified_sp_pairs1.csv					
+83	skp1	rad51	ubiquitination	inhibit	direct		25165823	confirm	high	verified_sp_round1.csv					
+84	taf51	tbp1	binding	none	直接かは不明		11279037	new	medium	verified_sp_round5.csv					
+85	gef3	rho4	activation	activate	direct	分裂期の終わり	25411334	confirm	high	verified_sp_round1.csv					
+86	gsk3	tor2	inhibition	inhibit	直接かは不明		28281664	new	medium	verified_sp_pairs5.csv					
+87	btn1	vps10	localization	activate	直接かは不明		19299465	new	medium	verified_sp_round1.csv					
+88	naa35	naa30	binding	activate	direct		34019809	confirm	high	verified_sp_pairs3.csv					
+89	byr2	byr1	activation	activate	直接かは不明	接合	8443406;2046669	new	medium	verified_sp_pairs1.csv					
+90	prp45	ppi1	binding	none	direct		11690648	new	high	verified_sp_round5.csv					
+91	prp40	luc7	binding	none	直接かは不明		17264129	confirm	medium	verified_sp_pairs4.csv					
+92	pab1	wee1	dephosphorylation	none	直接かは不明		28103117	confirm	medium	verified_sp_pairs5.csv					
+93	psk1	mip1	binding	activate	direct		34499159	new	high	verified_sp_round2.csv					
+94	ark1	plo1	phosphorylation	activate	direct		21965528	confirm	high	verified_sp_round1.csv					
+95	trp1322	calcineurin	activation	activate	直接かは不明		28751212	new	medium	verified_sp_round5.csv					
+96	cbf11	bio2	transcription	activate	direct		27687771	confirm	high	verified_sp_round2.csv					
+97	dis3	cnp1	localization	activate	via sim3		42231506	new	medium	verified_sp_round5.csv					
+98	gtr1	tor2	activation	none	直接かは不明		22344254;29199950	flag	medium	verified_sp_pairs3.csv					
+99	hta2	crb2	binding	activate	direct	DNA 損傷	20679485	confirm	high	verified_sp_round1.csv					
+100	spn3	spn4	binding	none	direct		15385632	confirm	high	verified_sp_pairs5.csv					
+101	mts4	rpt2	binding	none	direct		9325304	new	medium	verified_sp_round5.csv					
+102	ndc80	alp14	binding	activate	direct	分裂期	23427262	new	high	verified_sp_round1.csv					
+103	pap1	grx3	transcription	activate	直接かは不明		16258244	new	medium	verified_sp_round5.csv					
+104	hsp9	cdc25	binding	inhibit	直接かは不明	熱ショック	22182414	new	medium	verified_sp_round1.csv					
+105	ogm1	ogm2	binding	none	direct		15948957	new	high	verified_sp_round5.csv					
+106	hip1	hht2	transcription	inhibit	直接かは不明		17452352	new	medium	verified_sp_round4.csv					
+107	tup11	fbp1	transcription	inhibit	直接かは不明		11238405	new	high	verified_sp_round1.csv					
+108	mis19	mis18	binding	none	direct		24774534	new	high	verified_sp_round2.csv					
+109	ssu72	stn1	dephosphorylation	activate	直接かは不明		30796050	confirm	high	verified_sp_round1.csv					
+110	mca1	mfc1	transcription	activate	direct	銅の制限・胞子形成	23397571;30086160	new	high	verified_sp_round2.csv					
+111	par2	cdc7	inhibition	inhibit	直接かは不明		11514436	new	medium	verified_sp_round5.csv					
+112	tor2	amt1	transcription	inhibit	via gaf1		42212438	new	medium	verified_sp_round4.csv					
+113	mex67	nup189	binding	none	direct		14963046	new	high	verified_sp_round5.csv					
+114	rpc37	chl1	binding	none	direct	DNA 損傷	35743069	new	high	verified_sp_round5.csv					
+115	yam8	ppb1	activation	activate	via Ca2+	浸透圧ストレス・細胞壁ストレス	16928959;24312601	confirm	high	verified_sp_pairs5.csv					
+116	map3	gpa1	activation	activate	直接かは不明	接合	8380233	new	medium	verified_sp_round1.csv					
+117	tom70	atg43	localization	activate	直接かは不明		33138913	new	medium	verified_sp_round2.csv					
+118	tor2	ssp2	phosphorylation	inhibit	direct		31993556	new	high	verified_sp_pairs5.csv					
+119	rtt109	hht3	acetylation	activate	direct	S 期	17369611	confirm	high	verified_sp_pairs3.csv					
+120	rec12	rec14	binding	none	direct		20364342	new	high	verified_sp_round5.csv					
+121	rhp18	pcn1	ubiquitination	activate	直接かは不明	DNA 損傷	20452294	confirm	medium	verified_sp_round2.csv					
+122	cdc2	hcn1	phosphorylation	activate	direct		16950791	confirm	high	verified_sp_round2.csv					
+123	nrm1	cdc18	transcription	inhibit	直接かは不明		25533348	confirm	medium	verified_sp_round1.csv					
+124	ccp1	cnp1	localization	inhibit	direct		27666591	confirm	high	verified_sp_round1.csv					
+125	lem2	tlc4	localization	activate	直接かは不明		37078207	new	medium	verified_sp_round5.csv					
+126	uch1	ned8	proteolysis	activate	direct		23496905	correct	medium	verified_sp_round1.csv					
+127	toe2	dad5	transcription	none	直接かは不明		23695302	new	low	verified_sp_round5.csv					
+128	dsk1	rad52	phosphorylation	none	direct		39789818	confirm	high	verified_sp_round1.csv					
+129	mei2	mmi1	inhibition	inhibit	直接かは不明		16823445	confirm	medium	verified_sp_round1.csv					
+130	cnp3	fta1	binding	activate	direct	分裂期	19758558	confirm	high	verified_sp_round2.csv					
+131	mei4	SPAC16E8.05c	transcription	activate	直接かは不明	胞子形成	10747048	confirm	high	verified_sp_round2.csv					
+132	cdc42	pob1	localization	activate	direct		19710424	new	high	verified_sp_round2.csv					
+133	rpl3201	pfl7	transcription	inhibit	直接かは不明		25704380	new	low	verified_sp_round5.csv					
+134	wis1	tpp1	transcription	activate	via sty1	酸化ストレス・浸透圧ストレス	11004189	new	medium	verified_sp_round3.csv					
+135	mtl1	ctr1	binding	none	直接かは不明		24210919	new	medium	verified_sp_round5.csv					
+136	cdc2	mid1	phosphorylation	activate	直接かは不明	分裂期	21376600	confirm	medium	verified_sp_round1.csv					
+137	amo1	rix1	binding	none	直接かは不明		31883795	new	high	verified_sp_round5.csv					
+138	cdk9	pct1	binding	none	direct		12475973	new	medium	verified_sp_round2.csv					
+139	rax2	ras1	activation	activate	via efc25		42687857	new	medium	verified_sp_round4.csv					
+140	gad8	taf12	phosphorylation	inhibit	直接かは不明	窒素飢餓	29079657	confirm	high	verified_sp_recheck1.csv					
+141	set2	hht1	methylation	activate	direct		16087749	confirm	high	verified_sp_round1.csv					
+142	rep1	res2	transcription	activate	直接かは不明	減数分裂	8168486	new	medium	verified_sp_round5.csv					
+143	tor1	ght5	localization	activate	via aly3	グルコース制限	34028542;34680098	new	high	verified_sp_pairs5.csv					
+144	pab1	gad8	dephosphorylation	inhibit	direct	通常の増殖	28041796	new	high	verified_sp_round1.csv					
+145	fhn1	pil1	localization	activate	直接かは不明		21900489	new	high	verified_sp_round2.csv					
+146	cnp3	moa1	localization	activate	direct	胞子形成	19758558	correct	high	verified_sp_round2.csv					
+147	prp45	uaf2	binding	none	direct		11414703	new	high	verified_sp_round5.csv					
+148	Dsc complex	sre2	activation	activate	直接かは不明		23729666	correct	medium	verified_sp_round4.csv					
+149	nse2	smc5	binding	none	直接かは不明		12966087;15601840;15601841	new	high	verified_sp_pairs9.csv					
+150	rrn3	rpa43	binding	none	直接かは不明		12207036	new	medium	verified_sp_round5.csv					
+151	ase1	klp9	binding	activate	direct	分裂期	19686686	new	high	verified_sp_round1.csv					
+152	raf1	rik1	binding	none	direct		22319459	new	high	verified_sp_round5.csv					
+153	npr3	gtr1	inhibition	inhibit	direct		29199950;27227887	confirm	high	verified_sp_round2.csv					
+154	thi1	nmt1	transcription	activate	直接かは不明		16874521	new	high	verified_sp_round1.csv					
+155	ssb1	pfh1	activation	activate	直接かは不明		25303777	new	low	verified_sp_round3.csv					
+156	pom1	cdr2	phosphorylation	inhibit	direct		24508166	confirm	high	verified_sp_round1.csv					
+157	clr4	mlo3	methylation	activate	direct		28143796;21436456	confirm	high	verified_sp_round1.csv					
+158	sre1	tco1	transcription	inhibit	direct		18276645	confirm	high	verified_sp_round1.csv					
+159	lon1	ppr10	proteolysis	inhibit	直接かは不明		28334955	new	medium	verified_sp_round1.csv					
+160	fep1	fip1	transcription	inhibit	direct		11956219	confirm	high	verified_sp_round2.csv					
+161	tti1	tra1	binding	none	直接かは不明		18076573	new	medium	verified_sp_pairs7.csv					
+162	ers1	hrr1	binding	activate	direct		22474355	confirm	high	verified_sp_round2.csv					
+163	omt2	meu10	localization	activate	直接かは不明	胞子形成	12786945	new	medium	verified_sp_round3.csv					
+164	cuf2	wtf13	transcription	inhibit	直接かは不明	減数分裂	26986212	new	medium	verified_sp_round5.csv					
+165	abo1	clr4	localization	activate	直接かは不明		32269268	new	medium	verified_sp_round5.csv					
+166	top2	nuc1	localization	activate	直接かは不明		2537310	new	medium	verified_sp_round6.csv					
+167	pkd2	myo2	localization	inhibit	直接かは不明	分裂期の終わり	39057340	new	medium	verified_sp_round3.csv					
+168	tol1	dhp1	activation	activate	直接かは不明		39848696	confirm	medium	verified_sp_pairs5.csv					
+169	hhy1	ctt1	activation	activate	直接かは不明		41797432	new	high	verified_sp_round5.csv					
+170	pil1	pdk1	localization	activate	直接かは不明		41123941	new	medium	verified_sp_pairs5.csv					
+171	cid16	rrp6	localization	activate	直接かは不明		28541282	new	medium	verified_sp_round5.csv					
+172	rnc1	pmp1	other	activate	direct		12931193	new	high	verified_sp_round1.csv					
+173	pub3	ght5	localization	activate	via aly3	グルコース制限	40162989	new	medium	verified_sp_pairs5.csv					
+174	cdc5	cwf2	binding	none	直接かは不明		10409726	new	high	verified_sp_round5.csv					
+175	vps33	cpy1	localization	activate	直接かは不明		12868054	new	medium	verified_sp_round5.csv					
+176	hip1	hta1	transcription	inhibit	直接かは不明		15121850	confirm	medium	verified_sp_pairs9.csv					
+177	ptc1	sty1	dephosphorylation	inhibit	direct	熱ショック	10398679	confirm	high	verified_sp_round1.csv					
+178	crb2	cds1	activation	activate	via rad3	DNA 損傷・S 期	24861625	new	low	verified_sp_pairs1.csv					
+179	set3	snt1	binding	none	直接かは不明		22347452	confirm	medium	verified_sp_pairs5.csv					
+180	ppr3	cob1	other	activate	直接かは不明		21727087	confirm	medium	verified_sp_pairs4.csv					
+181	rad60	hus5	binding	none	direct		21444718	flag	high	verified_sp_recheck1.csv					
+182	peg1	mal3	binding	none	直接かは不明		16951255	new	high	verified_sp_round5.csv					
+183	tea4	tea1	binding	none	direct		15809031	confirm	high	verified_sp_round1.csv					
+184	ark1	mad3	activation	activate	直接かは不明	分裂期	12676091	new	medium	verified_sp_pairs1.csv					
+185	sfp47	ubp4	localization	inhibit	direct		20838651	confirm	medium	verified_sp_round1.csv					
+186	mim1	atg43	localization	activate	直接かは不明		33138913	new	medium	verified_sp_round2.csv					
+187	tas3	chp1	binding	none	direct		17531816	confirm	high	verified_sp_round1.csv					
+188	srx1	pap1	activation	activate	via tpx1	酸化ストレス	15824112	new	high	verified_sp_pairs9.csv					
+189	cdc2	ned1	phosphorylation	inhibit	direct	分裂期	26774782	confirm	high	verified_sp_pairs1.csv					
+190	dbl1	rad26	localization	activate	直接かは不明	DNA 損傷	23628481	new	medium	verified_sp_round5.csv					
+191	psf2	sld5	binding	none	直接かは不明		19109429	confirm	medium	verified_sp_pairs4.csv					
+192	clp1	pxl1	dephosphorylation	activate	direct	分裂期の終わり	34133210	confirm	high	verified_sp_round1.csv					
+193	ark1	cnp3	phosphorylation	inhibit	direct	分裂期	29180432	confirm	high	verified_sp_round1.csv					
+194	med6	srb4	binding	none	直接かは不明		23123849;28467824	confirm	medium	verified_sp_pairs3.csv					
+195	rpb3	rpb11	binding	none	direct		9548938;9325316	confirm	high	verified_sp_pairs4.csv					
+196	set11	rpl1202	methylation	none	direct		18195021	confirm	high	verified_sp_round2.csv					
+197	ypa2	ppa2	activation	activate	直接かは不明		22267499	new	medium	verified_sp_round5.csv					
+198	dsk1	rsd1	phosphorylation	activate	direct		22683458	confirm	medium	verified_sp_round1.csv					
+199	rlc1	myo2	binding	none	direct		28808035	confirm	high	verified_sp_pairs5.csv					
+200	tel1	cds1	activation	activate	via mrc1		14585996	new	medium	verified_sp_pairs5.csv					
