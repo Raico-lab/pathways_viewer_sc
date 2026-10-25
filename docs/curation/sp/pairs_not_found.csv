@@ -7327,3 +7327,40 @@ zip1,cho2,MET4,CHO2,2026-10-26,,事前検索で 0 件（tools/prescreen_pairs.py
 zip1,gcs1,MET4,GSH1,2026-10-26,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
 zip1,pdc201,MET4,PDC6,2026-10-26,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
 zip1,pdc202,MET4,PDC6,2026-10-26,,事前検索で 0 件（tools/prescreen_pairs.py、両方の名前と分裂酵母の絞り込み）
+rst2,gcn5,ADR1,GCN5,2026-10-26,31511300;30922219,rst2[tiab] AND (gcn5 OR SAGA): 31511300 は組換えホットスポットの活性に Rst2 などの結合因子と Gcn5 がそれぞれ要ると書くだけで、Rst2 と Gcn5 の結合や呼び込みは書かれない
+ssn6,rgt1,CYC8,RGT1,2026-10-26,8948096;30922219,ssn6[tiab] AND (rgt1 OR scr1 OR glucose) / rgt1 AND (tup11 OR tup12 OR ssn6 OR corepressor): 8948096 は出芽酵母の論文。分裂酵母で Ssn6 と Rgt1 の関係を書いた論文なし（30922219 は Ssn6 と Scr1・Rst2 の CCR）
+prr1,rsv2,HSF1,RPN4,2026-10-26,22212525,prr1[tiab] AND rsv2[tiab]: 22212525 は Ecl1 の過剰発現で増える 6 遺伝子に rsv2 を挙げるが、Prr1 依存と書くのは ste11・hsr1 の誘導だけ
+rad3,dis2,MEC1,GLC7,2026-10-26,15020842,rad3 AND (dis2 OR PP1) AND phosphorylat*: 15020842 は Rad3 がリン酸化した Chk1 の部位を Dis2 が脱リン酸化すると書く（Chk1 上での拮抗）。Rad3 が Dis2 を抑えるとは書かれない
+rad3,rad55,MEC1,RAD55,2026-10-26,27825338;12628934,rad3 AND (rhp55 OR rad55) AND phosphorylat*: 0 件。事前検索の論文は両者の変異株の表現型を並べるだけで、Rad3 による Rhp55 のリン酸化は書かれない
+cds1,rad55,RAD53,RAD55,2026-10-26,27825338;18769921;12556502,cds1[tiab] AND (rhp55 OR rad55): Cds1 による Rhp55 のリン酸化を書いた分裂酵母の論文なし（12556502 は出芽酵母の Dun1）
+rtf1,hht1,REB1,HHT1,2026-10-26,38514187;24385927,rtf1[tiab] AND (histone OR nucleosome): 当たった論文の Rtf1 は PAF 関連の伸長因子 Prf1/Rtf1 で、DB の rtf1（RNA ポリメラーゼ I の終結因子、SPAC22F8.07c）とは別の遺伝子（名前の重なり）。終結因子 Rtf1 とヒストン H3 の関係は見つからない
+sck2,mei4,SCH9,HCM1,2026-10-26,28476936,sck2[tiab] AND mei4[tiab]: 28476936 は pat1ts mei4Δ 株での増殖のスクリーニングで、Sck2 による Mei4 のリン酸化は書かれない
+srb10,med8,SSN3,MED8,2026-10-26,18310102;25154415;22451489,(srb10 OR cdk8 OR prk1) AND (med8 OR mediator) AND phosphorylat*: Cdk8 の基質は Fkh2（22451489）。Cdk8 による Med8 のリン酸化は書かれない（Med27・Med4 をリン酸化するのは Cdk11、23122962）
+tco89,sck2,TCO89,SCH9,2026-10-26,22976295;24463365;31431504,sck2[tiab] AND (TORC1 OR tor2 OR tco89) / tco89[tiab]: Sck2 を TORC1 経路の下流のキナーゼとする記述（24463365・31431504）はあるが、TORC1 による Sck2 の直接のリン酸化は要旨に書かれず、TORC1 としての関係は既存の tor2→sck2 の記録（22976295;24463365）で覆われている。Tco89 に固有の記述はなく、22976295 は Tco89 が Psk1 の制御に要らないと書く
+tup11,ptr2,TUP1,PTR2,2026-10-26,22226946,tup11[tiab] AND (ptr2 OR peptide): 22226946 は ptr2 の発現に Ubr11 が要り、出芽酵母と違って ubr11Δ の欠陥は Tup11/12 の不活性化で回復しないと書く。Tup11 が ptr2 を抑えるとは書かれない
+atg1,atg38,ATG1,ATG38,2026-10-21,34499173,atg38[tiab] AND (atg1[tiab] OR phosphorylat*[tiab]): 1 件。34499173 は Atg38 が Vps34 との結合で PtdIns3K 複合体 I に入ると書き、Atg1 による Atg38 のリン酸化は書いていない
+rad60,rqh1,ESC2,SGS1,2026-10-21,16880212;15485909;14643429;20885950;21408210,rad60[tiab] AND (rqh1[tiab] OR sumo*[tiab]): 7 件。Rad60 の S32・S34 のアラニン置換は rqh1 欠失と合成致死（16880212）、Rad60 と Rqh1 はともに Cds1 の標的（14643429）など遺伝学だけで、Rad60 が Rqh1 の SUMO 化に要るとの記述はない
+rmt1,rps2,HMT1,RPS2,2026-10-21,20035717;19359250,rmt1[tiab]・rps2[tiab] AND methyl*・rmt3 AND rps2: 否定: 分裂酵母の Rps2 のアルギニンのメチル化は Rmt3 による（rmt3 欠失で Rps2 はメチル化されない、19359250）。20035717 は出芽酵母の論文で、Rmt1 による Rps2 の修飾は分裂酵母と違うと書く
+ark1,cnp1,IPL1,CSE4,2026-10-21,29180432;21445296;18362178;20230746,(ark1 OR aurora) AND (cnp1 OR CENP-A OR CenH3)・cnp1 AND phosphorylat*: Ark1 による Cnp1 のリン酸化の記述はない（29180432 は Ark1 が Cnp3 の T28 をリン酸化、18362178 はコンデンシンの局在に Ark1 と Cnp1 がともに要る）
+cds1,exo1,RAD53,EXO1,2026-10-21,24806966;24623809;22761595,(cds1 OR rad3) AND exo1・cds1 AND (exonuclease OR resection): Cds1 による Exo1 のリン酸化・抑制の記述はない。24806966 は崩壊したフォークで Rad3 が Exo1 依存の削り込みを抑えるのは Chk1・Cds1 に依らないと書く
+rap1,hht1,RAP1,HHT1,2026-10-21,29992245;25398909,rap1 AND (histone OR hht1) AND (expression OR transcription*)・rap1 AND histone*: Rap1 がヒストン遺伝子の発現を制御するとの記述はない（29992245 はテロメアのヒストンを含む構造 telosome の形成が Taz1・Rap1 に依存すると書く）
+psi1,ssa1,SIS1,SSA1,2026-10-21,23504563;12702676;24146635,psi1[tiab]（0 件）・(psi OR DnaJ OR Hsp40) AND (ssa1 OR Hsp70): 分裂酵母の Psi1 と Ssa1 の関係を書いた論文はない（24146635 は Ssa2-Mas5 の Hsp70-Hsp40）
+sod2,pap1,SOD2,YAP1,2026-10-21,36174923;11350071,sod2 AND (pap1 OR peroxide): Sod2 が Pap1 を活性化するとの記述はない。逆向きについて 11350071 は sod2 のストレス誘導が Wis1-Spc1（Sty1）経路に依存し Atf1・Pap1 には依らないと書く
+cdc7,mob1,CDC15,MOB1,2026-10-26,12242222;12354095,検索: Cdc7[tiab] AND Mob1[tiab]、Mob1 AND Sid2 AND Cdc7。要旨は cdc7・mob1 を SIN の変異として並べるだけ（scw1 欠失や活性型カルシニューリンで救われる）で、Cdc7 が Sid2-Mob1 を活性化するとは書かれていない
+cuf1,fio1,CUP2,FET3,2026-10-26,28882432;10593913;11274192,検索: Cuf1 AND fio1、fio1 AND copper、Cuf1 AND repress*。10593913 は銅の欠乏で Cuf1 が鉄の取り込みの遺伝子を直接抑制すると書くが要旨に fio1 の名前がなく、本文は PMC にない。28882432 は fio1 と cuf1 の欠失がともに pH ストレスに弱いと書くだけ。なお出芽酵母の記録（促進）と違い分裂酵母の報告は抑制
+wat1,sck2,LST8,SCH9,2026-10-26,22976295;24463365;36481249;31431504,検索: Sck2 AND (TORC1 OR Wat1 OR Pop3 OR Tor2)、Sck2 AND phosphorylat*。22976295 は Sck2 が栄養のあるときリン酸化されると書くが TORC1・Pop3 との関係は Psk1 についてだけ（Pop3 は Psk1 の制御に要らない）。24463365 は Sck2 が TORC1 の経路で働くと書くが Wat1 によるリン酸化は書かれていない
+map1,mam2,MCM1,STE2,2026-10-26,1657593;8668157;9003326,検索: Map1 AND (mam2 OR MADS)、map1 AND mam2。8668157 は Map1 が h- 特異的な遺伝子の十分な活性化に要ると書くが mam2 を名指ししていない（本文は PMC で取れない）。9003326 の標的は map3。1657593 は mam2 の転写が mat1-M と窒素飢餓に依ると書くだけ
+rad3,swr1,MEC1,SWR1,2026-10-26,34740252,検索: Swr1 AND (Rad3 OR ATR OR Tel1)。34740252 は Rad3・Tel1 がリン酸化した H2Aα の除去と SWR1 複合体の Swc2 を書くが、Rad3 による Swr1 のリン酸化は書かれていない
+ppa1,cdc25,PPH21,MIH1,2026-10-26,8389306;1668885;28103117;11531413,検索: (Ppa1 OR PP2A) AND Cdc25。8389306 で cdc25 と遺伝的に相互作用するのは ppa2 で ppa1 ではない。28103117 は Cdc25 のリン酸化の周期変化が PP2A-Pab1 に依ると書くが触媒サブユニットを名指ししない
+cds1,rad21,RAD53,MCD1,2026-10-26,11359920;35612306,検索: Cds1 AND (Rad21 OR cohesin)。11359920 は Hsk1 が Rad3-Cds1 と Rad21 の働きをそれぞれ制御すると書くが Cds1 による Rad21 のリン酸化は書かれていない。損傷時の Rad21 のリン酸化は Rad3 に依ると書く論文（18239448）はある
+rap1,mre11,RAP1,MRE11,2026-10-26,38321948;18160711,検索: Rap1 AND (Mre11 OR Rad32 OR MRN)。18160711 は MRN と Rap1 がともに組換えによるテロメア維持に要ると書き、38321948 は Mre11 による分解を抑えるのは Ccq1 で、Rap1 欠失では末端が安定と書く。Rap1 が Mre11 の局在を抑えるという記述はない
+ssp1,amk2,SAK1,GAL83,2026-10-26,19371376;40584586;22375066;28515144;25639242,検索: Ssp1 AND (Amk2 OR AMPK OR Ssp2)。Ssp1 がリン酸化・活性化するのは触媒サブユニット Ssp2（22375066、28515144）。22375066 は Ssp2 の T189 のリン酸化が AMPK の核への集積に要ると書くが Amk2 を名指ししない。28515144 の本文では Amk2 は Ssp2 のリン酸化に要る側（向きが逆の関係で、Ssp1 → Amk2 ではない）
+psi1,ssa2,SIS1,SSA1,2026-10-26,23504563;12702676,検索: Psi1 AND (Ssa2 OR Ssa1 OR Hsp70) は 0 件。事前検索の 2 本は Hsp104・Hsp70 の出芽酵母での相補とニューモシスチスのゲノムの論文で、Psi1 と Ssa2 の関係は書かれていない
+pss1,ssa1,SSE1,SSA1,2026-10-26,9524252,検索: Pss1 AND (Ssa1 OR Ssa2 OR Hsp70)。9524252 は pss1 が Hsp110/SSE 型の Hsp70 と書くだけで、Ssa1 との結合やヌクレオチド交換は書かれていない
+cuf1,sod1,CUP2,SOD1,2026-10-26,24569997;28572514;12244050,cuf1[tiab] AND (sod1 OR superoxide dismutase): Cuf1 が ctr4・ctr5・ctr6 の発現を制御し、Ctr を介した銅の供給が SOD1 の活性に要るとは書くが、Cuf1 による sod1 の転写制御は書かれていない
+prr1,hsp9,HSF1,HSP12,2026-10-26,22212525;10348908;11129048,prr1[tiab] AND (hsp9 OR heat shock): 22212525 は Ecl1 過剰発現で hsp9 が上がると書くが、Prr1 依存と示したのは ste11 と hsr1 だけ
+hsr1,tps2,MSN2,TPS2,2026-10-26,18547390,事前検索の 18547390 は Candida glabrata の論文。hsr1[tiab] AND (tps2 OR trehalose): 分裂酵母の論文なし
+cds1,cdc20,RAD53,POL2,2026-10-26,9693370;29092815;20799962,cds1[tiab] AND (cdc20 OR polymerase epsilon) AND phosphoryl*: Cds1 と Pol ε（Cdc20）の遺伝学的な関係だけで、Cds1 による Cdc20 のリン酸化は書かれていない
+rtf1,hrp3,REB1,CHD1,2026-10-26,41824417,rtf1[tiab] AND (hrp3 OR chd1 OR reb1): 41824417 の Prf1/RTF1 は Paf1 複合体の prf1（出芽酵母 RTF1 のオルソログ）で、Pol I 終結因子の rtf1 ではない（名前の重なり）
+pss1,ssa2,SSE1,SSA1,2026-10-26,9524252,(pss1 OR hsp110 OR sse1) AND (ssa2 OR hsp70): 9524252 は pss1 の単離だけで Ssa2 との関係は書かれていない
+tco89,sck1,TCO89,SCH9,2026-10-26,22976295;38269097,sck1[tiab] AND (TORC1 OR tor2): 38269097 は Sck1 を TORC1 の基質と書く（mip1 → sck1 として記録）が Tco89 は出てこない。22976295 は Tco89 が Psk1 の制御に要らないと書き、Sck1 との関係は書かない
