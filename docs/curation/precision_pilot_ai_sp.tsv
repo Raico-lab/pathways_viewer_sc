@@ -1,0 +1,101 @@
+no	judge_relation	judge_direction	judge_type	judge_effect	judge_note
+1	yes	ok	ok	ok	The cryo-EM structure places Sds3 as a bridging subunit within the SIN3L complex containing Clr6.
+2	yes	ok	ok	ok	Plo1 recruited by Moa1 phosphorylates Rec8 at a site needed for centromeric cohesion protection.
+3	yes	ok	ok	ok	Ssn6 interacts with Tup12 and both co-occupy target loci as a corepressor complex.
+4	yes	ok	ok	ok	Dms1 is required for SPB localization of Spo2, while Spo2 does not affect Dms1.
+5	yes	ok	ok	ok	Fim1 overexpression excludes Adf1 from actin patches.
+6	yes	ok	ok	ok	Rec27 with Rec25 and Mug20 is required for Rec12-dependent DSBs and is proposed to activate or stabilize Rec12.
+7	yes	ok	ok	ok	Klp5-Klp6 and Dis1 are synthetically lethal and cooperate to limit spindle elongation, a functional rather than signed regulatory link.
+8	yes	ok	ok	ok	Full text shows that deletion of atg14 abolishes starvation-induced Atg38 puncta at the PAS.
+9	yes	ok	ok	ok	Nab2 promotes rpl30-2 expression by protecting its pre-mRNA from Pab2/Rrp6-mediated decay.
+10	yes	ok	ok	ok	Pcs1/Csm1 is placed downstream of Cnp3 as a kinetochore effector, consistent with Cnp3 acting as a recruiting scaffold.
+11	yes	ok	ok	ok	APC-Ste9/Srw1 is required for degradation of Cig1 in G1.
+12	yes	ok	ok	ok	The EMC, of which Oca3 is the Emc2 subunit, is required for proper Ltc1 biogenesis and localization at contact sites.
+13	yes	ok	ok	ok	Rtt109 acetylates histone H3 K56 in vitro and in vivo during S phase.
+14	yes	ok	ok	ok	Cul4-Ddb1 directly recognizes Epe1 and promotes its polyubiquitylation and degradation.
+15	yes	ok	ok	ok	glo2 induction by methylglyoxal and stresses depends on Sty1.
+16	yes	ok	ok	ok	Sir2 deacetylates histone H4 K16, an activity antagonized by Bdf2 at boundaries.
+17	yes	ok	ok	ok	Full text reports that Pdc2 coimmunoprecipitates with the decapping coactivator Ste13.
+18	yes	ok	ok	ok	Rhp6 within HULC is required for H2B K119 ubiquitination.
+19	yes	ok	ok	ok	Spn7 and Spn2 are among the four sporulation septins that form a complex.
+20	yes	ok	ok	ok	Gfh1 and Mod21 coimmunoprecipitate and may form a subcomplex.
+21	yes	ok	ok	ok	Pli1 is responsible for forming SUMO conjugates on Top1 that are removed by Slx8.
+22	yes	ok	ok	ok	Gfh1 and Alp16 are codependent for association with the core gamma-tubulin complex.
+23	yes	ok	ok	ok	Rec8 complexes along chromosome arms contain Rec11.
+24	yes	ok	ok	ok	Full text classifies SPBC36.02c as a gene whose diamide-induced transcription is reduced in pap1 deletion cells.
+25	yes	ok	ok	ok	Rps0 is shown to associate with Rps21.
+26	yes	ok	ok	ok	Mis4 binds Rec8 through a defined interface and this binding is required for Rec8-dependent axis formation.
+27	yes	ok	ok	ok	Processing and activation of CPY requires Isp6, redundantly with Psp3.
+28	yes	ok	ok	ok	Pvg5 interacts with Pvg3 and is needed for its galactosyltransferase function but not its Golgi localization.
+29	yes	ok	ok	ok	Pob1 binds For3 via its SAM domain and is required for For3 localization to cell tips.
+30	yes	ok	ok	ok	CENP-B homologs including Cbh2 act redundantly to recruit Swi6 to centromeric heterochromatin.
+31	yes	ok	ok	ok	PP4, whose catalytic subunit is Pph3, dephosphorylates and thereby activates Maf1.
+32	yes	ok	ok	ok	sro1 expression is controlled mainly through Sty1 and its downstream factor Atf1.
+33	partial	ok	ok	ok	Epe1 is described only as a putative H3K9 demethylase that opposes H3K9 methylation, without a specific H3 gene.
+34	yes	ok	ok	ok	Yta4 binds Dnm1, lowers its GTP affinity and inhibits its assembly in vitro.
+35	yes	ok	ok	ok	Recombinant Skb5 directly stimulates Shk1 kinase activity.
+36	yes	ok	ok	ok	Tti2 interacts with Tra1 and the TTT-Hsp90 chaperone promotes Tra1 incorporation into SAGA and NuA4.
+37	yes	ok	wrong	ok	Sce3 is a putative RNA-binding translation factor that raises cdc14 mRNA steady-state levels, so a transcriptional mechanism is not shown; other or expression would fit better.
+38	yes	ok	ok	ok	Pck2 is a major upstream activator of Pmk1 in the cell integrity pathway.
+39	yes	ok	ok	ok	Mam4 methylates Ras1 and this methylation is required for its membrane tethering and signaling.
+40	partial	ok	ok	ok	The Sty1 pathway is involved in induced mae2 expression under fermentative conditions, but the evidence is at the pathway level.
+41	yes	ok	ok	ok	Raf2 as a CLRC component is required for H3K9 methylation, although the methyltransferase itself is Clr4.
+42	partial	ok	ok	ok	tgp1 derepression is shown in aps1 siw14 double mutants through IP8-driven lncRNA termination, so the link is indirect and redundant.
+43	yes	ok	ok	ok	Klp9 recruitment to spindle microtubules depends on its dephosphorylation mediated by Dis1.
+44	yes	ok	ok	ok	Sti1 binds Hsp90 and modulates its activity.
+45	yes	ok	ok	ok	Full text shows that deletion of ppr6 abolishes atp9 mRNA and Atp9 protein.
+46	yes	ok	ok	ok	Cold-induced Sty1 phosphorylation is fully dependent on the MAPKK Wis1.
+47	yes	ok	ok	ok	Cid12 is a subunit of RDRC associated with Rdp1.
+48	yes	ok	ok	ok	Rga4 is described as a Cdc42 GAP acting with Rga3 and Rga6 to restrict Cdc42-GTP zones.
+49	yes	ok	ok	ok	Atf1 suppresses apc5-1, binds APC/C and stimulates its ubiquitylation activity.
+50	yes	ok	ok	ok	Fep1 represses php4 expression in response to iron.
+51	yes	ok	ok	ok	Dephosphorylation of Cdc11 at the end of mitosis requires PP2A-Par1, correlating with SIN inactivation.
+52	yes	ok	ok	ok	The Drp1 N-terminus interacts with the Rad50 C-terminus by co-IP and pull-down.
+53	yes	ok	ok	none が妥当	Bqt1-Bqt2 bridge Rap1 to Sad1, a physical tethering that does not activate Rap1 itself.
+54	yes	ok	ok	ok	Rad3 phosphorylates H2A and the resulting gammaH2A recruits Brc1.
+55	yes	ok	ok	ok	Pkl1 delivers Msd1 and Wdr8 to mitotic SPBs.
+56	yes	ok	ok	ok	pck2 mutation delocalizes Mok1/Ags1 and lowers alpha-glucan.
+57	yes	ok	ok	ok	Rho5 is reported to associate with Pck1/Pck2.
+58	yes	ok	ok	wrong	Dph1/Dsk2 targets Tip1 for ubiquitin-dependent degradation, which lowers Tip1, so the effect on the target is inhibitory.
+59	yes	ok	ok	ok	H3K4 acetylation on H3 shifts H3K9me binding from Chp1/Clr4 toward Chp2, favoring Chp2 occupancy.
+60	yes	ok	ok	ok	Loss of Erd1/Gmn2 causes BiP to be missorted to the cell surface, so Erd1 supports ER retention of BiP.
+61	yes	ok	ok	ok	Atg16 is part of the Atg12-Atg5-Atg16 complex.
+62	yes	ok	ok	ok	mde1 is induced in meiosis in a Mei4-dependent manner via a FLEX-like element.
+63	yes	ok	ok	ok	Tea4 is identified as a Kin1 substrate without a stated functional sign.
+64	yes	ok	ok	ok	Sty1 is required for Pmk1 deactivation after hypertonic stress through Atf1.
+65	yes	ok	ok	ok	Dis3 helps recruit Spf30 to centromeres.
+66	yes	ok	ok	ok	Pck1 is shown to be a positive upstream regulator of Pmk1 in response to cell wall damage.
+67	yes	ok	ok	ok	Hsp16 induction by heat is mediated through Hsf.
+68	yes	ok	ok	ok	Lkh1 phosphorylates Csx1 under oxidative stress and is needed for its mRNA-binding activation.
+69	yes	ok	ok	ok	Mcl1 was isolated as an interaction partner of Pof3.
+70	yes	ok	ok	ok	Phosphorylated Rad9 associates with Rad4 BRCT domains to form an active checkpoint complex.
+71	partial	ok	ok	none が妥当	The Cdk9-Pch1 complex phosphorylates the Spt5 CTD in vitro, Pch1 being the cyclin partner, and no functional consequence is reported.
+72	yes	ok	ok	ok	Atg18a is uniquely required for targeting the Atg12-Atg5-Atg16 complex.
+73	yes	ok	ok	ok	Cds1 phosphorylates Dna2 S220 to regulate its association with stalled forks, which is required for its function.
+74	partial	ok	ok	ok	GINS inactivation via Psf1 causes loss of Cdc45 chromatin binding; Sld5 is a GINS subunit but was not tested individually.
+75	yes	ok	ok	ok	Wis4 phosphorylates Wis1 in vitro and activates it in vivo.
+76	yes	ok	ok	ok	Imp1 is required for efficient nuclear import of Pap1.
+77	yes	ok	ok	ok	Mpg2 interacts with Mpg1 in two-hybrid assays.
+78	yes	ok	ok	ok	Salt-induced cta3 expression requires Atf1.
+79	yes	ok	ok	ok	Loss of prz1 upregulates cbf12, so Prz1 represses it.
+80	yes	ok	ok	ok	The Sin1 CRIM domain binds Gad8 and recruits it for TORC2 phosphorylation.
+81	yes	ok	ok	ok	Mod5 is identified as a Kin1 substrate without a stated functional sign.
+82	yes	ok	ok	ok	Bpb1/SF1 and Prp2/U2AF59 form the SF1-U2AF59-U2AF23 complex.
+83	partial	ok	ok	ok	The SCF-Fbh1 complex containing Skp1 ubiquitinates Rad51 and lowers its levels, with Fbh1 rather than Skp1 conferring specificity.
+84	yes	ok	ok	ok	The Taf5-like TAF73 is shown to reside in a complex with TBP.
+85	yes	ok	ok	ok	Gef3 accelerates nucleotide exchange on Rho4 and is required for its activation in vivo.
+86	partial	ok	ok	ok	Inhibition of TOR by Gsk3 is stated as background and inferred from genetic interactions rather than tested directly on Tor2.
+87	yes	ok	ok	ok	Btn1 is required for Golgi exit of Vps10.
+88	yes	ok	ok	ok	Naa35 is an auxiliary NatC subunit required with Naa38 for normal Naa30 acetylation activity.
+89	yes	ok	ok	ok	Genetic epistasis places Byr2 upstream of Byr1 in the mating kinase module.
+90	yes	ok	ok	ok	Snw1/Prp45 binds the cyclophilin Cyp2/Ppi1 in two-hybrid and in vitro assays.
+91	yes	ok	ok	ok	Full text identifies Prp40 and Luc7 homologs as co-purifying components of the U1 snRNP.
+92	yes	ok	ok	ok	Cell cycle-dependent Wee1 phosphorylation changes depend on PP2A-Pab1, without a clear sign on Wee1 activity.
+93	yes	reversed	ok	ok	Psk1 binds Mip1 via its TOS motif so that TORC1 phosphorylates Psk1; the regulatory flow is Mip1 to Psk1.
+94	yes	ok	ok	ok	Ark1 phosphorylates Plo1 to drive its SPB recruitment and promote mitosis.
+95	yes	ok	ok	ok	Trp1322 acts upstream of calcineurin and is essential for its activation.
+96	yes	ok	ok	ok	Cbf11 directly activates bio2 transcription.
+97	yes	ok	ok	ok	Dis3 promotes CENP-A loading to centromeres by interacting with Sim3.
+98	yes	ok	ok	ok	One paper shows Gtr1 activates TORC1 and the other shows Gtr1-GDP attenuates it, so an unsigned effect is appropriate.
+99	yes	ok	ok	ok	Phospho-H2A binding by the Crb2 BRCT domains targets Crb2 to DSB chromatin.
+100	yes	ok	ok	ok	Spn3 and Spn4 are adjacent subunits in the septin octamer chain.

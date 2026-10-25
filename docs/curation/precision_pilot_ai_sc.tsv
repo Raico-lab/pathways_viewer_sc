@@ -1,0 +1,101 @@
+no	judge_relation	judge_direction	judge_type	judge_effect	judge_note
+1	yes	ok	ok	ok	Mek1 が Rad54 の T132 をリン酸化し Rad51 との複合体形成を弱めると示されている
+2	yes	ok	ok	ok	Ace2 は Swi5 とともに RME1 を含む G1 期遺伝子の発現を活性化すると述べられている
+3	yes	ok	ok	ok	Nbp2 が Ptc1 を Pbs2–Hog1 複合体へ呼び込み Hog1 を負に制御すると示されている
+4	yes	ok	ok	ok	Cne1 が Mpd1 の還元活性を高めることが in vitro で示されている
+5	yes	ok	ok	ok	Sch9 が Bdp1 のリン酸化に関与し、リン酸化は Maf1 による抑制に拮抗して Bdp1 の働きを支える
+6	yes	ok	ok	ok	Ino4 を含む bHLH 因子が E-box を介して ENO1 発現を制御するが向きは一律でなく不明扱いが妥当
+7	yes	ok	ok	ok	Hoi1 がアダプターとして Fmp27 を ER–細胞膜接触部位へ局在させると示されている
+8	yes	ok	ok	ok	Alf1 と α チューブリンの結合が two-hybrid と免疫沈降で示されている
+9	yes	ok	ok	ok	COR2(QCR2) の発現が HAP1 に制御されると示されており、要旨からは作用の向きは特定されない
+10	yes	ok	wrong	ok	高浸透圧での SLT2 の発現誘導が Hog1 と Rlm1 に依存するという発現レベルの関係で、種類は transcription が妥当
+11	yes	ok	ok	ok	本文で精製 Cdc5 が in vitro で Apc9 をリン酸化すると示されており、機能上の向きは不明
+12	yes	ok	ok	ok	ArgR/Mcm1 複合体が ARC 配列に結合して ARG1 を抑制すると記載されている
+13	yes	ok	ok	ok	Vtc1 と Vtc4 が VTC 複合体を構成することが構造から示されている
+14	yes	ok	ok	ok	Luv1(Vps54) が Rbl2 を含む複合体として単離されると示されている
+15	yes	ok	ok	ok	Rpm2 が核で転写活性化因子として働き TOM40 mRNA 量を高めると示されている
+16	yes	ok	ok	ok	Rad53 が Hst1 を in vitro で直接リン酸化すると示され、機能への影響は未記載
+17	yes	ok	ok	ok	Hog1 が Nup60 を直接リン酸化し、ストレス応答遺伝子の mRNA 輸送を支えると示されている
+18	yes	ok	ok	ok	Rim15 は 14-3-3(Bmh1/2) との結合で細胞質に留められ、解離が活性化に必要と示されている
+19	yes	ok	wrong	ok	Nag1 の産生が Slt2 と下流の転写因子 Rlm1 に依存するという発現レベルの関係で、種類は transcription が妥当
+20	partial	ok	ok	ok	論文の主題はフェロモンによる MFα1 と STE13 の発現誘導で、Ste13 による前駆体切断は背景として触れられるのみ
+21	yes	ok	ok	ok	Cdc48-Shp1 複合体が分裂期の Glc7 活性を正に制御すると示されている
+22	yes	ok	ok	ok	Ada2 中央領域の変異で Gcn5 のヒストンアセチル化活性が低下し、Ada2 が Gcn5 を支える
+23	yes	ok	ok	ok	Spe3 欠損で NRE(DIT) を介した DIT1 の抑制が不完全になり、スペルミジンを介した間接的な抑制
+24	yes	ok	ok	ok	Pif1 と PCNA の複合体の結晶構造と機能が示されている
+25	yes	ok	ok	ok	SWR1 複合体内で Arp4 が Yaf9 の会合に必要と示されている
+26	yes	ok	ok	ok	RPT5 プロモーターの Rpn4 結合部位を変異させると発現が下がり、Rpn4 が RPT5 を活性化する
+27	yes	ok	ok	ok	本文で Nvj1 欠損により Nvj2 が NVJ から ER–ゴルジ接触部位へ移ると示されており、作用の向きは一定しない
+28	yes	ok	ok	ok	Cdc14 が Mcm3 を脱リン酸化して pre-RC 形成能を回復させると示されている
+29	yes	ok	ok	ok	リン酸飢餓で Pho4 が PHO89 プロモーターに結合し誘導すると記載されている
+30	yes	ok	ok	ok	Gtr2 が Gap1 の C 末端と結合し、細胞膜への選別に必要と示されている
+31	yes	ok	ok	ok	Met30 は Met4 と Met32 の負の制御因子と記載されている
+32	yes	ok	ok	ok	本文で GID11 欠損により Phm8 が安定化し、Gid11 が GID ユビキチンリガーゼの受容体として分解を促すと示されている
+33	yes	ok	ok	ok	本文で Isa1-Isa2 枯渇により Rsm22 への Fe/S クラスター結合が失われ機能しなくなると示されている
+34	yes	ok	wrong	none が妥当	Xpo1/Crm1 は脱リン酸化 Hog1 の核外輸送に必要で、種類は localization、活性の抑制は示されていない
+35	yes	ok	ok	ok	Rtg1-Rtg3 ヘテロ二量体が CIT2 の UAS に結合し発現を高めると記載されている
+36	yes	ok	ok	ok	Psk1 が in vitro で Utr1 をリン酸化すると示され、機能への影響は未記載
+37	yes	ok	ok	ok	SCF-Grr1 がリン酸化 Cth2 を認識しプロテアソーム分解を促すと示されている
+38	yes	ok	ok	ok	Xbp1 過剰発現で SMF2 が低下し、プロモーターへの結合も示されている
+39	yes	ok	ok	ok	YBL029C-A 欠損株は FLO11 誘導を介してバイオフィルム形成を失うと示されている
+40	yes	ok	ok	ok	Mot3 が ANB1 の OpA に結合し抑制を強めると示されている
+41	yes	ok	ok	none が妥当	Glc7 が Spt5 CTR を脱リン酸化して Paf1C を外し終結へ移行させると示され、Spt5 自体の抑制とは言いにくい
+42	partial	ok	ok	ok	Ume6 が RAD7 の DRC 配列に結合することのみ示され、RAD7 発現への影響は示されていない
+43	partial	ok	ok	ok	Lsm1-7 が脱キャップを促すと示されるが、相互作用が示されたのは Dcp1 で Dcp2 への言及はない
+44	yes	ok	ok	ok	Glc7 がリン酸化 Rad53 の消失と回復を促すと示されている
+45	yes	ok	ok	ok	Ste12 が STE6 など a 型特異的遺伝子の転写活性化因子と記載されている
+46	yes	ok	ok	ok	本文で Clu1 が Aco1 と相互作用し、clu1 欠損で Aco1 の翻訳が低下すると示されている
+47	yes	ok	ok	ok	Ndl1 が LIS1(Pac1) と結合し微小管先端への標的化を促すと示されている
+48	yes	ok	ok	ok	gln3 gat1 二重欠損で AVT1 発現が低下すると示されている
+49	yes	ok	ok	ok	Hrr25 が Tif6 の S174 をリン酸化し 60S サブユニット形成に必要と示されている
+50	yes	ok	ok	ok	Bud5 が Rsr1 の GDP 解離促進因子として働き、Rsr1 の局在と二量体化も促すと示されている
+51	yes	ok	ok	ok	Prk1 が Sla1 をリン酸化し Sla1/Pan1/End3 複合体を解離させると記載されている
+52	yes	ok	ok	ok	Zip3(Cst9) が SUMO E3 リガーゼとして Smt3 結合体の形成を促すと示されている
+53	yes	ok	ok	ok	ArgR(Arg80 を含む)/Mcm1 複合体が ARG1 を抑制すると記載されている
+54	yes	ok	ok	ok	HAP5 の増加が RAP1 などの発現を上げたと記載されているが相関的な証拠である
+55	yes	ok	ok	ok	Slx5-Slx8 が Rad52 をユビキチン化し、SUMO 化 Rad52 の分解を促すと示されている
+56	yes	ok	ok	ok	Vps45 が結合相手の Tlg2 の細胞内量を保ち、過剰発現で Tlg2 も増えると示されている
+57	yes	ok	ok	ok	Bud32 が Grx4 をリン酸化し Grx4 の十分な機能に寄与すると示されている
+58	yes	ok	ok	ok	Aim21 と Tda2 が複合体として働くと記載されている
+59	yes	ok	ok	ok	CDK1 が Msa1 の核移行を制御すると示され、促進か抑制かは部位依存で一律でない
+60	yes	ok	ok	ok	Esc2 が Srs2 の動員と回転を介して Srs2 に拮抗すると示されている
+61	yes	ok	ok	ok	Opy1 が Mss4 と相互作用し PI(4,5)P2 合成の負の制御因子として働くと示されている
+62	yes	ok	ok	ok	Pip2 が MDH3 の炭素源依存的な転写活性化に重要と記載されている
+63	partial	ok	ok	ok	UPR 標的が分泌経路全般に及ぶと示されるが、要旨に ERV25 の記載はなく本文も確認できない
+64	partial	ok	ok	ok	Cdc55-PP2A は Ypk1 による Orm リン酸化に拮抗するが、Ypk1 自体への作用ではない
+65	yes	ok	ok	ok	Ufd2 が Cdc48 の C 末端尾部に結合すると示されている
+66	yes	ok	ok	ok	スプライソソーム内で Dib1 の C 末端が Prp31 と相互作用すると記載されている
+67	yes	ok	ok	ok	ATF/CREB 部位が Aca1 などにより COS8 の UAS/URS として働き、作用は二面的
+68	partial	ok	ok	ok	Msn2/4 が増殖関連遺伝子の抑制に必要と示されるが、RPL35A 個別の記載は要旨・本文にない
+69	yes	ok	ok	ok	Gcr2 が Gcr1 の過リン酸化と CT box 依存の活性化に必要と示されている
+70	yes	ok	ok	ok	two-hybrid で Pet54 と N 末端欠失 Pet494 の相互作用が示されている
+71	yes	ok	ok	ok	Med17(Srb4) と Rpb3 の直接相互作用が Pol II のゲノム全体の動員に必要と示されている
+72	yes	ok	ok	ok	Sln1 から Ypd1 の His64 へリン酸基が転移されるリン酸リレーが示されている
+73	partial	ok	ok	ok	Msn2/4 が増殖関連遺伝子の抑制に関わると示されるが、RPL3 個別の記載は両論文にない
+74	yes	ok	ok	ok	APC-Cdh1 が G1 初期に Yhp1 を分解標的とすると示されている
+75	yes	ok	ok	ok	Yck が Rgt2 の C 末端をリン酸化し、その安定性と共抑制因子結合を支えると示されている
+76	yes	ok	ok	ok	two-hybrid で Pig1 と Gsy2 の結合が示されている
+77	yes	ok	ok	ok	Hsp90 が Cyr1 と相互作用し、変異で Cyr1 量が減ると示されている
+78	yes	ok	ok	ok	Lea1 が Yib9(Msl1) と直接相互作用し U2 snRNP に組み込まれると示されている
+79	no	ok	ok	ok	論文では Erv1 がシトクロム c に電子を渡す系を再構成しており、Mia40 の基質は Cox19 で CYC7 との関係は示されていない
+80	yes	ok	ok	ok	Pkc1-Mpk1 の活性化が Cch1-Mid1 チャネルの刺激に必要と示されている
+81	yes	ok	ok	ok	Mdv1 は Fis1 への結合でミトコンドリアに局在すると記載されている
+82	yes	ok	ok	ok	Tyc1 が APC/C に結合し Cdc20 の APC/C への結合と活性を阻害すると示されている
+83	yes	ok	ok	ok	Bag7 が Rho1 の GAP として働くことが in vitro と in vivo で示されている
+84	yes	ok	ok	ok	APC-Cdh1 が G1 期に Clb5 を分解すると示されている
+85	yes	ok	ok	ok	α2-Mcm1 が ASG7 を in vivo で抑制すると示されている
+86	yes	ok	ok	ok	Rnh202-Rnh203 サブ複合体が Rnh201 を呼び込み、Rnh201 は複合体内でのみ活性を持つと示されている
+87	yes	ok	ok	ok	AP-3 が Ypq タンパク質の液胞膜への選別に関わるが、Ypq2 は AP-3 欠損でも別経路で液胞膜に届く
+88	yes	ok	ok	ok	Oye3 が Oye2 の抗酸化作用に拮抗すると示されている
+89	yes	ok	ok	ok	PKC による Opi1 S26 のリン酸化が Opi1 の負の制御機能を弱めると示されている
+90	yes	ok	ok	ok	two-hybrid で Tcb2 と Pdr1 活性化ドメインの相互作用が示されている
+91	yes	ok	ok	ok	Khd1(Hek2) が ASH1 mRNA の翻訳開始を抑えると示されている
+92	yes	ok	ok	ok	Sni445 が Kre33 と相互作用し、欠損で Kre33 による rRNA アセチル化が消失すると示されている
+93	yes	ok	ok	ok	MrpL35 が Mrp7 などとサブ複合体を形成すると示されている
+94	yes	ok	ok	ok	YJL084c(Aly2) が Pcl7-Pho85 と Pcl6-Pho85 によりリン酸化されると示され、機能への影響は未記載
+95	yes	ok	ok	ok	Ecm7 が Mid1 によって安定化されると示されている
+96	yes	ok	ok	ok	Sif2 が Set3 複合体の構成因子と示されている
+97	yes	ok	ok	ok	GTO2(ECM4) のストレス誘導が Yap1 と Msn2/4 に依存すると示されている
+98	yes	ok	ok	ok	Msn2/4 が STRE を介して GLK1 の誘導に寄与すると示されている
+99	yes	ok	ok	ok	Skn7 が Crz1 に結合して分解から守り、Crz1 依存の転写を高めると示されている
+100	yes	ok	ok	ok	窒素飢餓で Hrr25 が Atg34 をリン酸化し Atg11 との結合を促すと示されている
