@@ -2,6 +2,7 @@
 
     .venv/bin/python tools/prescreen_sc_public.py --set sig      （転写制御以外と、YEASTRACT+ 以外の転写制御。約 1,700 組）
     .venv/bin/python tools/prescreen_sc_public.py --set yeastract（YEASTRACT+ だけの転写制御。約 5 万組。時間がかかる）
+    .venv/bin/python tools/prescreen_sc_public.py --set c        （網羅的な実験だけ（確度 C）の組。約 3,900 組）
 
 対象は data/pathways.db の関係のうち、確度 B（個別実験の公開データ）で、同じ組にも逆向きの組にも確度 A（文献で確認）のないもの。
 検索式は tools/prescreen_sc.py と同じ（両方の名前・別名・系統名と出芽酵母の絞り込み）。
@@ -40,6 +41,15 @@ def targets(which: str) -> list[dict]:
     for (a, b), recs in pairs.items():
         if (a, b) in lit:
             continue
+        if which == "c":
+            if any(r["level"] in ("A", "B") for r in recs):
+                continue
+            best = [r for r in recs if r["level"] == "C"]
+            if not best:
+                continue
+            r = best[0]
+            out.append({"source": a, "target": b, "type": r["type"], "effect": r["effect"], "evidence": r["evidence"][:300]})
+            continue
         best = [r for r in recs if r["level"] == "B"]
         if not best:
             continue
@@ -54,7 +64,7 @@ def targets(which: str) -> list[dict]:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--set", choices=("sig", "yeastract"), required=True)
+    ap.add_argument("--set", choices=("sig", "yeastract", "c"), required=True)
     ap.add_argument("--workers", type=int, default=4, help="同時に送る検索の数（API キーの上限 1 秒 10 回に収まる数）")
     args = ap.parse_args()
     names = S.sgd_names()

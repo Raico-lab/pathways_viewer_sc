@@ -5,7 +5,7 @@ calcineurin,CNA1;CMP2;CNB1,calcineurin|CaN,CPX-588;CPX-590,触媒サブユニッ
 CK2,CKA1;CKA2;CKB1;CKB2,CK2|CKII|casein kinase II|casein kinase 2,CPX-581;CPX-769;CPX-770,
 PKA,TPK1;TPK2;TPK3,PKA|protein kinase A|cAMP-dependent protein kinase,CPX-536;CPX-537;CPX-571;CPX-572;CPX-573;CPX-574,触媒サブユニットだけ。調節サブユニット BCY1 は PKA を抑えるので入れない
 ORC,ORC1;ORC2;ORC3;ORC4;ORC5;ORC6,ORC|origin recognition complex,CPX-768,
-HAP complex,HAP2;HAP3;HAP4;HAP5,HAP complex|Hap complex|HAP2/3/4/5|Hap2/3/4/5|Hap2/3/4|HAP2/3/4|CCAAT-binding,CPX-1830,
+HAP complex,HAP2;HAP3;HAP4;HAP5,HAP complex|Hap complex|HAP2/3/4/5|Hap2/3/4/5|Hap2/3/4|HAP2/3/4|CCAAT-binding|Hap2/3/5|HAP2/3/5|Hap2p/3p/4p/5p|CCAAT-binding complex|CCAAT box-binding complex,CPX-1830,
 SNF1 complex,SNF1;SNF4;GAL83;SIP1;SIP2,SNF1 complex|Snf1 complex|SNF1 kinase complex|Snf1 kinase complex,CPX-231;CPX-232;CPX-2800,
 AP-2 complex,APL1;APL3;APM4;APS2,AP-2|AP-2 complex|AP2 complex,CPX-534,
 26S proteasome,RPN1;RPN2;RPN3;RPN5;RPN6;RPN7;RPN8;RPN9;RPN10;RPN11;RPN12;RPN13;SEM1;RPT1;RPT2;RPT3;RPT4;RPT5;RPT6;PRE1;PRE2;PRE3;PRE4;PRE5;PRE6;PRE7;PRE8;PRE9;PRE10;PUP1;PUP2;PUP3;SCL1,26S proteasome|proteasome subunit genes|proteasome genes,CPX-2262,
@@ -21,7 +21,7 @@ CCT,TCP1;CCT2;CCT3;CCT4;CCT5;CCT6;CCT7;CCT8,CCT|TRiC|chaperonin containing TCP-1
 COG complex,COG1;COG2;COG3;COG4;COG5;COG6;COG7;COG8,COG complex|COG,CPX-1840,
 retromer,VPS35;VPS29;PEP8;VPS5;VPS17,retromer,CPX-1653,
 GID complex,VID24;GID7;VID30;VID28;FYV10;GID8;RMD5,GID complex|Gid complex|GID E3 ligase|GID ubiquitin ligase,CPX-301,
-MBF,MBP1;SWI6,MBF|DSC1,CPX-950,
+MBF,MBP1;SWI6,MBF|DSC1|Mbp1-Swi6|Mbp1/Swi6|Mbp1p-Swi6p|MCB-binding factor,CPX-950,
 UTP-A complex,UTP4;UTP5;UTP8;UTP9;UTP10;UTP15;NAN1,UTP-A|t-UTP,CPX-1409,
 UTP-B complex,PWP2;UTP6;UTP13;UTP18;UTP21;DIP2,UTP-B,CPX-1410,
 TRAPP,BET3;BET5;TRS20;TRS23;TRS31;TRS33,TRAPP,CPX-1940;CPX-1939;CPX-1383,TRAPP I〜III に共通の中心部
@@ -29,3 +29,11 @@ m-AAA protease,AFG3;YTA12,m-AAA protease|m-AAA,,Complex Portal に見当たら�
 Gbetagamma,STE4;STE18,Gbetagamma|Gβγ|G beta gamma|Gbeta gamma,,Complex Portal に見当たらない。SGD: Ste4 が Ste18 と二量体を作る
 HACS,CCH1;MID1,HACS|high-affinity Ca2+ influx system|high-affinity calcium influx system,,Complex Portal に見当たらない。SGD: Cch1 と Mid1 が作る高親和性 Ca2+ 流入系
 ETF,AIM45;CIR1,ETF|yETF|electron transfer flavoprotein,,Complex Portal に出芽酵母の項目なし。SGD: AIM45・CIR1 は ETF-α・β のオルソログ
+SBF,SWI4;SWI6,SBF|SCB-binding factor|Swi4-Swi6|Swi4/Swi6|Swi4/6|Swi4p-Swi6p,,Swi4 と Swi6 の複合体
+Msn2/4,MSN2;MSN4,Msn2/4|Msn2/Msn4|Msn2p/Msn4p|Msn2/4p|Msn2p/4p|Msn2 and Msn4|Msn2p and Msn4p,,複合体ではなく、働きの重なる同族の転写因子の組。論文が両方をまとめて書くときに使う
+Ino2-Ino4,INO2;INO4,Ino2-Ino4|Ino2/Ino4|Ino2p-Ino4p|Ino2p/Ino4p|Ino2/4|Ino2p/4p|Ino2:Ino4|Ino2/Ino4p,,ヘテロ二量体
+Cyc8-Tup1,CYC8;TUP1,Cyc8-Tup1|Tup1-Cyc8|Ssn6-Tup1|Tup1-Ssn6|Cyc8/Tup1|Tup1/Cyc8|Ssn6/Tup1|Tup1/Ssn6|Ssn6p-Tup1p|Tup1p-Ssn6p|Cyc8p-Tup1p|Tup1p-Cyc8p,,CYC8 の別名 SSN6
+Rtg1-Rtg3,RTG1;RTG3,Rtg1-Rtg3|Rtg1/Rtg3|Rtg1/3|Rtg1p-Rtg3p|Rtg1p/Rtg3p|Rtg1/3p,,ヘテロ二量体
+Oaf1-Pip2,OAF1;PIP2,Oaf1-Pip2|Pip2-Oaf1|Oaf1/Pip2|Pip2/Oaf1|Oaf1p-Pip2p|Pip2p-Oaf1p,,ヘテロ二量体
+Fkh1/2,FKH1;FKH2,Fkh1/2|Fkh1/Fkh2|Fkh1p/Fkh2p|Fkh1 and Fkh2,,複合体ではなく、働きの重なる同族の転写因子の組
+Sum1-Rfm1-Hst1,SUM1;RFM1;HST1,Sum1-Rfm1-Hst1|Sum1/Rfm1/Hst1|SRH complex,,
