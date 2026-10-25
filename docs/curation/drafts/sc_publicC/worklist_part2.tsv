@@ -1,0 +1,33 @@
+source	target	type	effect	count	pmids	evidence
+TPK3	TPK2	phosphorylation	none	38	32599085;24530423;21827659;10373537;33039554;34999138;29045428;10811893;19804918;22957732;22899713;9811878;26403272;39065219;31353733;9858882;2836063;8386630;22198055;30546002	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+CDC28	GIN4	phosphorylation	none	12	9544703;12773812;12058072;10725226;17765684;9740799;10490648;9925642;22185758;19487562;18431499;16580990	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 14574415; 実験の規模: 網羅的な実験だけ; 注記: A yeast proteomic library was screened for proteins that are directly phosphorylated by Cdk1 Clb2 complexes  in whole-ce; BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S460・T435・T462; PMID: 19779198
+RSP5	ALY2	ubiquitination	none	6	29784874;20956561;24942738;32800549;23824189;27694235	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 17551511; 実験の規模: 網羅的な実験だけ; 注記: High Throughput: A ubiquitination assay was applied to a protein microarray in order to identify substrates of the E3 en
+MPS1	CDC31	phosphorylation	none	4	8567717;1869587;20368617;26371506	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 21700874; 実験の規模: 網羅的な実験だけ; BioGRID PTM 5.0.262（PhosphoGRID）: 部位 T110・T130; PMID: 20489023
+RIM11	RCN1	phosphorylation	none	3	14701880;17954914;19273587	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+RSP5	ART5	ubiquitination	none	3	35770973;19912579;17951556	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 17551511, 17951556; 実験の規模: 網羅的な実験だけ; 注記: High Throughput: A ubiquitination assay was applied to a protein microarray in order to identify substrates of the E3 en / in vitro HTP screen
+CDC28	SRM1	phosphorylation	none	2	7607435;3069578	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 14574415; 実験の規模: 網羅的な実験だけ; 注記: A yeast proteomic library was screened for proteins that are directly phosphorylated by Cdk1 Clb2 complexes  in whole-ce
+KSP1	ATG8	phosphorylation	none	2	37733395;39757721	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+SWE1	BIK1	phosphorylation	none	2	30788566;30072442	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+PHO85	GPH1	phosphorylation	none	2	11486014;11021944	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip|complex with PCL2|complex with PCL9
+CDC28	SEC3	phosphorylation	none	1	31150370	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 14574415; 実験の規模: 網羅的な実験だけ; 注記: A yeast proteomic library was screened for proteins that are directly phosphorylated by Cdk1 Clb2 complexes  in whole-ce
+CDC28	KIP2	phosphorylation	none	1	12554645	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 14574415; 実験の規模: 網羅的な実験だけ; 注記: A yeast proteomic library was screened for proteins that are directly phosphorylated by Cdk1 Clb2 complexes  in whole-ce
+ARK1	ENT2	phosphorylation	none	1	28069741	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+ATG1	CDC55	phosphorylation	none	1	27973551	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+CMK1	NTH1	phosphorylation	none	1	11743609	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+FUS3	HSC82	phosphorylation	none	1	37851593	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+IPL1	FPR3	phosphorylation	none	1	23894419	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+MCK1	MCM2	phosphorylation	none	1	28918948	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+MEK1	TYE7	phosphorylation	none	1	8948102	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+PTK2	YAK1	phosphorylation	none	1	19774548	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+PTK2	NPT1	phosphorylation	none	1	24993029	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+SNF1	UBP10	phosphorylation	none	1	25947383	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+STE20	MDG1	phosphorylation	none	1	8914522	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+TPK1	ARP8	phosphorylation	none	1	26403272	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+TPK2	MBR1	phosphorylation	none	1	15126304	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+TPK3	HOG1	phosphorylation	none	1	34436186	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+YCK2	ROG3	phosphorylation	none	1	24820415	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip
+RSP5	CUE5	ubiquitination	none	1	35294869	BioGRID 5.0.261 Biochemical Activity (Ubiquitination); PMID: 17551511; 実験の規模: 網羅的な実験だけ; 注記: High Throughput: A ubiquitination assay was applied to a protein microarray in order to identify substrates of the E3 en
+CDC28	SSD1	phosphorylation	none	1	10234786	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip|complex to CLB5; BioGRID PTM 5.0.262（PhosphoGRID）: 部位 S231・S267・S286・S492; PMID: 19779198
+PHO85	PHO91	phosphorylation	none	1	17804816	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip|complex with PCL1
+PHO85	NPA3	phosphorylation	none	1	15082539	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 16319894; 実験の規模: 網羅的な実験だけ; 注記: 32P incorporation on protein chip|complex with PHO80
+CLA4	RAD53	phosphorylation	none	1	30454561	BioGRID 5.0.261 Biochemical Activity (Phosphorylation); PMID: 20020052; 実験の規模: 網羅的な実験だけ
