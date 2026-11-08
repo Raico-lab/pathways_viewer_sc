@@ -5,7 +5,7 @@ __pycache__/
 *.pyc
 .DS_Store
 # 公開データベースの元データ（容量が大きいため管理しない。入手方法は docs/DATA_SOURCES.md）
-raw_data/
+raw_data
 
 # Claude Code の個人設定（自動コミットのフックなど）
 .claude/settings.local.json
