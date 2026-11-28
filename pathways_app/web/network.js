@@ -94,7 +94,7 @@
       if (r.routed) console.debug(`route: ${r.routed} edges, overlap ${r.fallback}, ${r.ms} ms`);
       // 案内は、実際に見えている線（薄くしたもの・隠したものを除く）が NOTICE_EDGES 本を超え、
       // その中に重なりを避けきれなかった線があるときだけ出す
-      const visible = (id) => { const e = cy.getElementById(id); return e.nonempty() && !e.hasClass("faded") && !e.hasClass("filtered") && !e.hasClass("tfpair-off"); };
+      const visible = (id) => { const e = cy.getElementById(id); return e.nonempty() && !e.hasClass("faded") && !e.hasClass("filtered") && !e.hasClass("tfpair-off") && !e.hasClass("idle-off"); };
       const shownTotal = (r.edgeIds || []).filter(visible).length;
       const shownOverlap = (r.overlapped || []).filter(visible).length;
       if (r.dense && shownOverlap && shownTotal > NOTICE_EDGES) {
@@ -277,6 +277,8 @@
       { selector: ".cond-dim", style: { "opacity": 0.12 }},
       // 強調していない線は薄くせず消す（クリックも拾わない）
       { selector: "edge.faded, edge.rel-dim, edge.cond-dim", style: { "opacity": 0, "events": "no" }},
+      // 何も選んでいないとき（遺伝子・線・枠の選択も、経路の表示もない）は線を隠す（syncIdle）
+      { selector: "edge.idle-off", style: { "opacity": 0, "events": "no" }},
       { selector: "edge.rel-focus", style: { "width": 4 }},
       { selector: "edge.routing", style: { "opacity": 0, "events": "no" }},
       // 下流が多すぎる遺伝子のまとめの枠（制御の種類ごと。線はふだん隠す）
@@ -293,9 +295,21 @@
 
   window.__cy = cy;   // 開発時の確認用
 
+  // ---- 何も選んでいないときは線を隠す ----
+  // idle: 遺伝子・線・枠のどれも選んでおらず、経路も表示していない。開いたまとめの枠の線は見せる
+  let idle = true;
+  function syncIdle() {
+    cy.batch(() => cy.edges().forEach((e) => {
+      const off = idle && !(e.data("bundle") && openBundles.has(e.data("bundle")));
+      if (e.hasClass("idle-off") !== off) e.toggleClass("idle-off", off);
+    }));
+  }
+  function setIdle(on) { idle = on; syncIdle(); }
+
   // ---- 近傍ハイライト ----
   function highlight(ele) {
     cy.elements().removeClass("faded");
+    setIdle(!ele);
     if (!ele) { applyConditionFilter(); return; }
     let keep = ele.isNode() ? ele.closedNeighborhood() : ele.union(ele.connectedNodes());
     keep = keep.union(keep.parents());
@@ -371,7 +385,8 @@
       && !(e.data("frame") && e.data("frame") === openFrameId);   // 複合体の中の線は、その枠を押している間も見せる
   }
   function syncTfPairs() {
-    syncComplexLabels();   // 緑の選択・まとめの枠を開いたかで、枠の名札を出し入れする
+    syncComplexLabels();
+    syncIdle();   // 緑の選択・まとめの枠を開いたかで、枠の名札を出し入れする
     const focusEdges = pathIds && pathFocus ? new Set(pathFocus.edges) : null;
     const shown = [], hidden = [];
     cy.batch(() => {
@@ -477,6 +492,7 @@
   });
   function applyPath() {
     if (!pathIds) return;
+    setIdle(false);
     const ids = new Set(pathIds);
     const nodes = cy.nodes().filter((n) => ids.has(n.id()));
     const edges = cy.edges().filter((e) => onPath(e, pathEdges, ids));
@@ -514,6 +530,7 @@
 
   function highlightMany(nodes) {
     cy.elements().removeClass("faded");
+    setIdle(!nodes.length);
     if (!nodes.length) { applyConditionFilter(); return; }
     let keep = nodes.closedNeighborhood();
     keep = keep.union(keep.parents());
@@ -1538,6 +1555,9 @@
       }
       showMessage("");
       cy.add(elements);
+      // 選んだ遺伝子が描き直しで残れば、下の highlight で線を出し直す。経路の表示中は線を見せたままにする
+      idle = !pathIds;
+      syncIdle();
       // 転写因子どうしの線は、緑で選んでいる遺伝子の線だけ見せる（描き直しても選択は残るので、今の選択で決める）
       cy.edges("[?tfPair]").forEach((e) => e.toggleClass("tfpair-off", tfPairOff(e, null)));
       addComplexLabels();
@@ -1736,9 +1756,16 @@
     setOrthogonal(on) { orthogonal = on; cy.style().update(); reroute(); },
     setMaxDepth(depth) { maxDepth = depth; applyLod(true); },
     zoomTo(level) { cy.zoom({ level, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); },
-    exportPng() { return cy.png({ output: "base64uri", full: true, scale: 3, bg: "#ffffff" }); },
-    exportSvg() { return cy.svg({ full: true, scale: 1, bg: "#ffffff" }); },
+    // 書き出す画像には、何も選んでいないときも線を入れる
+    exportPng() { return withLines(() => cy.png({ output: "base64uri", full: true, scale: 3, bg: "#ffffff" })); },
+    exportSvg() { return withLines(() => cy.svg({ full: true, scale: 1, bg: "#ffffff" })); },
   };
+
+  function withLines(draw) {
+    const was = idle;
+    if (was) setIdle(false);
+    try { return draw(); } finally { if (was) setIdle(true); }
+  }
 
   new QWebChannel(qt.webChannelTransport, (channel) => {
     bridge = channel.objects.bridge;

@@ -14,7 +14,7 @@ The map draws paths from that gene for the set number of "upstream" and "downstr
 <li><b>Expand</b> (<span style='color:#6a1b9a'>purple</span>): click a gene, click it again, and choose "Expand". This adds one more step upstream and downstream.
 For a gene not on the map, "Expand" from the search box adds it together with its connections to the current map.</li>
 <li><b>Select</b> (<span style='color:#43a047'>green</span>): click a gene. Hold Shift to select several.
-All paths of selected genes are drawn, including paths that are normally hidden.</li>
+All paths of selected genes are drawn, including paths that are normally hidden. When nothing is selected, no paths are drawn.</li>
 </ul>
 <h4>Looking closer</h4>
 <ul>
