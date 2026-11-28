@@ -12,6 +12,11 @@ It covers all genes. The UI is available in Japanese and English.
   [DATA_LICENSES.md](DATA_LICENSES.md) for sources and terms of use. Transcriptional regulation data from YEASTRACT+ are used
   to view paths on the map, not to redistribute YEASTRACT+; for bulk use, obtain the data from YEASTRACT+ (https://yeastract-plus.org/).
 
+- AI access (MCP server): [tools/pathways_mcp.py](tools/pathways_mcp.py) answers queries on direct relations, all genes
+  downstream or upstream within a given number of steps with the composed sign, and paths between two genes. It needs only
+  Python 3.9+ and downloads the published database on first use. Register it with, for example,
+  `claude mcp add pathways -- python3 pathways_mcp.py`. Pass `species: "sp"` for fission yeast.
+
 The rest of this README is in Japanese.
 
 ---
@@ -57,6 +62,12 @@ DB はサーバー（ブラウザ版の置き場 https://raico-lab.github.io/pat
 - 情報源タブの論文・サイトの情報（`papers.json`・`sources.json`）もサーバーから取ります（取れなければ写しか同梱のもの）。
 - 発現・リン酸化のデータ（`data/expression.db`）は地図の色分けに使うので、アプリに同梱したものを使います（アプリの更新で新しくなる）。
 - 保存場所: Mac `~/Library/Application Support/PathwaysViewer/`、Windows `%APPDATA%\PathwaysViewer\`（「ファイル > データの保存フォルダを開く」）。表示の設定・登録もここに残ります。
+
+### AI から引く（MCP サーバー）
+
+`tools/pathways_mcp.py` は、地図の DB を AI から引くための MCP サーバー（標準入出力、Python 3.9 以上の標準ライブラリだけ）です。
+道具は info・find_genes・gene・relations（直接の関係と根拠）・downstream（指定した段数までの下流・上流と、掛け合わせた作用）・paths（2 遺伝子間の経路）。
+DB は公開中の版を取って `~/.cache/pathways-mcp/` に置きます。環境変数 `PATHWAYS_DB_SC`・`PATHWAYS_DB_SP` に手元の DB のパスを渡すと、それを読みます。
 
 ### DB を直して届ける
 
